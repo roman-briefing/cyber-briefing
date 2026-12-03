@@ -297,16 +297,23 @@ def main() -> None:
     print(f"Sprechtext: {words} Wörter")
 
     EPISODES_DIR.mkdir(parents=True, exist_ok=True)
-    stem = today.strftime("%Y-%m-%d")
+    # Jeder Lauf bekommt eine eigene Kennung, damit Podcast-Apps auch
+    # einen zweiten Lauf am selben Tag als neue Folge erkennen.
+    stem = now.strftime("%Y-%m-%d-%H%M")
     mp3 = EPISODES_DIR / f"{stem}.mp3"
     (EPISODES_DIR / f"{stem}.txt").write_text(script, encoding="utf-8")
     asyncio.run(speak(script, mp3))
 
     episodes = json.loads(INDEX_FILE.read_text("utf-8")) if INDEX_FILE.exists() else []
-    episodes = [e for e in episodes if e["guid"] != stem]
+    # Fruehere Laeufe vom selben Tag ersetzen
+    day_prefix = today.strftime("%Y-%m-%d")
+    for e in [e for e in episodes if e["guid"].startswith(day_prefix)]:
+        for ext in (".mp3", ".txt"):
+            (EPISODES_DIR / f"{e['guid']}{ext}").unlink(missing_ok=True)
+    episodes = [e for e in episodes if not e["guid"].startswith(day_prefix)]
     episodes.insert(0, {
         "guid": stem,
-        "title": f"Briefing {today.strftime('%d.%m.%Y')} – Meldungen vom {yesterday.strftime('%d.%m.')}",
+        "title": f"Briefing {today.strftime('%d.%m.%Y')} ({now.strftime('%H:%M')}) – Meldungen vom {yesterday.strftime('%d.%m.')}",
         "description": script[:3500],
         "pubDate": format_datetime(now),
         "url": f"{BASE_URL}/episodes/{stem}.mp3",
