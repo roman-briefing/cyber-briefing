@@ -165,21 +165,87 @@ Stil für das Hören:
 def write_script(items: list[dict], day: datetime) -> str:
     client = anthropic.Anthropic()
     payload = json.dumps(items, ensure_ascii=False, indent=0)
-    msg = client.messages.create(
-        model=MODEL,
-        max_tokens=4000,
-        system=SYSTEM,
-        messages=[{
-            "role": "user",
-            "content": f"Datum des Briefings: {de_date(day + timedelta(days=1))}\n"
-                       f"Meldungen vom {de_date(day)}:\n\n{payload}",
-        }],
-    )
-    return "".join(b.text for b in msg.content if b.type == "text").strip()
+    messages = [{
+        "role": "user",
+        "content": f"Datum des Briefings: {de_date(day + timedelta(days=1))}\n"
+                   f"Meldungen vom {de_date(day)} ({len(items)} Stück):\n\n{payload}\n\n"
+                   f"Schreibe jetzt den vollständigen Sprechtext mit etwa {TARGET_WORDS} Wörtern. "
+                   f"Antworte ausschließlich mit dem Sprechtext selbst, ohne Vorbemerkung und ohne Rückfrage.",
+    }]
+    best = ""
+    for attempt in range(1, 4):
+        msg = client.messages.create(
+            model=MODEL,
+            max_tokens=8000,
+            system=SYSTEM,
+            messages=messages,
+        )
+        text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
+        words = len(text.split())
+        print(f"Versuch {attempt}: Claude stop_reason: {msg.stop_reason}, {words} Wörter")
+        print(f"  Textanfang: {text[:300]!r}")
+        if words > len(best.split()):
+            best = text
+        if words >= TARGET_WORDS * 0.6:
+            return text
+        # Zu kurz: Claude ausdruecklich um den vollstaendigen Text bitten
+        messages = messages[:1] + [
+            {"role": "assistant", "content": text or "(leer)"},
+            {"role": "user", "content": f"Das sind nur {words} Wörter. Bitte schreibe jetzt den "
+                                        f"kompletten Sprechtext mit etwa {TARGET_WORDS} Wörtern "
+                                        f"aus den gelieferten Meldungen, nur den Text selbst."},
+        ]
+    if len(best.split()) < 300:
+        sys.exit("Sprechtext bleibt zu kurz - siehe Textanfang im Protokoll.")
+    return best
+
+
+def split_text(text: str, max_chars: int = 1200) -> list[str]:
+    """Teilt den Text an Absatz- und Satzgrenzen in kleine Stuecke."""
+    sentences = re.split(r"(?<=[.!?])\s+", re.sub(r"\s*\n+\s*", " \n", text).strip())
+    chunks, current = [], ""
+    for s in sentences:
+        s = s.strip()
+        if not s:
+            continue
+        if current and len(current) + len(s) + 1 > max_chars:
+            chunks.append(current)
+            current = s
+        else:
+            current = f"{current} {s}".strip()
+    if current:
+        chunks.append(current)
+    return chunks
+
+
+async def speak_chunk(text: str, attempts: int = 4) -> bytes:
+    """Vertont ein Stueck; wiederholt bei Abbruch der Verbindung."""
+    for attempt in range(1, attempts + 1):
+        try:
+            audio = bytearray()
+            async for part in edge_tts.Communicate(text, VOICE).stream():
+                if part["type"] == "audio":
+                    audio.extend(part["data"])
+            # grobe Plausibilitaet: ca. 2 KB Audio pro 10 Zeichen Text
+            if len(audio) >= len(text) * 100:
+                return bytes(audio)
+            print(f"! Stueck zu kurz ({len(audio)} Bytes), Versuch {attempt}")
+        except Exception as exc:
+            print(f"! Sprachausgabe-Fehler, Versuch {attempt}: {exc}")
+        await asyncio.sleep(3 * attempt)
+    raise RuntimeError("Sprachausgabe mehrfach fehlgeschlagen.")
 
 
 async def speak(text: str, path: Path) -> None:
-    await edge_tts.Communicate(text, VOICE).save(str(path))
+    chunks = split_text(text)
+    print(f"Sprachausgabe in {len(chunks)} Stuecken")
+    audio = bytearray()
+    for i, chunk in enumerate(chunks, 1):
+        audio.extend(await speak_chunk(chunk))
+        print(f"  Stueck {i}/{len(chunks)} fertig")
+    path.write_bytes(bytes(audio))
+    # 48 kbit/s MP3 = 6 KB pro Sekunde
+    print(f"Geschaetzte Laenge: {len(audio) / 6000 / 60:.1f} Minuten")
 
 
 def x(text: str) -> str:
