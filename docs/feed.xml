@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Cyber-Morgenbriefing</title>
+    <link>https://roman-briefing.github.io/cyber-briefing</link>
+    <language>de-de</language>
+    <description>Tägliches Cybersecurity-Briefing mit den Meldungen vom Vortag.</description>
+    <itunes:author>Cyber-Morgenbriefing</itunes:author>
+    <itunes:block>Yes</itunes:block>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology"/>
+    <item>
+      <title>Briefing 03.12.2026 – Meldungen vom 02.12.</title>
+      <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Donnerstag, den dritten Dezember 2026. Es basiert auf den Meldungen vom Mittwoch.
+
+Die drei wichtigsten Punkte: Erstens hat Ionos einen Cyberangriff auf die eigene Public Cloud bestätigt, es gibt Ausfälle und Abschaltungen. Zweitens laufen laut Bundesamt für Sicherheit in der Informationstechnik, kurz BSI, sechzig Prozent der selbst gehosteten Exchange-Server in Deutschland ohne Sicherheitsupdates. Drittens warnt die US-Behörde CISA vor KI-gestützten Angriffswerkzeugen, und ein dokumentierter Angriff auf einen Internetprovider zeigt, wie schnell solche Werkzeuge arbeiten.
+
+Beginnen wir mit Gesetzen und Regulierung. Zu deutschen Bundes- und Landesgesetzen gab es gestern keine relevanten Meldungen. Auch zu NIS2, dem Cyber Resilience Act oder DORA lag nichts Konkretes vor. Auf EU-Ebene gab es einige Wegmarken. Das Europäische Parlament hat laut Legal 500 einen Berichtsentwurf zum Cloud and AI Development Act vorgelegt. Das ist ein Gesetzesvorhaben, das für Cloud-Beschaffung und Cloud-Souveränität wichtig werden kann. Zum Digital Networks Act, der die EU-Telekommunikationsregeln modernisieren und harmonisieren soll, erschien ebenfalls eine Analyse von Legal 500. Laut Il Sole 24 Ore sucht die EU außerdem nach einem gemeinsamen Rahmen, um auf hybride Bedrohungen und Krisen zu reagieren. Zum AI Act meldet Biometric Update, dass biometrische Funktionen in smarten Brillen Pflichten aus dem Gesetz auslösen könnten. Das habe ein EU-Kommissar gewarnt. Und laut MLQ.ai rechnen EU-Aufseher damit, dass KI-Unternehmen wahrscheinlich unter Finanzaufsicht kommen. Details dazu lagen nicht vor.
+
+Nun zu Vorfällen und Angriffen, zuerst USA. Die CISA, die amerikanische Behörde für Cybersicherheit, warnt laut mehreren Berichten vor KI-gesteuerten Angriffen auf Regierungsbehörden und kritische Infrastruktur. Sie reagiere auf zahlreiche solcher Vorfälle. Laut Tech Times umgehen fünf der betroffenen Angriffs-Frameworks Berechtigungsprüfungen. Zu einem Fall gibt es konkrete Details. Laut BleepingComputer wurde Perpl</description>
+      <pubDate>Thu, 03 Dec 2026 21:48:48 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-03</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-03.mp3" length="844560" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
