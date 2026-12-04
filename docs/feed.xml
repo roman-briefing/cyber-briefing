@@ -10,6 +10,28 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 04.12.2026 (05:43) – Meldungen vom 03.12.</title>
+      <description>Guten Morgen, heute ist Freitag, der 4. Dezember 2026. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen von gestern.
+
+Die drei wichtigsten Punkte: Erstens drängen NSA, CISA und das BSI auf einen schnelleren Umstieg auf Post-Quanten-Kryptografie, nachdem KI-Firmen Entdeckungen zu heutigen Verfahren gemeldet haben. Zweitens legt ein Cyberangriff auf Ionos Cloud weiter Dienste lahm, und Innenminister Dobrindt warnt nach Angriffen auf Supermärkte vor staatlichen Akteuren. Drittens will Großbritannien Lösegeldzahlungen im öffentlichen Sektor verbieten.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+In Deutschland hat der Bund Eckpunkte für eine zentrale Datenschutzbehörde für die Wirtschaft beschlossen, berichtet Golem. Ziel ist, unterschiedliche Auslegungen des Datenschutzrechts zu beenden. Den Landesdatenschützern passt das laut Golem gar nicht. Für Unternehmen mit Standorten in mehreren Ländern könnte es langfristig mehr Einheitlichkeit bedeuten. Konkrete Regeln stehen aber noch aus.
+
+Außerdem gibt es Berichte zum Cybersicherheitsgesetz. Laut Netz Trends darf das BSI künftig Umleitungen anordnen. Details nennt die Meldung nicht. Weitere Beiträge befassen sich mit einem Merkblatt des Branchenverbands ZVEI zum KRITIS-Dachgesetz und mit neuen Auskunftsrechten für die Nachrichtendienste. Für beides liegen uns nur Überschriften vor, deshalb belasse ich es bei dem Hinweis.
+
+Auf EU-Ebene hat die Kommission Meta vorläufig einen Verstoß gegen den Digital Services Act vorgeworfen. Laut The Record hat Meta Nutzer auf Instagram und Facebook wiederholt nicht ausreichend vor Betrugsanzeigen geschützt. Das Magazin Pasquale Pillitteri nennt eine mögliche Strafe von bis zu sechs Prozent des Umsatzes. Dazu kommt: Die europäische Cybersicherheitsagentur ENISA ist laut Wisevoter nun eine Root-Instanz im CVE-Programm. Das ist das System, das Schwachstellen mit einheitlichen Nummern versieht. Und der Datenschutzausschuss EDSA macht automatisierte Entscheidungen im Bewerbungsprozess zum Prüfschwerpunkt 2027, so Inside Privacy.
+
+Ein Blick über den Kanal: Großbritannien will öffentlichen Stellen und Betreibern kritischer Infrastruktur Lösegeldzahlungen verbieten. Laut The Record betrifft das Krankenhäuser, Schulen, Kommunen und Infrastrukturbetreiber. Bei der Meldepflicht widersprechen sich die Quellen. The Record spricht von abgeschwächten Plänen, Reuters und Dark Reading von verschärften Meldepflichten. Dark Reading schreibt, Großbritannien teste als Erstes, ob ein solches Verbot wirklich funktioniert.
+
+Und noch ein Regulierungsthema: Die Warnung der NSA zur Kryptografie. Die US-Behörde hat Betreibern und Herstellern von Nationalen Sicherheitssystemen aufgetragen, den Umstieg auf Post-Quanten-Kryptografie sofort zu beschleunigen. Laut The Hacker News haben führende KI-Firmen vertraulich Entdeckungen gemeldet, die die Sicherheit heute genutzter Verfahren betreffen. Die CISA unterstützt den Aufruf, und laut CyberSecurityNews tragen ihn auch Google, Microsoft, OpenAI und Anthropic mit. Das BSI drängt laut heise ebenfalls zum Umstieg. Konkrete Risiken bleiben mangels Details aber unklar. Der britische NCSC bestätigte laut The Record eine neue Bedrohung für Algorithmen, die aktuell im Einsatz sind. Sie sei unabhängig von der theoretischen Attacke auf Kryptografie der nächsten Generation, vor der Anthropic diese Woche gewarnt hatte. Fachleute mahnen laut Cybersecurity Dive zur Ruhe. Für Sie heißt das: Kryptoinventur und Migrationsplan sollten jetzt auf die Agen</description>
+      <pubDate>Fri, 04 Dec 2026 05:43:52 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-04-0543</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-04-0543.mp3" length="3783456" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 03.12.2026 (22:44) – Meldungen vom 02.12.</title>
       <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Donnerstag, den dritten Dezember zweitausendsechsundzwanzig. Grundlage sind die Meldungen vom Mittwoch.
 
