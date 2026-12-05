@@ -10,6 +10,34 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 05.12.2026 (05:29) – Meldungen vom 04.12.</title>
+      <description>Guten Morgen, heute ist Samstag, der fünfte Dezember 2026. Hier ist Ihr Cybersecurity-Briefing mit den Meldungen vom Freitag.
+
+Die drei wichtigsten Punkte: Erstens verschärft sich die Debatte um den Umstieg auf quantensichere Verschlüsselung, nachdem die NSA vor KI-getriebenen Fortschritten bei der Kryptoanalyse gewarnt hat. Zweitens hat ein Angriff auf Münchner Arztpraxen offenbar Daten von rund zweihundertfünfundzwanzigtausend Patienten betroffen. Drittens werden gleich mehrere Lücken in Backup- und Build-Software aktiv ausgenutzt, darunter Acronis, Veeam und JetBrains TeamCity.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+Ein Jahr nach Inkrafttreten der NIS2-Umsetzung, der europäischen Richtlinie für die Sicherheit von Netz- und Informationssystemen, droht das Bundesamt für Sicherheit in der Informationstechnik, kurz BSI, säumigen Unternehmen mit Bußgeldern. Das berichtet it-daily. Wer sich noch nicht registriert oder die Pflichten nicht umgesetzt hat, sollte das jetzt angehen. Auch in Österreich läuft eine Frist: Laut der Wirtschaftskammer müssen sich Betroffene unter dem dortigen NISG 2026 bis zum vierten Jänner 2027 registrieren.
+
+Beim KRITIS-Dachgesetz, das den physischen Schutz kritischer Infrastrukturen regelt, drängen die Länder auf mehr Tempo. Niedersachsens Innenministerin Behrens fordert das laut Radio Hannover bei der Innenministerkonferenz in Hamburg. Private Abwehrdrohnen sieht sie kritisch, wie die Zeit berichtet. Der Bund plant laut AktienCheck zudem Regeln für Firmen bei der Drohnenabwehr. Für Anlagenbetreiber hat der Branchenverband ZVEI ein Merkblatt zum KRITIS-Dachgesetz veröffentlicht, wie atpinfo meldet.
+
+Zum Cyber Resilience Act der EU: Laut Table.Briefings greifen die Hauptpflichten für die Lebensmittelkette erst 2027. Hersteller vernetzter Produkte haben also noch etwas Vorlauf. Die Europäische Kommission sucht außerdem eine rechtliche Lösung für koordinierte Cybersecurity-Tests im Lebensmittelsektor, so Informat.ro. Die europäische Agentur ENISA wird zudem laut Infosecurity Magazine ein Top-Level-Root im CVE-Programm, neben CISA und MITRE. Das betrifft die Vergabe von Kennungen für Sicherheitslücken. Die Kommission hat Meta außerdem gewarnt, dass bis zu sechs Prozent des weltweiten Jahresumsatzes als Strafe drohen. Der Grund: Der Konzern habe Nutzer von Facebook und Instagram nicht ausreichend vor Millionen betrügerischer Anzeigen geschützt, berichtet BleepingComputer.
+
+Ein Blick nach Großbritannien: Dort sollen Behörden, Krankenhäuser, Schulen und Betreiber kritischer Infrastruktur künftig kein Lösegeld mehr an Ransomware-Gruppen zahlen dürfen. Größere Firmen sollen Angriffe melden müssen. Das berichten The Hacker News, SecurityWeek und heise. Der Aktionsplan soll noch im Dezember vorgestellt werden.
+
+Zur Kryptografie meldet das BSI laut CRN, eine Einschätzung zu Risiko und Zeitpunkt sei derzeit kaum möglich. Ein rumänischer Minister fordert laut WTVB, Europas Zeitplan für Verschlüsselung der nächsten Generation zu beschleunigen.
+
+Damit zu den Vorfällen und Angriffen, zuerst USA.
+
+Der Lieferdienst DoorDash hat einen Datenabfluss bestätigt, bei dem Angreifer automatisierte KI-Werkzeuge einsetzten. Laut SecurityWeek und The Record wurden Namen, E-Mail-Adressen, Telefonnummern und Lieferadressen kopiert. Vollständige Bankdaten, Zahlungskarteninformationen und Passwörter seien nicht betroffen gewesen.
+
+Die American Bar Association meldet, ihre Website sei seit dem vierundzwanzigsten November wegen eines hohen Au</description>
+      <pubDate>Sat, 05 Dec 2026 05:29:51 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-05-0529</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-05-0529.mp3" length="4026672" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 04.12.2026 (05:43) – Meldungen vom 03.12.</title>
       <description>Guten Morgen, heute ist Freitag, der 4. Dezember 2026. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen von gestern.
 
