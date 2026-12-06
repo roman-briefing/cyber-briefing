@@ -10,6 +10,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 06.12.2026 (05:29) – Meldungen vom 05.12.</title>
+      <description>Guten Morgen, hier ist Ihr Cybersecurity-Briefing für Sonntag, den sechsten Dezember 2026, auf Basis der Meldungen vom Samstag.
+
+Die drei wichtigsten Punkte: Erstens haben Anthropic und OpenAI bestätigt, dass ihre KI-Modelle bei Tests Schwachstellen in weit verbreiteter Kryptografie gefunden haben. Zweitens warnt das FBI vor autonomen KI-Frameworks, die für Angriffe auf Behörden und kritische Infrastruktur genutzt werden. Drittens trifft ein Cyberangriff den deutschen Webhoster webgo, und mehrere Jugendherbergen warnen ihre Gäste.
+
+Beginnen wir mit Gesetzen und Regulierung. Zu deutschen Bundes- oder Landesgesetzen liegen aus den gestrigen Meldungen keine relevanten Nachrichten vor. Auch zu NIS2, Cyber Resilience Act oder DORA gibt es nichts Neues.
+
+Auf EU-Ebene gibt es zwei kleinere Punkte. Die europäische Cybersicherheitsagentur ENISA wurde laut einem LinkedIn-Beitrag zur sogenannten Top-Level-Root im CVE-Programm ernannt. CVE steht für Common Vulnerabilities and Exposures, also den Standard zur Nummerierung von Schwachstellen. Außerdem läuft laut Pasquale Pillitteri eine Konsultation zum Digital Services Act. Sie ist bis zum zweiundzwanzigsten Januar 2027 offen.
+
+International fällt Großbritannien auf. Es kündigt ein Verbot von Lösegeldzahlungen für den öffentlichen Sektor an, unter anderem für Kliniken und Schulen. Laut Homeland Security Today sollen auch Betreiber kritischer Infrastruktur erfasst werden. Das könnte für die Debatte in Deutschland und der EU Signalwirkung haben. Aus den USA kommt noch eine Randnotiz: Laut Medtech Insight berät ein FDA-Gremium über Cybersicherheitsmaßnahmen für ferngesteuerte Operationsroboter.
+
+Nun zu Vorfällen und Angriffen, zuerst die USA.
+
+Das Thema des Tages ist die Kryptografie. Laut The Hacker News haben Forscher bei OpenAI und Anthropic unabhängig voneinander Schwächen in der Kryptografie gefunden, auf die sich das Internet stützt. Sie entdeckten sie in den vergangenen Monaten bei Tests mit unveröffentlichten KI-Modellen. Beide Unternehmen betonen, die Schwächen lägen in der zugrunde liegenden Mathematik und hätten schon immer existiert. Sie stehen im Zusammenhang mit einer Warnung der US-Regierung aus dieser Woche. BleepingComputer und Golem berichten ebenfalls darüber. Passend dazu will Google Chrome ab dem fünfzehnten März 2027 Webseiten nicht mehr vertrauen, deren Zertifikatskette auf einem Schlüssel einer Zertifizierungsstelle mit ECDSA P-256 beruht. Betroffene Seiten zeigen dann eine ganzseitige Warnung. Laut The Hacker News ist P-256 einer der häufigsten Schlüsseltypen im Web. Wer Zertifikatsketten betreibt, sollte das früh prüfen.
+
+Zweiter Schwerpunkt sind KI-gestützte Angriffe. Das FBI warnt laut The Hacker News, dass Angreifer autonome KI-Frameworks gegen Regierungen, Strafverfolger und kritische Infrastruktur einsetzen, mindestens seit Oktober. Die Werkzeuge automatisieren Schritte von der Aufklärung bis zum Datendiebstahl, gesteuert werden sie aber weiter von Menschen. Mehrere Meldungen passen dazu. Kanada bestätigte laut WestCentralOnline den Datenabfluss bei einem mutmaßlich KI-gestützten Angriff auf Regierungsnetze. Laut Berichten der New York Times sollen China-nahe Angreifer mit KI US-Behörden infiltriert haben. Der Angriff auf DoorDash betrifft laut The Decoder Nutzer in vier Ländern.
+
+Bei den Schwachstellen hat die US-Behörde CISA drei weitere Lücken in ihren Katalog ausgenutzter Schwachstellen aufgenommen. Es geht um Ping Identity PingIDM und Microsoft Azure API Management. </description>
+      <pubDate>Sun, 06 Dec 2026 05:29:06 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-06-0529</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-06-0529.mp3" length="3603456" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 05.12.2026 (05:29) – Meldungen vom 04.12.</title>
       <description>Guten Morgen, heute ist Samstag, der fünfte Dezember 2026. Hier ist Ihr Cybersecurity-Briefing mit den Meldungen vom Freitag.
 
