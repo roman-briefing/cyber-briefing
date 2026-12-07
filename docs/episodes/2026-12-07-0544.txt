@@ -1,0 +1,53 @@
+Guten Morgen, heute ist Montag, der 7. Dezember 2026. Das ist Ihr Briefing zur Cybersicherheit mit den Meldungen vom Sonntag.
+
+Die drei wichtigsten Punkte. Erstens: Ein Cyberangriff auf griechische Regierungssysteme dauert an, das Steuerportal Taxisnet ist betroffen. Zweitens: In Deutschland melden der Hoster webgo und der Versicherungsmakler Clark Vorfälle, bei denen auch Bankdaten betroffen sein könnten. Drittens: Das FBI warnt, dass Angreifer Künstliche Intelligenz einsetzen, um Angriffe zu automatisieren, und rät Verteidigern zu automatisierter Reaktion.
+
+Beginnen wir mit Gesetzen und Regulierung. Hier war der Tag dünn. Zu deutschen Bundes- oder Landesgesetzen sowie zu NIS2, dem Cyber Resilience Act oder DORA liegen in den Meldungen keine neuen Entwicklungen vor. Immerhin gibt es eine Nachricht aus Brüssel. Laut SC Media hat die EU-Cybersicherheitsagentur ENISA im globalen Programm für Schwachstellen-Kennungen den Status einer Root-Instanz auf oberster Ebene erreicht. Das ist das CVE-Programm, kurz für Common Vulnerabilities and Exposures. Die Meldung nennt keine weiteren Einzelheiten. Für europäische Unternehmen ist sie trotzdem interessant, weil die Koordination von Schwachstellen damit stärker in Europa verankert wird.
+
+Außerhalb der EU gab es zwei Randnotizen. In Großbritannien hält Minister Reynolds laut Unite.AI ein Gesetz, das die Entwicklung sogenannter Frontier-KI bremsen würde, für kontraproduktiv. Und in Taiwan kommen laut SC Media neue Anforderungen für Cybersicherheitsprüfungen auf Finanzinstitute zu. Hinzu kommt ein Bericht der Walsroder Zeitung, wonach eine Innenministerin private Abwehrdrohnen kritisch sieht. Details lagen dazu nicht vor.
+
+Damit zu den Vorfällen und Angriffen, zuerst die USA.
+
+Beim Versicherer Principal Financial Group hat ein Sicherheitsvorfall dazu geführt, dass das Unternehmen alle Systeme vom Netz genommen hat. Kunden erleben laut BleepingComputer seit mehreren Tagen Störungen.
+
+Der Versicherer Liberty Mutual untersucht einen Datenabfluss bei einem externen Dienstleister. Laut BleepingComputer hat eine neue Erpressergruppe namens Redwire Kunden direkt per E-Mail angeschrieben. Sie behauptet, persönliche Daten gestohlen und veröffentlicht zu haben. Ein klassischer Lieferketten-Fall, der auch für deutsche Versicherer und Dienstleister ein Lehrstück ist.
+
+Beim Lieferdienst DoorDash war laut Fox News ein KI-gestützter Angriff erfolgreich. Nach Angaben von CyberSecurityNews wurden Wohnadressen und Telefonnummern von Nutzern abgegriffen. Das Unternehmen selbst sagt laut shattered.io, vier Datenarten seien betroffen gewesen, fünf weitere nicht. Außerdem meldet der Energieversorger NRG Energy laut EnergyNow einen Datenabfluss bei Kunden. Von der Bildungsorganisation College Board heißt es, ein Cyberangriff habe deren Finanzhilfe-Dienst CSS getroffen. Die Universität Vanderbilt weicht deshalb auf Alternativen aus. Und eine katholische Highschool in Illinois sagt den Unterricht am heutigen Montag nach einem Cyberangriff ab, so CBS News.
+
+Zur Schwachstellenlage: Die US-Behörde CISA hat bestätigt, dass kritische Lücken in PingIDM und in Azure API Management aktiv ausgenutzt werden. Bundesbehörden haben bis heute, den 7. Dezember, Zeit zur Behebung. Das schließt laut MLQ auch das Erneuern von Geheimnissen wie Schlüsseln ein. Wer diese Produkte einsetzt, sollte das heute prüfen. Ebenfalls aktiv ausgenutzt werden laut SC Media Schwachstellen in Veeam. Acronis hat laut Wisevoter eine aktiv ausgenutzte Lücke in seiner Backup-Software geschlossen. Backup-Systeme bleiben ein bevorzugtes Ziel, weil Angreifer damit die Wiederherstellung sabotieren können.
+
+Passend dazu die KI-Warnung des FBI. Laut BleepingComputer nutzen Angreifer Künstliche Intelligenz, um Angriffe auf Behörden und Unternehmen weltweit zu automatisieren. Das FBI rät, auch die Reaktion auf Vorfälle zu automatisieren, um mit der Geschwindigkeit mitzuhalten. CyberSecurityNews nennt das Framework ARTEX AI, und The 420.in berichtet, die CISA habe fünf Hacking-Frameworks identifiziert. Eine kuriose Randnotiz liefert BleepingComputer: Ein Open-Source-Honeypot namens ArtexPot nutzt eine Schwachstelle in ARTEX AI aus, um die Umgebung der Angreifer zu kompromittieren, also zurückzuhacken.
+
+Nun Europa, und zunächst Deutschland.
+
+Beim Hoster webgo gab es einen Cyberangriff. Laut Netz Trends ist ein Zugriff auf Kundendaten und möglicherweise auch auf Bankdaten denkbar. BornCity berichtet ebenfalls über den Vorfall. Wer webgo-Dienste nutzt, sollte Zugangsdaten ändern und Kontobewegungen prüfen.
+
+Der Versicherungsmakler Clark meldet ein Datenleck bei einem Dienstleister. Laut VersicherungsJournal sind IBAN und Anträge betroffen. Auch das ist ein Drittanbieter-Fall, ähnlich wie bei Liberty Mutual.
+
+Die wirtschaftlichen Folgen zeigen sich bei zwei großen Konzernen. Laut AktienCheck hat ein Cyberangriff bei Symrise zu einer Zielverfehlung und zu einer gesenkten Prognose geführt. Bei Beiersdorf hinterlässt ein Hackerangriff Bremsspuren in den Halbjahreszahlen, und es gibt ein neues Kursziel. Für Vorstände und Risikomanager ist das ein deutliches Signal. Dazu passt eine Studie, über die it-daily.net und AD HOC NEWS berichten: Ransomware kostet Firmen in Europa im Schnitt fast sechshundertsiebzigtausend US-Dollar an Folgekosten.
+
+Der größte Fall in Europa bleibt Griechenland. Das Steuerportal Taxisnet wurde laut Security Affairs nach einem Angriff auf Regierungssysteme vom Netz genommen. Der Generalsekretär für Informationssysteme sagt, der Angriff dauere an. Der Schutz der Bürgerdaten habe Vorrang. Laut Greek City Times und ProtoThema werden Nutzer aufgefordert, ihre Taxisnet-Passwörter zu ändern. Die Behörden verfolgen digitale Spuren, so GRland.
+
+Weitere Fälle: In Frankreich sind beim Angriff auf Gironde Numérique laut Nachrichten.fr Daten abgeflossen. In Kroatien wurden beim Angriff auf die Finanzagentur FINA laut Digital Watch Observatory persönliche Daten von Bürgern kompromittiert.
+
+Sicherheitspolitisch relevant: Die NATO hat in Estland ihre bislang größte Cyberübung abgehalten, laut Financial Times, die UNN zitiert. TVP World schreibt, dabei sei ein europaweiter Cyberangriff simuliert worden. Der Chef des britischen Auslandsgeheimdienstes MI6 wirft Russland laut The Independent Sabotage und eskalierende hybride Angriffe in Europa vor. Er warnt außerdem vor KI-gestützter Desinformation und vor dem katastrophalen Risiko, dass KI bei chemischen Waffen helfen könnte. Großbritannien strebe aber keine strategische Niederlage Russlands an. Ynetnews berichtet zudem, iranische Hacker würden KI in Angriffe auf kritische Infrastruktur im Westen einbinden.
+
+Und nun weltweit.
+
+Der staatliche südafrikanische Hafenbetreiber Transnet hat nach einem Cyberangriff höhere Gewalt erklärt. Laut Bloomberg und Informat.ro waren fünf Containerterminals lahmgelegt. Für Lieferketten mit Bezug zu Südafrika kann das Verzögerungen bedeuten.
+
+In Südkorea hat LG Energy Solution laut Korea Herald nach einem Cyberangriff seine IT-Systeme weltweit heruntergefahren. Bei Foxconn ist laut shattered.io von einer Forderung über fünfzehn Millionen Dollar und von fünfundfünfzig Gigabyte angeblich gestohlener Daten die Rede, beides unbestätigt.
+
+Im Gesundheitswesen hat die australische Monash IVF Gruppe laut BleepingComputer bestätigt, dass Angreifer Gesundheits- und Fruchtbarkeitsdaten von Patienten gestohlen haben. IVF steht für künstliche Befruchtung. CNBC sieht darin ein Muster: Von Pharmaherstellern bis zu Kinderwunschkliniken geraten sensible Patientendaten ins Visier. Ebenfalls untersucht wird ein Datenleck im Hong Kong Baptist Hospital, so The Standard. Der Händler Woolworths bestätigt laut CyberSecurityNews den Diebstahl von Kundendaten aus einer Datenbank mit vierzehn Millionen Einträgen. Der Eishockey-Weltverband IIHF meldet laut Digg einen Cyberangriff nach dem Ausschluss Russlands von der Junioren-WM.
+
+Aus Israel kommt ein interessanter Hinweis: Laut Ynetnews rüstet das Land seine Cybersicherheit auf, nachdem OpenAI und Anthropic Schwachstellen in Verschlüsselung aufgedeckt haben.
+
+Zum Schluss die Branche.
+
+Bei der Technik gibt es einen konkreten Termin. Laut Golem warnt Chrome ab März 2027 bei bestimmten Zertifikaten im Zusammenhang mit Post-Quanten-Kryptografie. Websitebetreiber sollten ihre Zertifikatsketten früh prüfen.
+
+Beim Geld bleibt der Markt für KI-Sicherheit in Bewegung. Aikido Security sammelt laut Frontier Enterprise dreihundertsiebzig Millionen US-Dollar für autonome Verteidigung ein. Method Security erhält laut Pulse 2.0 hundertvierzig Millionen Dollar bei einer Bewertung von einer Komma vier Milliarden. Varindia schreibt über eine Wette von Palo Alto Networks auf KI-gestützte Cybersicherheit im Umfang von rund viereinhalb Milliarden Dollar. CTech berichtet, israelische Cyber-Startups erreichten teils in unter hundert Tagen den Unicorn-Status. Andere Beobachter warnen laut Vietnam.vn vor einer Überhitzung im Segment der KI-Sicherheit.
+
+Auf der Konferenzseite meldet SC Media, dass Amazon auf der Hauskonferenz re:Invent seine generativen KI-Funktionen erweitert. Und die Pentagon-Initiative für Cybersicherheit bei Waffensystemen und kritischer Infrastruktur nennt Israel Defense.
+
+Das war das Briefing für heute. Prüfen Sie vor allem Ihre Backup-Systeme, Ihre Dienstleister und die Azure- und Ping-Lücken, und kommen Sie gut in die Woche.

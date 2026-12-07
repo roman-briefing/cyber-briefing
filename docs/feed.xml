@@ -10,6 +10,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 07.12.2026 (05:44) – Meldungen vom 06.12.</title>
+      <description>Guten Morgen, heute ist Montag, der 7. Dezember 2026. Das ist Ihr Briefing zur Cybersicherheit mit den Meldungen vom Sonntag.
+
+Die drei wichtigsten Punkte. Erstens: Ein Cyberangriff auf griechische Regierungssysteme dauert an, das Steuerportal Taxisnet ist betroffen. Zweitens: In Deutschland melden der Hoster webgo und der Versicherungsmakler Clark Vorfälle, bei denen auch Bankdaten betroffen sein könnten. Drittens: Das FBI warnt, dass Angreifer Künstliche Intelligenz einsetzen, um Angriffe zu automatisieren, und rät Verteidigern zu automatisierter Reaktion.
+
+Beginnen wir mit Gesetzen und Regulierung. Hier war der Tag dünn. Zu deutschen Bundes- oder Landesgesetzen sowie zu NIS2, dem Cyber Resilience Act oder DORA liegen in den Meldungen keine neuen Entwicklungen vor. Immerhin gibt es eine Nachricht aus Brüssel. Laut SC Media hat die EU-Cybersicherheitsagentur ENISA im globalen Programm für Schwachstellen-Kennungen den Status einer Root-Instanz auf oberster Ebene erreicht. Das ist das CVE-Programm, kurz für Common Vulnerabilities and Exposures. Die Meldung nennt keine weiteren Einzelheiten. Für europäische Unternehmen ist sie trotzdem interessant, weil die Koordination von Schwachstellen damit stärker in Europa verankert wird.
+
+Außerhalb der EU gab es zwei Randnotizen. In Großbritannien hält Minister Reynolds laut Unite.AI ein Gesetz, das die Entwicklung sogenannter Frontier-KI bremsen würde, für kontraproduktiv. Und in Taiwan kommen laut SC Media neue Anforderungen für Cybersicherheitsprüfungen auf Finanzinstitute zu. Hinzu kommt ein Bericht der Walsroder Zeitung, wonach eine Innenministerin private Abwehrdrohnen kritisch sieht. Details lagen dazu nicht vor.
+
+Damit zu den Vorfällen und Angriffen, zuerst die USA.
+
+Beim Versicherer Principal Financial Group hat ein Sicherheitsvorfall dazu geführt, dass das Unternehmen alle Systeme vom Netz genommen hat. Kunden erleben laut BleepingComputer seit mehreren Tagen Störungen.
+
+Der Versicherer Liberty Mutual untersucht einen Datenabfluss bei einem externen Dienstleister. Laut BleepingComputer hat eine neue Erpressergruppe namens Redwire Kunden direkt per E-Mail angeschrieben. Sie behauptet, persönliche Daten gestohlen und veröffentlicht zu haben. Ein klassischer Lieferketten-Fall, der auch für deutsche Versicherer und Dienstleister ein Lehrstück ist.
+
+Beim Lieferdienst DoorDash war laut Fox News ein KI-gestützter Angriff erfolgreich. Nach Angaben von CyberSecurityNews wurden Wohnadressen und Telefonnummern von Nutzern abgegriffen. Das Unternehmen selbst sagt laut shattered.io, vier Datenarten seien betroffen gewesen, fünf weitere nicht. Außerdem meldet der Energieversorger NRG Energy laut EnergyNow einen Datenabfluss bei Kunden. Von der Bildungsorganisation College Board heißt es, ein Cyberangriff habe deren Finanzhilfe-Dienst CSS getroffen. Die Universität Vanderbilt weicht deshalb auf Alternativen aus. Und eine katholische Highschool in Illinois sagt den Unterricht am heutigen Montag nach einem Cyberangriff ab, so CBS News.
+
+Zur Schwachstellenlage: Die US-Behörde CISA hat bestätigt, dass kritische Lücken in PingIDM und in Azure API Management aktiv ausgenutzt werden. Bundesbehörden haben bis heute, den 7. Dezember, Zeit zur Behebung. Das schließt laut MLQ auch das Erneuern von Geheimnissen wie Schlüsseln ein. Wer diese Produkte einsetzt, sollte das heute prüfen. Ebenfalls aktiv ausgenutzt werden laut SC Media Schwachstellen in Veeam. Acronis hat laut Wisevoter eine aktiv ausgenutzte Lücke in s</description>
+      <pubDate>Mon, 07 Dec 2026 05:44:10 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-07-0544</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-07-0544.mp3" length="3699216" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 06.12.2026 (05:29) – Meldungen vom 05.12.</title>
       <description>Guten Morgen, hier ist Ihr Cybersecurity-Briefing für Sonntag, den sechsten Dezember 2026, auf Basis der Meldungen vom Samstag.
 
