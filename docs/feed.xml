@@ -10,6 +10,32 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 09.12.2026 (05:58) – Meldungen vom 08.12.</title>
+      <description>Guten Morgen, heute ist Mittwoch, der 9. Dezember 2026. Willkommen zu Ihrem Cybersicherheits-Briefing mit den Meldungen vom Dienstag.
+
+Die drei wichtigsten Punkte: Erstens beschäftigen gleich mehrere deutsche Konzerne die Ermittler, vor allem Munich Re mit Ergo und der Hoster Ionos. Zweitens hat Microsoft einen Rekord-Patchday vorgelegt, doch ausgerechnet die ausgenutzte Exchange-Lücke bleibt offen. Drittens fordern Erpresser von Nestlé angeblich achtzig Millionen US-Dollar.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+In Deutschland steht eine Befugnis-Erweiterung im Fokus. Laut heise darf der Bundesnachrichtendienst bald selbst operativ tätig werden. Der Auslandsgeheimdienst plant demnach Einsätze gemeinsam mit ukrainischen Cyber- und Drohneneinheiten. Auf Landesebene meldet die Süddeutsche Zeitung für Thüringen rund neun Millionen Angriffsversuche auf die Systeme des Landes.
+
+Auf EU-Ebene gibt es eine Neuerung bei der Schwachstellenverwaltung. Laut Industrial Cyber ist die europäische Cybersicherheitsagentur ENISA jetzt neben der US-Behörde CISA und der Organisation MITRE ein sogenannter CVE Top-Level Root. Damit wächst Europas Rolle bei der Vergabe von Schwachstellen-Kennungen. Außerdem hat die EU laut Pasquale Pillitteri die Cloud-Dienste AWS und Azure erstmals als Gatekeeper benannt. Amazon will dagegen Einspruch einlegen. Die Europäische Zentralbank prüft laut Computing UK, wie gut Banken gegen KI-gestützte Cyberbedrohungen gerüstet sind. Und Politico berichtet laut einer ukrainischen Nachrichtenagentur, Europa sorge sich um eine mögliche US-Aufsicht über KI-gestützte Verschlüsselung. Dazu passt eine Meldung aus der Branche, auf die ich später komme.
+
+Ein kurzer Blick in die USA: Laut The Record soll das wichtige Informationsaustauschgesetz CISA 2015 über einen Übergangshaushalt des Repräsentantenhauses eine kurze Verlängerung bekommen. Es schützt Unternehmen rechtlich, wenn sie Bedrohungsdaten teilen.
+
+Damit zu Vorfällen und Angriffen, zuerst in den USA.
+
+Das Thema des Tages ist der Microsoft-Patchday. Laut BleepingComputer schließt Microsoft einen Rekord von eintausendfünfhunderteinundvierzig Schwachstellen, SecurityWeek und Dark Reading sprechen von mehr als eintausenddreihundert. Darunter sind zwei bereits ausgenutzte Zero-Days und eine kritische .NET-Lücke mit dem Namen NemesIIS. Laut SecurityWeek ist aber die aktiv ausgenutzte Exchange-Lücke nicht dabei. Die CISA hat die kritische Spoofing-Schwachstelle in Exchange Server mit einem CVSS-Wert von neun Komma drei in ihren Katalog ausgenutzter Lücken aufgenommen. Bundesbehörden in den USA müssen sie laut BleepingComputer bis Donnerstag entschärfen. Wer Exchange selbst betreibt, sollte die empfohlenen Gegenmaßnahmen prüfen. Auch eine kritische Azure-API-Lücke steht laut Dark Reading nun im Katalog.
+
+Das US-Außenministerium hat laut The Record einen Cyberangriff auf das Zahlungssystem für Diplomaten bestätigt. Die Berliner Zeitung schreibt von einem weltweit lahmgelegten Zahlungssystem. Die Texas Workforce Commission hält laut BleepingComputer ihr Portal für Arbeitslosengeld seit Tagen offline. Zuvor hatten Bürger gemeldet, Angreifer hätten E-Mail-Adressen, Bankdaten und MFA-Einstellungen ihrer Konten geändert.
+
+Für die Lieferkette ist HashiCorp relevant. Laut SecurityWeek missbrauchten Angreifer zwei Bot-Konten des Unternehmens und stahlen Geheimnisse, darunter Zugangsdaten zum Signieren und Ausliefern von Releases. HashiCorp hat neue Veröffentlichungen eingeschränkt und rät la</description>
+      <pubDate>Wed, 09 Dec 2026 05:58:41 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-09-0558</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-09-0558.mp3" length="3986928" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 08.12.2026 (05:33) – Meldungen vom 07.12.</title>
       <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Dienstag, den 8. Dezember 2026. Es geht um die Meldungen vom gestrigen Montag.
 
