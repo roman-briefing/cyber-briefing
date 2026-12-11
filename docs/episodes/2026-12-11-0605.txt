@@ -1,0 +1,51 @@
+Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Freitag, den elften Dezember 2026. Es basiert auf den Meldungen von gestern.
+
+Die drei wichtigsten Punkte: Erstens wird die kritische Lücke NemesIIS in ASP.NET und dem Webserver IIS massenhaft ausgenutzt, und Microsoft hat zusätzlich ein Notfall-Update für eine weitere IIS-Lücke veröffentlicht. Zweitens meldet DHL einen illegalen Zugriff auf interne Daten. Drittens sind in den USA die Arbeitslosenversicherungs-Systeme von mindestens siebzehn Bundesstaaten angegriffen worden.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+In Deutschland sind erstmals Stellungnahmen der Telekommunikationsbranche zum neuen Sicherheitskatalog der Bundesnetzagentur öffentlich geworden, laut Golem im Rahmen des EU-Notifizierungsverfahrens. Die Telekom kritisiert darin eine aus ihrer Sicht unbegründete Sicherheitseinstufung von Mobilfunk-Antennen. Auch Huawei hat sich geäußert. Für Netzbetreiber und Ausrüster ist das ein Hinweis, wohin die Anforderungen gehen könnten.
+
+Eine weitere Meldung betrifft den Datenschutz. Das Portal shattered.io berichtet über Überlegungen, die Datenschutzaufsicht zu zentralisieren: der Bundesdatenschutzbeauftragte statt sechzehn Landesbehörden. Die Meldung nennt keine Details.
+
+Auf Landesebene wirft laut tagesschau die Chefin des Berliner IT-Dienstleistungszentrums dem Senat schlechtes Krisenmanagement vor. Der WW-Kurier meldet außerdem, dass der Westerwaldkreis Anteil an bis zu 326.400 Euro für eine gemeinsame Cloud-Strategie erhält.
+
+Auf EU-Ebene stellt Estland laut Golem die Verschlüsselung für die EU-Wallet infrage. Die digitale Brieftasche ist noch nicht eingeführt, doch Estland hält das vorgesehene kryptografische Verfahren schon für überholt. Biometric Update ordnet das als Test für die Pläne zur europäischen digitalen Identität ein. Außerdem berichten Fachmedien über einen EU-Entwurf, der bei Kündigungen menschliche Entscheidungen vorschreiben würde, über einen sogenannten KIDS Act mit Mindestalter fünfzehn und verpflichtender Altersprüfung sowie über grünes Licht für den digitalen Euro mit einer Obergrenze pro Bürger. Das sind Schlagzeilen ohne nähere Angaben, aber sie zeigen, wie dicht die Regulierung derzeit wird.
+
+Nun zu Vorfällen und Angriffen, zuerst die USA.
+
+Dort steht eine Angriffswelle auf Arbeitslosenversicherungs-Systeme im Mittelpunkt. Laut SecurityWeek, die sich auf eine Quelle der Nachrichtenagentur AP berufen, sind mindestens siebzehn Bundesstaaten betroffen. Sieben haben ihre Portale vom Netz genommen. Die Angriffe sollen künstliche Intelligenz nutzen. Das US-Arbeitsministerium hat laut BleepingComputer strafrechtliche Ermittlungen eingeleitet. Texas und Maryland bestätigten Vorfälle, in Texas wurden Konten von Antragstellern übernommen. Weitere Staaten wie Kansas, Wisconsin und New Jersey melden Ausfälle, in South Carolina sind laut Lokalmedien Daten abgeflossen.
+
+Beim FBI sind nach einem Angriff der Erpressergruppe ShinyHunters im September laut BleepingComputer Daten von mindestens hunderttausend Menschen kompromittiert worden. Die Zahl dürfte deutlich höher liegen, wie die Behörde dem Kongress mitteilte. Der Abgeordnete Jamie Raskin fordert laut The Record Antworten von FBI-Chef Patel.
+
+Im Wassersektor haben Angreifer laut BleepingComputer eine neue Schadsoftware für Industrieanlagen namens TurnTag eingesetzt. Sie manipuliert Werte in Steuerungen von Rockwell Automation. SecurityWeek spricht von der zehnten bekannten ICS-Malware, also Schadsoftware für industrielle Steuerungssysteme. Sie traf weltweit über zweitausend Steuerungen, in Hunderten davon gab es Zugriffe.
+
+Außerdem hat HashiCorp, eine IBM-Tochter, laut BleepingComputer nach unbefugtem Zugriff die Cloud-Dienste von HCP Terraform ausgesetzt. Wer Terraform in der Cloud nutzt, sollte die Lage beobachten.
+
+Zu den aktiv ausgenutzten Schwachstellen. Zunächst NemesIIS: Die Lücke mit der Kennung CVE-2026-142748 und der Höchstwertung 9,8 steckt im ASP.NET Framework und im IIS-Webserver. Angreifer nutzten sie laut BleepingComputer wenige Stunden nach dem Patchday aus. Laut SecurityWeek und The Hacker News sind bereits über zweitausendzweihundert Server in mehr als zweitausend Organisationen betroffen. Golem spricht von Tausenden gekaperten Windows-Servern innerhalb von Stunden. Zusätzlich hat Microsoft laut BleepingComputer außerplanmäßig eine weitere IIS-Zero-Day-Lücke geschlossen, die bereits ausgenutzt wurde. Für diese hat die US-Behörde CISA eine Frist zum Patchen bis zum 13. Dezember gesetzt. Golem meldet zudem, dass rund fünfunddreißigtausend Exchange-Server angreifbar sind. Deutschland liegt dabei auf Platz zwei.
+
+Die CISA hat sechs aktiv ausgenutzte Lücken in ihren Katalog bekannter Schwachstellen aufgenommen, laut heise darunter F5 BIG-IP, Cisco Secure Email, .NET und WhatsApp. Bei Cisco geht es um eine Lücke im Mail-Gateway, die einem Angreifer ohne Anmeldung Root-Rechte gibt. Zudem steht ein Linux-Kernel-Fehler im Katalog, der laut SecurityWeek in Angriffen mit Unterstützung großer Sprachmodelle genutzt wurde.
+
+Fortinet warnt laut BleepingComputer vor einer ausgenutzten Lücke in FortiManager und FortiAnalyzer. Es handelt sich um eine Umgehung der Authentifizierung, sie hat die Wertung 9,6. Palo Alto Networks meldet Angriffe auf eine SAML-Lücke in PAN-OS mit der Wertung 8,3, laut heise sind Geräte aber nicht ohne Weiteres angreifbar. Bei Ivanti haben Angreifer laut The Hacker News einen Tag nach dem Patch versucht, die ITSM-Lücke mit der Höchstwertung zehn auszunutzen. Apache hat in der Version 2.4.72 eine kritische HTTP/2-Lücke geschlossen. Und für die Python-Bibliothek orjson gibt es laut Trail of Bits und OpenAI derzeit keinen Fix für Lücken, über die sich Code ausführen lässt. Prüfen Sie hier alle Kantengeräte und Webserver.
+
+Jetzt Europa, und zuerst Deutschland.
+
+DHL meldet laut heise einen illegalen Zugriff auf interne Systeme. Der Betrieb lief weiter, das Unternehmen hat den Zugriff gestoppt. Laut n-tv liefen die Angreifer über Mitarbeiterkonten, laut WirtschaftsWoche sind Daten von Geschäftskunden betroffen.
+
+Beim Portal NIUS gibt es nach heise ein neues Leck. Mehrere tausend Datensätze zu Kunden, Kontonummern und Verträge sind betroffen, womöglich über eine alte Sicherheitslücke. Correctiv zählt bereits das sechste Datenleck. Weitere Fälle sind der Angriff auf die Stadtwerke Achim, bei dem laut ZFK die Energieversorgung sicher bleibt, sowie auf das Fintech Kontist, dessen Kundenkonten laut heise betroffen sind. Dazu kommen der Onlineshop von Hagemeyer und die IT-Systeme von Siewert & Kau. Bei der Charité sind laut Security-Insider bis zu hundertvierzigtausend Kontaktdaten betroffen.
+
+Nestlé hat einen Cyberangriff bestätigt. Laut The Record und BleepingComputer wurden Daten von Beschäftigten, Verbrauchern und Geschäftspartnern abgegriffen. Zwei Gruppen reklamieren den Angriff für sich, und laut n-tv wird eine Summe von achtzig Millionen Dollar gefordert.
+
+Im übrigen Europa hat das tschechische Innenministerium laut Reuters nach einem Cyberangriff Systeme vom Netz genommen. Polens Portal ePUAP ist laut heise offline. In der Schweiz hat der Softwareanbieter Abacus laut SRF Server abgeschaltet, und bei der Rhätischen Bahn wurden rund zweiundzwanzigtausend Kunden vorsorglich informiert. Griechenland verschärft laut mehreren Medien die Schutzmaßnahmen nach einem großen, KI-gestützten Angriff.
+
+Nach dem Angriff auf Kühlschränke französischer Supermärkte, bei dem laut heise Hunderte Waren verdarben, will die EU laut Straits Times und Deccan Herald drei Iraner und eine Organisation sanktionieren. Der britische Geheimdienstchef MI6 warnt laut LBC vor russischen Cyberangriffen, die Militärkommunikation lahmlegen könnten.
+
+Weltweit: Eine große australische Supermarktkette hat laut The Record ihre Onlineplattformen vom Netz genommen, einen Zeitplan für die Wiederherstellung gibt es nicht. Beim UN-Flüchtlingshilfswerk sind laut it-daily Daten von sechshundertsechzigtausend Menschen betroffen. Forscher haben laut The Record neue Paragon-Spyware auf dem Telefon eines thailändischen Oppositionspolitikers gefunden. Laut Dark Reading griff die Gruppe Imperialis über Zugangsdaten aus einem Einbruch ein Schwesterunternehmen an. Und Microsoft beschreibt laut The Hacker News eine ClickFix-Kampagne mit falschen CAPTCHAs, die einen KI-Coding-Agenten missbraucht.
+
+Zum Schluss die Branche.
+
+Bei den Finanzierungen meldet AI Insider, dass Aikido Security dreihundertsiebzig Millionen Dollar eingesammelt hat und damit das wertvollste Cybersecurity-Startup Europas ist. Xage Security erhält laut SecurityWeek fünfundsechzig Millionen Dollar für seine Zero-Trust-Plattform und weitet sie auf KI-Agenten aus. Laut CTech verhandelt Salesforce über die Übernahme des israelischen Startups Noma für bis zu 1,7 Milliarden Dollar.
+
+Bei den Trends berichtet Golem, dass vernetzte Quantencomputer Bitcoin-Schlüssel nach einer Google-Rechnung binnen Sekunden knacken könnten. Die nötige Hardware gibt es bisher nicht. Laut IT Finanzmagazin zielt Ransomware meist auch auf Banken, und Veeam-Kunden fürchten KI-Angriffe mehr. Bei Dark Reading zeigen Forscher, dass sich Angriffs-Agenten von echten AWS-Lücken ablenken lassen, wenn man ihnen Spiele wie Tetris anbietet.
+
+Das war das Briefing für heute. Patchen Sie zuerst IIS und Ihre Kantengeräte, und ein gutes Wochenende.

@@ -10,6 +10,34 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 11.12.2026 (06:05) – Meldungen vom 10.12.</title>
+      <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Freitag, den elften Dezember 2026. Es basiert auf den Meldungen von gestern.
+
+Die drei wichtigsten Punkte: Erstens wird die kritische Lücke NemesIIS in ASP.NET und dem Webserver IIS massenhaft ausgenutzt, und Microsoft hat zusätzlich ein Notfall-Update für eine weitere IIS-Lücke veröffentlicht. Zweitens meldet DHL einen illegalen Zugriff auf interne Daten. Drittens sind in den USA die Arbeitslosenversicherungs-Systeme von mindestens siebzehn Bundesstaaten angegriffen worden.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+In Deutschland sind erstmals Stellungnahmen der Telekommunikationsbranche zum neuen Sicherheitskatalog der Bundesnetzagentur öffentlich geworden, laut Golem im Rahmen des EU-Notifizierungsverfahrens. Die Telekom kritisiert darin eine aus ihrer Sicht unbegründete Sicherheitseinstufung von Mobilfunk-Antennen. Auch Huawei hat sich geäußert. Für Netzbetreiber und Ausrüster ist das ein Hinweis, wohin die Anforderungen gehen könnten.
+
+Eine weitere Meldung betrifft den Datenschutz. Das Portal shattered.io berichtet über Überlegungen, die Datenschutzaufsicht zu zentralisieren: der Bundesdatenschutzbeauftragte statt sechzehn Landesbehörden. Die Meldung nennt keine Details.
+
+Auf Landesebene wirft laut tagesschau die Chefin des Berliner IT-Dienstleistungszentrums dem Senat schlechtes Krisenmanagement vor. Der WW-Kurier meldet außerdem, dass der Westerwaldkreis Anteil an bis zu 326.400 Euro für eine gemeinsame Cloud-Strategie erhält.
+
+Auf EU-Ebene stellt Estland laut Golem die Verschlüsselung für die EU-Wallet infrage. Die digitale Brieftasche ist noch nicht eingeführt, doch Estland hält das vorgesehene kryptografische Verfahren schon für überholt. Biometric Update ordnet das als Test für die Pläne zur europäischen digitalen Identität ein. Außerdem berichten Fachmedien über einen EU-Entwurf, der bei Kündigungen menschliche Entscheidungen vorschreiben würde, über einen sogenannten KIDS Act mit Mindestalter fünfzehn und verpflichtender Altersprüfung sowie über grünes Licht für den digitalen Euro mit einer Obergrenze pro Bürger. Das sind Schlagzeilen ohne nähere Angaben, aber sie zeigen, wie dicht die Regulierung derzeit wird.
+
+Nun zu Vorfällen und Angriffen, zuerst die USA.
+
+Dort steht eine Angriffswelle auf Arbeitslosenversicherungs-Systeme im Mittelpunkt. Laut SecurityWeek, die sich auf eine Quelle der Nachrichtenagentur AP berufen, sind mindestens siebzehn Bundesstaaten betroffen. Sieben haben ihre Portale vom Netz genommen. Die Angriffe sollen künstliche Intelligenz nutzen. Das US-Arbeitsministerium hat laut BleepingComputer strafrechtliche Ermittlungen eingeleitet. Texas und Maryland bestätigten Vorfälle, in Texas wurden Konten von Antragstellern übernommen. Weitere Staaten wie Kansas, Wisconsin und New Jersey melden Ausfälle, in South Carolina sind laut Lokalmedien Daten abgeflossen.
+
+Beim FBI sind nach einem Angriff der Erpressergruppe ShinyHunters im September laut BleepingComputer Daten von mindestens hunderttausend Menschen kompromittiert worden. Die Zahl dürfte deutlich höher liegen, wie die Behörde dem Kongress mitteilte. Der Abgeordnete Jamie Raskin fordert laut The Record Antworten von FBI-Chef Patel.
+
+Im Wassersektor haben Angreifer laut BleepingComputer eine neue Schadsoftware für Industrieanlagen namens TurnTag eingesetzt. Sie manipuliert Werte in Steuerungen von Rockwell Automation. SecurityWeek spricht von der zehnten bekannten ICS-Malware, also Schadsoftware f</description>
+      <pubDate>Fri, 11 Dec 2026 06:05:24 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-11-0605</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-11-0605.mp3" length="3620016" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 10.12.2026 (06:12) – Meldungen vom 09.12.</title>
       <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Donnerstag, den zehnten Dezember 2026. Wir blicken auf die Meldungen von Mittwoch.
 
