@@ -10,6 +10,34 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 12.12.2026 (05:55) – Meldungen vom 11.12.</title>
+      <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Samstag, den zwölften Dezember 2026, mit den Meldungen vom Freitag.
+
+Die drei wichtigsten Punkte: Erstens hat Microsoft außer der Reihe ein Update für eine weitere, bereits angegriffene Lücke im Webserver IIS veröffentlicht. Zweitens haben die Staatsanwaltschaft Oldenburg und das Landeskriminalamt Niedersachsen die Infrastruktur der Ransomware-Gruppe Chaos ausgehoben. Drittens meldet DHL einen unbefugten Datenzugriff über zwei interne Konten, und in Tschechien legt ein Cyberangriff Teile der Verwaltung lahm.
+
+Zuerst zu Gesetzen und Regulierung.
+
+In Nordrhein-Westfalen rücken das Land und das Bundesamt für Sicherheit in der Informationstechnik, kurz BSI, in der Cyberabwehr enger zusammen. Das meldet it-daily. Details nennt die Meldung nicht. Aus einem Landtag berichtet die Frankenpost von einer Anhörung. Experten fordern dort mehr Geld für IT-Sicherheit.
+
+Auf EU-Ebene hat die Kommission eine sogenannte Grand Challenge gestartet. Es geht um KI-gestützte Behebung von Schwachstellen. Laut Brussels Times stehen dafür fünfzehn Millionen Euro bereit. Zum Cyber Resilience Act, also dem europäischen Gesetz für die Sicherheit vernetzter Produkte, schreibt IoT Insider: Es ist noch ein Jahr bis zur Frist, aber viele Hersteller hinken bei der Umsetzung hinterher. Außerdem hat die EU laut UkrMedia Sanktionen gegen iranische Hacker verhängt. Sie sollen Kühlanlagen von Supermärkten angegriffen haben. Und die EU und Großbritannien haben ihren vierten Cyber-Dialog geführt, wie das Digital Watch Observatory berichtet.
+
+Ein Blick in die USA: Laut einer Analyse der Kanzlei Hunton Andrews Kurth soll das Informationsaustausch-Gesetz CISA 2015 per Übergangshaushalt bis März 2027 verlängert werden. Der Verteidigungshaushalt sieht sogar zehn Jahre vor. Gleichzeitig wirft der Generalinspekteur des Heimatschutzministeriums der US-Behörde CISA vor, Werkzeuge nicht getestet zu haben, die an fast hundert Bundesbehörden gingen. Das berichtet The Record. Es geht um das Überwachungsprogramm CDM.
+
+Nun zu Vorfällen und Angriffen, zuerst die USA.
+
+Dort ist die Lage bei den Arbeitslosenversicherungen angespannt. Laut Golem sind die Systeme in siebzehn Bundesstaaten betroffen. Auffällig oft wurden Bankdaten geändert, und es gingen sogar Anträge im Namen Verstorbener ein. Maryland hat laut New York Times den Notstand ausgerufen. Das Arbeitsministerium koordiniert sich mit den Bundesstaaten, so The Record. Kansas vermutet einen KI-gestützten Angriff, berichtet der Kansas Reflector.
+
+Beim FBI wurden laut Golem und SecurityWeek bei einem Hack des Karriereportals Daten von mindestens hunderttausend Menschen erbeutet. Golem nennt die Gruppe Shinyhunters. Betroffen sind demnach auch Bundesrichter und Mitarbeiter des Weißen Hauses. BleepingComputer meldet außerdem, dass Unbekannte in das US Cyber Command eingedrungen sein sollen.
+
+Der Finanzkonzern Principal ist seit dem dritten Dezember offline. Laut The Record können Millionen Kunden nicht auf ihre Altersvorsorgekonten zugreifen. Beim Kreditanbieter Avant sind nach SecurityWeek knapp elf Millionen Menschen betroffen.
+
+GitHub hat seine Untersuchung des Vorfalls vom Mai abgeschlossen. Laut BleepingComputer wurden rund 4.300 interne Repositories kopiert, etwa fünfhundert mehr als zunächst gemeldet. Laut SecurityWeek waren auch Kundendaten darunter. Bei HashiCorp sind laut heise sensible Daten abgeflossen. Es gibt keinen Hinweis auf kompromittierte Softwarepakete, aber der Diens</description>
+      <pubDate>Sat, 12 Dec 2026 05:55:19 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-12-0555</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-12-0555.mp3" length="3296448" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 11.12.2026 (06:05) – Meldungen vom 10.12.</title>
       <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Freitag, den elften Dezember 2026. Es basiert auf den Meldungen von gestern.
 

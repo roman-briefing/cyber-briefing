@@ -1,0 +1,47 @@
+Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Samstag, den zwölften Dezember 2026, mit den Meldungen vom Freitag.
+
+Die drei wichtigsten Punkte: Erstens hat Microsoft außer der Reihe ein Update für eine weitere, bereits angegriffene Lücke im Webserver IIS veröffentlicht. Zweitens haben die Staatsanwaltschaft Oldenburg und das Landeskriminalamt Niedersachsen die Infrastruktur der Ransomware-Gruppe Chaos ausgehoben. Drittens meldet DHL einen unbefugten Datenzugriff über zwei interne Konten, und in Tschechien legt ein Cyberangriff Teile der Verwaltung lahm.
+
+Zuerst zu Gesetzen und Regulierung.
+
+In Nordrhein-Westfalen rücken das Land und das Bundesamt für Sicherheit in der Informationstechnik, kurz BSI, in der Cyberabwehr enger zusammen. Das meldet it-daily. Details nennt die Meldung nicht. Aus einem Landtag berichtet die Frankenpost von einer Anhörung. Experten fordern dort mehr Geld für IT-Sicherheit.
+
+Auf EU-Ebene hat die Kommission eine sogenannte Grand Challenge gestartet. Es geht um KI-gestützte Behebung von Schwachstellen. Laut Brussels Times stehen dafür fünfzehn Millionen Euro bereit. Zum Cyber Resilience Act, also dem europäischen Gesetz für die Sicherheit vernetzter Produkte, schreibt IoT Insider: Es ist noch ein Jahr bis zur Frist, aber viele Hersteller hinken bei der Umsetzung hinterher. Außerdem hat die EU laut UkrMedia Sanktionen gegen iranische Hacker verhängt. Sie sollen Kühlanlagen von Supermärkten angegriffen haben. Und die EU und Großbritannien haben ihren vierten Cyber-Dialog geführt, wie das Digital Watch Observatory berichtet.
+
+Ein Blick in die USA: Laut einer Analyse der Kanzlei Hunton Andrews Kurth soll das Informationsaustausch-Gesetz CISA 2015 per Übergangshaushalt bis März 2027 verlängert werden. Der Verteidigungshaushalt sieht sogar zehn Jahre vor. Gleichzeitig wirft der Generalinspekteur des Heimatschutzministeriums der US-Behörde CISA vor, Werkzeuge nicht getestet zu haben, die an fast hundert Bundesbehörden gingen. Das berichtet The Record. Es geht um das Überwachungsprogramm CDM.
+
+Nun zu Vorfällen und Angriffen, zuerst die USA.
+
+Dort ist die Lage bei den Arbeitslosenversicherungen angespannt. Laut Golem sind die Systeme in siebzehn Bundesstaaten betroffen. Auffällig oft wurden Bankdaten geändert, und es gingen sogar Anträge im Namen Verstorbener ein. Maryland hat laut New York Times den Notstand ausgerufen. Das Arbeitsministerium koordiniert sich mit den Bundesstaaten, so The Record. Kansas vermutet einen KI-gestützten Angriff, berichtet der Kansas Reflector.
+
+Beim FBI wurden laut Golem und SecurityWeek bei einem Hack des Karriereportals Daten von mindestens hunderttausend Menschen erbeutet. Golem nennt die Gruppe Shinyhunters. Betroffen sind demnach auch Bundesrichter und Mitarbeiter des Weißen Hauses. BleepingComputer meldet außerdem, dass Unbekannte in das US Cyber Command eingedrungen sein sollen.
+
+Der Finanzkonzern Principal ist seit dem dritten Dezember offline. Laut The Record können Millionen Kunden nicht auf ihre Altersvorsorgekonten zugreifen. Beim Kreditanbieter Avant sind nach SecurityWeek knapp elf Millionen Menschen betroffen.
+
+GitHub hat seine Untersuchung des Vorfalls vom Mai abgeschlossen. Laut BleepingComputer wurden rund 4.300 interne Repositories kopiert, etwa fünfhundert mehr als zunächst gemeldet. Laut SecurityWeek waren auch Kundendaten darunter. Bei HashiCorp sind laut heise sensible Daten abgeflossen. Es gibt keinen Hinweis auf kompromittierte Softwarepakete, aber der Dienst HCP Terraform war zeitweise offline.
+
+Wichtig für Admins: Die CISA warnt laut heise vor Angriffen auf FortiManager, IIS, PAN-OS und TeamCity. Die neue IIS-Lücke ist laut The Hacker News eine Codeausführungslücke. Sie ist bereits ausgenutzt. Die Angriffswelle NemesIIS hat laut dem Bericht über dreitausend Server getroffen. Laut Dark Reading reicht Patchen allein womöglich nicht, weil Angreifer ASP.NET-Schlüssel abgreifen. Laut SecurityWeek gibt es über zwei Millionen aus dem Internet erreichbare IIS-Server. F5 warnt vor ausgenutzten Zero-Days in BIG-IP APM. Bei Palo Alto wird eine frisch gepatchte SAML-Lücke angegriffen. Citrix hat sechs kritische NetScaler-Lücken geschlossen, so The Hacker News.
+
+Nun nach Europa, zunächst Deutschland.
+
+Bei DHL haben Dritte über zwei interne Konten Daten abgerufen. Laut Golem und WDR betrifft das Informationen aus dem Geschäftskunden- und Personalbereich. CHIP berichtet, auch Kundendaten seien betroffen gewesen. Die Munich Re fährt laut IT Finanzmagazin nach Cyberangriffen ihre Systeme wieder hoch. Die Seite von Ergo zeigt noch Wartungsarbeiten an. Die Jugendherbergen warnen nach einem Cyberangriff vor Phishing per WhatsApp, laut heise. Im hessischen Alsbach-Hähnlein sind nach einem Angriff aufs Rathaus laut Frankfurter Rundschau hunderte Gigabyte Bürgerdaten im Darknet gelandet. Die Gemeinde warnt die Bevölkerung. Das Fintech Kontist wird laut Handelsblatt von Kunden für den Umgang mit einem Cyberangriff kritisiert.
+
+Der Lebensmittelkonzern Nestlé hat laut Berliner Zeitung einen Datendiebstahl bestätigt. Die Hacker fordern achtzig Millionen Dollar.
+
+Zu den Strafverfolgern: Die Ermittler aus Oldenburg und Niedersachsen haben laut BleepingComputer die Seiten der Gruppe Chaos beschlagnahmt. Sie bestätigen eine Verbindung zur Gruppe BlackSuit, die im Juli 2025 zerschlagen wurde. SecurityWeek meldet vier Festnahmen in der Ukraine.
+
+Bei Ryanair wurden laut BleepingComputer über den Zahlungsdienstleister APEXX Daten von rund fünfhunderttausend Passagieren offengelegt. Das Innenministerium in Tschechien hat seine IT-Systeme vorsorglich vom Netz genommen. Laut BleepingComputer sprach die Regierung von einem sehr schweren und mächtigen Angriff. Laut Anadolu sind Pässe, Ausweise und Führerscheine betroffen. In Griechenland sollen nach Angriffen auf Ministerien und E-Government-Systeme Millionen Bürger ihre Passwörter ändern. Das ganze Ausmaß ist laut heise völlig unklar. Aus der Schweiz meldet Blick einen Angriff auf die Mobiliar mit über zehntausend betroffenen Versicherten.
+
+Ein Sicherheitsforscher will laut heise und The Record Zugriff auf Passdaten von Prominenten und Politikern gehabt haben. Er brach demnach in Einreise-Systeme von sechs Ländern ein. Die britische Regierung prüft den Fall.
+
+Weltweit: In Australien beschäftigt eine Serie von Angriffen die Politik. Laut Insurance Journal trifft sich der Premierminister mit Chefs von KI-Firmen. Der Händler Woolworths hat laut FreshPlaza seine Lieferungen nach einem Cyberangriff wieder aufgenommen. Am Flughafen Changi in Singapur wurden laut SecurityWeek Daten von 1,7 Millionen Reisenden betroffen. Laut Citizen Lab wurde das iPhone eines thailändischen Oppositionsführers mehrfach mit Paragon-Spyware infiziert. Teile davon überleben Neustarts und Updates.
+
+Und noch einige Schwachstellen: Zwei sehr alte Lücken im Linux-Kernel erlauben laut Golem Rechteausweitung, auch unter Android. Samba hat laut heise Sicherheitsupdates veröffentlicht. In der Python-Bibliothek Orjson mit rund 238 Millionen Downloads im Monat bleiben laut BleepingComputer kritische Lücken offen. Der Maintainer reagiert laut Golem seit Monaten nicht.
+
+Zum Schluss die Branche.
+
+Bei den Finanzierungen sticht Aikido Security heraus. Laut SecurityBrief hat das Unternehmen dreihundertsiebzig Millionen Dollar bei einer Bewertung von vier Milliarden Dollar eingesammelt. Bei den Übernahmen: Laut Beinsure verhandelt Salesforce über den Kauf des KI-Sicherheitsanbieters Noma Security für rund 1,7 Milliarden Dollar. Securonix übernimmt laut Hoodline Cybersecurity-Einheiten von OpenText für achthundert Millionen Dollar. Palo Alto Networks hat laut shattered.io drei israelische Firmen für zusammen rund siebzig Millionen Dollar gekauft.
+
+Als Trend bleibt die Quantenfrage. Laut heise beschreibt ein Forschungsmanuskript von Google, wie vernetzte Quantencomputer Bitcoin in einundzwanzig Sekunden knacken könnten, aber die Hardware existiert nicht. IBM will laut SecurityWeek sein Geschäft mit Post-Quanten-Sicherheit ausbauen. Eine Veeam-Studie sieht laut All About Security KI-Angriffe 2027 als größte Datenbedrohung, vor Ransomware. Zu Messen und Konferenzen liegt heute nichts Relevantes vor.
+
+Das war das Briefing für heute. Kommen Sie gut durchs Wochenende, und prüfen Sie vor allem Ihre IIS-Server.
