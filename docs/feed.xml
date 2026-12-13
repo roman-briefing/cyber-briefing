@@ -10,6 +10,24 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 13.12.2026 (06:33) – Meldungen vom 12.12.</title>
+      <description>Guten Morgen. Heute ist Sonntag, der dreizehnte Dezember zweitausendsechsundzwanzig. Hier ist Ihr Briefing zur Cybersicherheit mit den Meldungen vom Samstag.
+
+Die drei wichtigsten Punkte. Erstens: Über den Zahlungsdienstleister Apexx sind Daten von mehr als fünfhunderttausend Fluggästen bei Ryanair, Wizz Air und Jet2 abgeflossen. Zweitens: In den USA erklärt Maryland nach einem KI-gestützten Angriff den Notstand, und mehrere Bundesstaaten kämpfen mit Ausfällen. Drittens: Der Baumarkt Obi meldet einen unbefugten Zugriff auf Bestelldaten, und in Tschechien liegen Behördensysteme lahm.
+
+Zunächst zu Gesetzen und Regulierung. Zu deutschen Bundes- und Landesgesetzen gab es gestern nichts Berichtenswertes. Auch zu NIS2, dem Cyber Resilience Act oder DORA lagen keine Meldungen vor. Auf EU-Ebene gab es dennoch einige Punkte. Die EU hat laut Berichten eine Einigung zum digitalen Euro erzielt. Die Europäische Zentralbank prüft nach einem Bericht von Tokenpost ein sogenanntes krypto-agiles Design für dessen Sicherheit. Das heißt, Verschlüsselungsverfahren sollen sich später austauschen lassen. Außerdem haben sich die Mitgliedstaaten laut Medical Buyer auf eine Überarbeitung der Medizinprodukte-Verordnung geeinigt. Die Brussels Times berichtet von einer neuen KI-Cybersicherheits-Challenge der EU, die mit fünfzehn Millionen Euro ausgestattet ist. Sie soll helfen, Schwachstellen in Software zu finden. Aus dem Europaparlament kommt laut Highways News die Forderung, vernetzte Fahrzeuge des Herstellers BYD sicherheitlich zu prüfen. Und ein Bericht der OECD sieht laut Wisevoter den europäischen Gesundheitssektor bei Cybervorfällen an erster Stelle.
+
+Nun zu Vorfällen und Angriffen, zuerst in den USA. Dort dominiert das Thema KI-gestützte Angriffe auf staatliche Stellen. Maryland hat laut Maryland Daily Record und Die Zeit den Notstand ausgerufen. Anlass ist ein KI-Angriff auf die Website der Arbeitslosenversicherung. Das Portal Pasquale Pillitteri berichtet außerdem, 81 Regierungsserver seien in weniger als dreizehn Stunden mit KI gehackt worden. Das ist eine einzelne Quelle, die Meldung sollten Sie mit Vorsicht behandeln. Laut Alaska Beacon wurde das Zahlungssystem der Landesregierung von Alaska im Zuge eines Angriffs auf mehrere Bundesstaaten abgeschaltet. Der Boston Globe berichtet, das Buchhaltungssystem von Massachusetts sei offline, nachdem ein kanadischer Dienstleister einen Cyberangriff vermutet. Beinsure meldet einen mutmaßlichen Angriff auf Vimo, der Krankenversicherungs-Marktplätze in neun Bundesstaaten stört. Die Sozialversicherungsbehörde hat laut Chicago Tribune manche Verbindungen zu den Bundesstaaten gekappt. Präsident Trump ordnet laut Federal News Network und Boston Globe an, Sicherheitslücken in den Bundesbehörden rasch zu schließen, und verlangt eine Überprüfung der Bundes-Cybersicherheit.
+
+Dazu passt eine unangenehme Nachricht. Laut Washington Post und weiteren Medien hat die US-Cybersicherheitsbehörde CISA, die Cybersecurity and Infrastructure Security Agency, Sicherheitswerkzeuge bei sechsundneunzig Behörden eingeführt, ohne sie vorgeschrieben zu testen. Das geht aus einem Bericht der Aufsichtsstelle des Heimatschutzministeriums hervor.
+
+Bei Unternehmen gab es mehrere Meldungen. Deloitte bestätigt laut Big4News einen Angriff auf Gehaltsdaten von US-Beschäftigten. SC Media berichtet, bei dem Finanzdienstleister Avant seien Daten von rund elf Millionen Menschen betroffen. Der Weltfußballverband FIFA bestätigt laut Mashable einen Cybera</description>
+      <pubDate>Sun, 13 Dec 2026 06:33:36 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-13-0633</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-13-0633.mp3" length="3394368" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 12.12.2026 (05:55) – Meldungen vom 11.12.</title>
       <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Samstag, den zwölften Dezember 2026, mit den Meldungen vom Freitag.
 
