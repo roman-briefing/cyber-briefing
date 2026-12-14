@@ -10,6 +10,32 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 14.12.2026 (06:15) – Meldungen vom 13.12.</title>
+      <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Montag, den 14. Dezember 2026. Grundlage sind die Meldungen vom Sonntag.
+
+Die drei wichtigsten Punkte. Erstens: Nach einem Hackerangriff auf die Berliner Verwaltung ist laut Tagesspiegel auch die Senatskanzlei von einem Datenleck betroffen. Zweitens: In Tschechien musste das Innenministerium nach einem Cyberangriff vom Netz, einzelne Dienste laufen inzwischen wieder. Drittens: Über einen Zahlungsdienstleister wurden Daten von mehr als fünfhunderttausend Kunden von Ryanair, Wizz Air und Jet2 abgegriffen.
+
+Zunächst zu Gesetzen und Regulierung. Zu deutschen Bundes- oder Landesgesetzen liegen aus den Meldungen von gestern keine relevanten Nachrichten vor. Auch zu NIS2, dem Cyber Resilience Act oder DORA gibt es nichts Neues.
+
+Einige Randthemen aus Europa gibt es trotzdem. Das Portal Technology Org fragt, welche Staaten bis zum vierundzwanzigsten Dezember mit der europäischen digitalen Identitätsbrieftasche, der EU Digital Identity Wallet, bereit sein werden. Pasquale Pillitteri beschäftigt sich mit der Frage, ob der digitale Euro vor Quantencomputern sicher ist, und berichtet, was die Europäische Zentralbank dazu sagt. Aus Australien meldet Dosya Haber, dass dort nach großen Datenpannen strengere Datenschutzregeln nach EU-Vorbild erwogen werden. Und laut BleepingComputer zieht Cloudflare seinen öffentlichen DNS-Dienst 1.1.1.1 zum zweiten Januar 2027 aus Belgien zurück. Hintergrund ist eine Gerichtsanordnung, nach der der Dienst den Zugang zu urheberrechtsverletzenden Websites sperren müsste. DNS steht für Domain Name System, also die Übersetzung von Webadressen in IP-Adressen.
+
+Damit zu Vorfällen und Angriffen, zuerst aus den USA.
+
+In Mississippi untersucht das Verkehrsministerium, MDOT, einen Cybersicherheitsvorfall mit möglichem Datenabfluss. Das berichten viele lokale Sender übereinstimmend, etwa WLBT und WTOK. Das Ausmaß wird noch geprüft.
+
+Die Sozialversicherungsbehörde, die Social Security Administration, hat laut ABC7 Chicago einige Rechnerverbindungen zu Bundesstaaten gekappt. Grund sind Cyberangriffe. Weitere Details nennt die Meldung nicht.
+
+Der Lieferdienst DoorDash meldet laut Mashable eine massive Datenpanne. Betroffen sein sollen zweihundertsiebzig Millionen Kunden. Der Finanzdienstleister Principal hat nach einem Cybervorfall laut Pasquale Pillitteri 401(k)-Rentenkonten gesperrt. Das sind betriebliche Altersvorsorgekonten.
+
+Dazu kommt ein Thema, das die Behördenlage prägt: Angriffe mit KI-Unterstützung. NewsBytes berichtet, mehr als achtzig US-Regierungswebsites seien mithilfe von KI innerhalb weniger Stunden kompromittiert worden. Limapagi schreibt, KI-Werkzeuge beschleunigten Angriffe auf US-Regierungssysteme. Als Reaktion habe Präsident Trump laut Crypto Briefing Bundesbehörden angewiesen, KI zur Cyberabwehr einzusetzen. Laut Tokenpost enthält sein Cybersicherheits-Memorandum Fristen für die Behörden. Zugleich meldet OzarksFirst, eine Bundesbehörde für Cybersicherheit habe Tests ausgelassen und damit möglicherweise sechsundneunzig Behörden einem Risiko ausgesetzt.
+
+Bei den Schwachstellen: Laut Security Affairs hat die US-Behörde CISA eine Lücke in Vite in ihren Katalog bekannter, aktiv ausgenutzter Schwachstellen aufgenommen, kurz KEV. Citrix hat laut Pasquale Pillitteri Patches für sechs kritische NetScaler-Lücken veröffentlicht. Und shattered.io meldet eine Schwachstelle in Outlook Web Access für Exchange, für die es noch keinen Fix gebe. Wer solche Systeme betreib</description>
+      <pubDate>Mon, 14 Dec 2026 06:15:40 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-14-0615</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-14-0615.mp3" length="3346128" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 13.12.2026 (06:33) – Meldungen vom 12.12.</title>
       <description>Guten Morgen. Heute ist Sonntag, der dreizehnte Dezember zweitausendsechsundzwanzig. Hier ist Ihr Briefing zur Cybersicherheit mit den Meldungen vom Samstag.
 

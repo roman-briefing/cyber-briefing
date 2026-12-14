@@ -1,0 +1,55 @@
+Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Montag, den 14. Dezember 2026. Grundlage sind die Meldungen vom Sonntag.
+
+Die drei wichtigsten Punkte. Erstens: Nach einem Hackerangriff auf die Berliner Verwaltung ist laut Tagesspiegel auch die Senatskanzlei von einem Datenleck betroffen. Zweitens: In Tschechien musste das Innenministerium nach einem Cyberangriff vom Netz, einzelne Dienste laufen inzwischen wieder. Drittens: Über einen Zahlungsdienstleister wurden Daten von mehr als fünfhunderttausend Kunden von Ryanair, Wizz Air und Jet2 abgegriffen.
+
+Zunächst zu Gesetzen und Regulierung. Zu deutschen Bundes- oder Landesgesetzen liegen aus den Meldungen von gestern keine relevanten Nachrichten vor. Auch zu NIS2, dem Cyber Resilience Act oder DORA gibt es nichts Neues.
+
+Einige Randthemen aus Europa gibt es trotzdem. Das Portal Technology Org fragt, welche Staaten bis zum vierundzwanzigsten Dezember mit der europäischen digitalen Identitätsbrieftasche, der EU Digital Identity Wallet, bereit sein werden. Pasquale Pillitteri beschäftigt sich mit der Frage, ob der digitale Euro vor Quantencomputern sicher ist, und berichtet, was die Europäische Zentralbank dazu sagt. Aus Australien meldet Dosya Haber, dass dort nach großen Datenpannen strengere Datenschutzregeln nach EU-Vorbild erwogen werden. Und laut BleepingComputer zieht Cloudflare seinen öffentlichen DNS-Dienst 1.1.1.1 zum zweiten Januar 2027 aus Belgien zurück. Hintergrund ist eine Gerichtsanordnung, nach der der Dienst den Zugang zu urheberrechtsverletzenden Websites sperren müsste. DNS steht für Domain Name System, also die Übersetzung von Webadressen in IP-Adressen.
+
+Damit zu Vorfällen und Angriffen, zuerst aus den USA.
+
+In Mississippi untersucht das Verkehrsministerium, MDOT, einen Cybersicherheitsvorfall mit möglichem Datenabfluss. Das berichten viele lokale Sender übereinstimmend, etwa WLBT und WTOK. Das Ausmaß wird noch geprüft.
+
+Die Sozialversicherungsbehörde, die Social Security Administration, hat laut ABC7 Chicago einige Rechnerverbindungen zu Bundesstaaten gekappt. Grund sind Cyberangriffe. Weitere Details nennt die Meldung nicht.
+
+Der Lieferdienst DoorDash meldet laut Mashable eine massive Datenpanne. Betroffen sein sollen zweihundertsiebzig Millionen Kunden. Der Finanzdienstleister Principal hat nach einem Cybervorfall laut Pasquale Pillitteri 401(k)-Rentenkonten gesperrt. Das sind betriebliche Altersvorsorgekonten.
+
+Dazu kommt ein Thema, das die Behördenlage prägt: Angriffe mit KI-Unterstützung. NewsBytes berichtet, mehr als achtzig US-Regierungswebsites seien mithilfe von KI innerhalb weniger Stunden kompromittiert worden. Limapagi schreibt, KI-Werkzeuge beschleunigten Angriffe auf US-Regierungssysteme. Als Reaktion habe Präsident Trump laut Crypto Briefing Bundesbehörden angewiesen, KI zur Cyberabwehr einzusetzen. Laut Tokenpost enthält sein Cybersicherheits-Memorandum Fristen für die Behörden. Zugleich meldet OzarksFirst, eine Bundesbehörde für Cybersicherheit habe Tests ausgelassen und damit möglicherweise sechsundneunzig Behörden einem Risiko ausgesetzt.
+
+Bei den Schwachstellen: Laut Security Affairs hat die US-Behörde CISA eine Lücke in Vite in ihren Katalog bekannter, aktiv ausgenutzter Schwachstellen aufgenommen, kurz KEV. Citrix hat laut Pasquale Pillitteri Patches für sechs kritische NetScaler-Lücken veröffentlicht. Und shattered.io meldet eine Schwachstelle in Outlook Web Access für Exchange, für die es noch keinen Fix gebe. Wer solche Systeme betreibt, sollte das prüfen. Außerdem berichtet CyberSecurityNews von einer Störung bei Microsoft Azure, die virtuelle Maschinen und Datenbanken in mehreren Regionen betraf. Sophos beschreibt zudem, wie die Malware NemesIIS zu mehreren Ransomware-Familien führt.
+
+Nun nach Europa, und damit zu den Lagen, die Deutschland direkt betreffen.
+
+In Berlin gibt es laut Tagesspiegel einen Hackerangriff auf die Verwaltung. Auch die Senatskanzlei ist von einem Datenleck betroffen. Mehr geben die vorliegenden Meldungen dazu nicht her. Bleiben Sie hier dran.
+
+In Ispringen hat ein Medizintechnik-Unternehmen laut PZ-news nach einem Hackerangriff einen IT-Ausfall gemeldet, mit weitreichenden Folgen.
+
+Außerdem berichten die New Voice of Ukraine, Kyiv Post und Ukrinform, dass ein deutsches Werk des ukrainischen Herstellers der Bars-Drohnen Ziel eines Cyberangriffs und einer Überwachung wurde, und zwar in der ersten Betriebswoche. Für Rüstungs- und Zulieferbetriebe in Deutschland ist das ein deutliches Warnsignal.
+
+In Tschechien ist laut Golem das Innenministerium nach einem Cyberangriff vom Netz gegangen. Around Prague listet inzwischen auf, welche Dienste wieder online sind.
+
+In Südtirol arbeitet das Land laut Unsertirol24 an der Absicherung seiner IT-Systeme. Die Linux User Group Bozen fordert nach dem Angriff laut Südtirol News und RaiNews mehr digitale Unabhängigkeit.
+
+Im Vereinigten Königreich hat die Atomenergiebehörde UKAEA nach einem Cybervorfall vorsorglich Microsoft-Dienste abgeschaltet, so heise. Die Lage sei unter Kontrolle. Die Kronen Zeitung schreibt, die Standorte seien sicher. Laut Welt Stimme ist der Angriff seit Mittwoch unter Kontrolle.
+
+Bei den Fluggesellschaften ist laut Golem Security ein Zahlungsdienstleister von Ryanair gehackt worden. Gestohlen wurden Namen, Adressen und Buchungsnummern von rund fünfhunderttausend Menschen. Die WirtschaftsWoche und CEO Economy sprechen von mehr als fünfhundertfünfundsiebzigtausend Betroffenen bei Ryanair, Wizz Air und Jet2. Das Muster ist typisch: Ein einzelner Dienstleister wird zum Einfallstor für mehrere Kunden. Bota Sot nennt außerdem einen Angriff auf drei britische Flughäfen mit Daten von acht Komma sieben Millionen Passagieren. Diese Zahl stammt aus nur einer Quelle.
+
+In Griechenland stören laut Vietnam.vn Ransomware-Angriffe den Betrieb zahlreicher Apotheken. Al-Bawaba meldet, Großbritannien führe Cyberangriffe gegen Russland durch und störe Satelliten.
+
+Nun weltweit.
+
+Die Hackergruppe StormBamboo, die China zugeordnet wird, nutzt laut The Hacker News Köder zu den Fluten in Nepal und Tibet vom August. Mit Spearphishing zielt sie auf tibetische Organisationen, über zweihundert Ziele werden genannt, und will das Implantat Sliver installieren. Das Sicherheitsunternehmen Volexity ordnet die Kampagne dem Cluster StormBamboo zu.
+
+In Südkorea bestätigt Samsung Securities laut Vietnam.vn ein Datenleck bei Kundenpasswörtern. Der Lebensmittelhersteller Pulmuone meldet laut UPI eine Panne bei rund fünfhundertsiebzigtausend Kunden. Zu Tving ist die Untersuchung eines Datenlecks abgeschlossen, Sanktionen sind für das erste Quartal geplant. Das berichtet 재경일보.
+
+Beim Spiel EVE Online hat der Entwickler laut Eurogamer den Abfluss von Account- und Charakterdaten bestätigt. Kotaku und Polygon berichten, dass E-Mail-Adressen und teils echte Namen mit Spielerkonten verknüpft sind. Beim E-Sport-Team Fnatic zählt Have I Been Pwned laut ad-hoc-news knapp zweihundertsiebzigtausend Konten. Die australische Regional Australia Bank untersucht einen Angriff mit möglichem Datenabfluss. Und Unofficial Networks berichtet, Hacker hätten Skifahrerdaten bei einem Ticketing-Anbieter gestohlen, den rund hundertfünfzig Skigebiete nutzen.
+
+Zum Schluss die Branche.
+
+Messen und Konferenzen gibt es heute nicht zu vermelden.
+
+Bei den Trends dominiert KI. Microsofts Präsident Brad Smith warnt laut Washington Examiner vor einem perfekten Sturm, weil KI der Cybersicherheit davonlaufe. Laut TradingView fordert er den US-Kongress zugleich auf, die KI-Regulierung zu beschleunigen. BigGo Finance zitiert einen Experten des chinesischen Unternehmens Baize Yuzhi: Ein Student habe mit KI allein einen Exploit zum Ausbruch aus einer virtuellen Maschine geschrieben, die Verteidigung halte nur knapp mit. Golem berichtet über einen Test mit Klassikern wie Tetris und Nethack. KI-Agenten lassen sich damit von Angriffen ablenken, wenn man ihnen im Gegenzug einen Admin-Key verspricht. Und Silicon.de fragt, wie lange ein Betrieb ohne seine Daten nach einem Ransomware-Angriff durchhält.
+
+Bei Finanzierungen und Übernahmen: Laut CTech verhandelt SailPoint über den Kauf des israelischen Start-ups Akeyless für bis zu vierhundert Millionen Dollar. Zafran Security sammelt laut Globes Geld bei einer Bewertung von einer Milliarde Dollar ein. Defendify hat laut Pulse 2.0 acht Millionen Dollar in einer Series-B-Runde erhalten, für seine KI-gestützte Sicherheitsplattform.
+
+Das war das Briefing für heute, bleiben Sie wachsam und einen guten Start in die Woche.
