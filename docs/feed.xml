@@ -10,6 +10,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 15.12.2026 (06:09) – Meldungen vom 14.12.</title>
+      <description>Guten Morgen, heute ist Dienstag, der fünfzehnte Dezember. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen von gestern.
+
+Die drei wichtigsten Punkte. Erstens: Ermittler aus zwölf Ländern haben die Infrastruktur der Ransomware-Gruppe Akira zerschlagen, das Landeskriminalamt Baden-Württemberg war beteiligt. Zweitens: Beim Rhysida-Angriff auf die Berliner Verwaltung ist auch die Senatskanzlei betroffen, und der Streit über das Krisenmanagement geht weiter. Drittens: Eine kritische Lücke in Microsofts IIS-Webserver, genannt NemesIIS, wird breit ausgenutzt, darunter bei US-Behörden.
+
+Zuerst zu Gesetzen und Regulierung.
+
+Zu deutschen Bundesgesetzen gab es gestern nichts Substanzielles in den Meldungen. Auf Landesebene meldet All About SECURITY, dass der Chaos Computer Club beim Polizeigesetz in Schleswig-Holstein eine Streichung fordert. Welche Passagen genau gemeint sind, geht aus der Meldung nicht hervor.
+
+Auf EU-Ebene gibt es mehrere Signale. Laut IT Pro sind Organisationen in Europa auf den Cyber Resilience Act schlecht vorbereitet. Dieser Rechtsakt verpflichtet Hersteller von Produkten mit digitalen Elementen zu Sicherheitsanforderungen. Das Smart Water Magazine berichtet, dass die NIS2-Richtlinie die klassische Fernwartung von Wasser- und Energienetzen auf die Probe stellt. Für Betreiber kritischer Infrastruktur ist das ein konkreter Prüfauftrag. Laut Traders Union schlägt die EU-Kommission mehr Geld für Cybersicherheit vor. PPC Land schreibt, dass die EU fünfzehn Millionen Euro in KI investiert, die Softwarelücken so schnell beheben soll, wie sie gefunden werden. Und Legal 500 meldet, dass beim AI Act neue Anforderungen zu Transparenz und verbotenen Praktiken in Kraft treten.
+
+Jetzt zu Vorfällen und Angriffen, zuerst die USA.
+
+Dort steht die NemesIIS-Lücke im Mittelpunkt. Laut SecurityWeek wurden US-Regierungsserver in KI-gestützten Angriffen kompromittiert. Ein chinesischsprachiger Akteur setzte demnach vermutlich das Penetrationstest-Framework Artex ein, um Webshells zu platzieren. Gleichzeitig begannen Ransomware-Gruppen, die Lücke auszunutzen. Reuters-nahe Berichte, die KCRA aufgreift, sprechen von rund achtzig betroffenen Bundes- und Landesbehörden, darunter die NASA. Nach Angaben von The Hacker News meldete auch die Ethereum-Suchmaschine Etherscan, dass Server über NemesIIS und eine weitere IIS-Lücke namens IIS2Bleed kompromittiert wurden. Wer IIS betreibt, sollte also dringend prüfen.
+
+Die Folgen für die Behörden sind spürbar. Laut The Record und SecurityWeek trennt die Sozialversicherungsbehörde SSA vorübergehend ihre Verbindungen zu den Arbeitslosenversicherungssystemen der Bundesstaaten. Das kann Neuanträge erschweren. KTOO berichtet, dass in Alaska ein Zahlungssystem der Landesregierung bei einem Angriff auf mehrere Bundesstaaten abgeschaltet wurde. Präsident Trump hat laut SecurityWeek eine Überprüfung der Bundes-IT-Sicherheit angeordnet und will dafür KI-Werkzeuge nutzen. Tech Times ergänzt, dass es dafür kein neues Geld gibt. Außerdem hat Trump laut MeriTalk ein Haushaltsgesetz unterzeichnet, das das Informationsaustauschgesetz CISA 2015 verlängert. Zugleich kritisiert ein Aufsichtsgremium laut Nextgov, dass die Cybersicherheitsbehörde CISA Sicherheitswerkzeuge in sechsundneunzig Behörden nicht ausreichend getestet hat.
+
+Auch in der Wirtschaft häufen sich Meldungen. Laut Cybersecurity Dive und Forbes dauern die Folgen des Angriffs auf Principal Financial schon in die zweite Woche an, mehrere große Unternehmen mel</description>
+      <pubDate>Tue, 15 Dec 2026 06:09:17 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-15-0609</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-15-0609.mp3" length="3514320" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 14.12.2026 (06:15) – Meldungen vom 13.12.</title>
       <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Montag, den 14. Dezember 2026. Grundlage sind die Meldungen vom Sonntag.
 
