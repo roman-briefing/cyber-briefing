@@ -1,0 +1,47 @@
+Guten Morgen, heute ist Mittwoch, der sechzehnte Dezember 2026. Das Briefing deckt die Meldungen vom Dienstag ab.
+
+Die drei wichtigsten Punkte. Erstens: Die kritische Windows-Lücke NemesIIS wird massenhaft ausgenutzt, jetzt sogar von einem selbstverbreitenden Wurm. Zweitens: Europol und Partnerbehörden haben der Ransomwarebande Akira einen schweren Schlag versetzt. Drittens: Ein Supply-Chain-Angriff auf die Diagnosesoftware von Deutz hat Hunderte Organisationen getroffen.
+
+Zuerst zu Gesetzen und Regulierung.
+
+Zu deutschen Bundes- und Landesgesetzen liegen heute keine Meldungen vor. Auf EU-Ebene gibt es aber eine wichtige Entscheidung. Das Europäische Parlament hat laut heise die Zahlungsdiensteverordnung und die dritte Zahlungsdiensterichtlinie, kurz PSD3, verabschiedet. Das Paket bringt mehr Betrugsschutz, mehr Transparenz und neue Pflichten für Banken und Plattformen. Wer im Zahlungsverkehr arbeitet, sollte sich auf strengere Vorgaben beim Umgang mit Zahlungsbetrug einstellen.
+
+Zweitens die Sanktionen. Die EU hat laut SecurityWeek drei Einzelpersonen und eine Cyber-Einheit der iranischen Revolutionsgarden sanktioniert. Es geht um Angriffe auf Kühlsysteme von Supermärkten, vor allem in Frankreich. Die Sanktionen gelten für Angriffe auf EU-Gebiet.
+
+Aus Großbritannien kommt ein Signal für kritische Infrastruktur. Laut pv magazine werden die Cybersicherheitsregeln für den Energiesektor verschärft, nach einem mutmaßlichen russischen Angriff. Die Frankfurter Rundschau berichtet, der russische Geheimdienst FSB habe ein britisches Kraftwerk vorübergehend lahmgelegt. Laut DW hat Großbritannien deshalb eine russische Sicherheitseinheit mit Sanktionen belegt.
+
+In den USA gibt es Bewegung bei der Behörde CISA. Laut TechTarget hat ein Aufsichtsbericht ergeben, dass sie Cyberwerkzeuge ohne vorgeschriebene Tests eingesetzt hat. Außerdem verlängert ein Übergangshaushalt die Finanzierung der Behörde. Zusammen mit dem FBI warnt sie vor dem missbräuchlichen Einsatz agentischer KI-Frameworks. Das passt zu den Vorfällen, die jetzt folgen.
+
+Damit zu den Vorfällen und Angriffen, zuerst die USA.
+
+Das beherrschende Thema ist NemesIIS. Das ist eine kritische Schwachstelle in Microsofts ASP.NET und im IIS-Webserver. Sie erlaubt Codeausführung aus der Ferne ohne Anmeldung und hat laut ESET die Schweregradnote neun Komma acht von zehn. Nach Angaben von heise und Golem wurden mehr als achtzig Windows-Server von US-Behörden kompromittiert, darunter die NASA und Einrichtungen der Atomforschung. Neu ist laut BleepingComputer, The Hacker News und Dark Reading ein selbstverbreitender Wurm namens NemesIIS Autohunt. Er scannt nach verwundbaren Servern und infiziert sie automatisch. Laut Cybersecurity Dive nutzen mehrere Ransomwaregruppen die Lücke. CSO Online berichtet von einem Fall, in dem aus dem Exploit in nur siebenundfünfzig Sekunden ein Ransomwareangriff wurde. Auch der Sicherheitsanbieter Trend Micro meldet einen Datenabfluss, darunter Zugangsdaten zum Partnerportal. Wer IIS betreibt, sollte den Patch dringend einspielen.
+
+Ebenfalls kritisch: Laut The Hacker News nutzt ein mutmaßlich KI-gesteuerter Angreifer eine frisch gepatchte Lücke in Citrix NetScaler SVM aus. Sie hat die Note neun Komma vier und erlaubt, die Authentifizierung zu umgehen. Der Angreifer soll innerhalb von sechs Stunden Konfigurationen abgezogen haben.
+
+Zu den Betroffenen in den USA. Der Versicherer MetLife bestätigte laut The Record gegenüber der Börsenaufsicht SEC einen Angriff auf Portale für Mitarbeiterleistungen. Systeme waren mehrere Stunden offline. Laut ABC7 wurden Kundendaten gestohlen. Der Radiologiekonzern RadNet meldet drei Einbrüche im Oktober, November und Dezember. Laut The Record wurden dabei vermutlich Patientendaten offengelegt. Die Buchhandelskette Barnes & Noble informiert Kunden über Datenabfluss bei einem Dienstleister. Außerdem wurden laut sentinelksmo.org Arbeitslosenversicherungssysteme in Kansas und sechzehn weiteren Bundesstaaten angegriffen. In Maryland blieben dadurch Auszahlungen aus. In Omaha und Douglas County untersucht das FBI einen Angriff auf IT-Systeme.
+
+Apple hat laut SecurityWeek dreihundertsiebenundvierzig Schwachstellen geschlossen, darunter eine, die in Chrome bereits ausgenutzt wurde. Und bei Microsoft geht es drunter und drüber. Laut BleepingComputer gibt es einen Notfall-Hotpatch gegen Startprobleme nach den Dezember-Updates. Systeme ohne TPM 2.0 können nach den November-Updates einfrieren. Dazu kommt eine Phishingkampagne: Laut heise und Dark Reading fälschte sie über hundert Marken, weil eine Schwachstelle bei Exchange Online das Spoofing erlaubte. Es ging um Dutzende Millionen E-Mails. Das Phishing-Kit Hostile Harbor hat laut BleepingComputer über zweitausendachthundert Microsoft-365-Konten in zweihundertfünfundsechzig Organisationen übernommen.
+
+Nun zu Europa, mit Schwerpunkt Deutschland.
+
+Der Supply-Chain-Angriff auf Deutz ist der wichtigste Fall. Angreifer kompromittierten laut BleepingComputer und SecurityWeek die Update-Infrastruktur der Diagnosesoftware SerDia und lieferten einen Infostealer aus. Betroffen sind Hunderte Organisationen. Laut Dark Reading nutzten die Täter ein agentisches Offensiv-Framework und überarbeiteten die Schadsoftware siebenmal in weniger als zwei Stunden.
+
+Beim Versicherer Ergo bleibt laut Handelsblatt der Internetauftritt nach einem Hackerangriff abgeschaltet. Munich Re meldet laut Finanzen.net, dass wesentliche Systeme nach dem Cyberangriff wieder laufen. Ein Cyberangriff auf den IT-Dienstleister Peakwork legt laut fvw den Reiseanbieter Sabre Vacations lahm. Nach dem Angriff auf Obi warnt TECHBOOK vor gefälschten Rechnungen. Die Verbraucherzentrale warnt laut CHIP vor einer Betrugswelle per WhatsApp nach einem Datenleck bei Hotel-Dienstleistern. Auch ein Erziehungsverein in Neukirchen-Vluyn wurde laut Radio K.W. angegriffen.
+
+Der Schlag gegen Akira: Laut heise liefen drei Jahre Vorbereitung, die Behörden handelten in dreizehn Ländern koordiniert. Sie beschlagnahmten Hunderte Server und Kryptowerte in Millionenhöhe. SecurityWeek nennt über dreihundert Server und Domains, einen Festgenommenen in Rumänien und über drei Millionen Dollar. Andere deutsche Medien sprechen von rund neunhundert Servern. Die Zahlen schwanken also je nach Quelle.
+
+In den Niederlanden wurden laut Golem durch einen Angriff rund elftausend Modems von Vodafone Ziggo dauerhaft zerstört und mussten ersetzt werden. In Spanien meldete der Zahlungsdienstleister Redsys laut BleepingComputer und Reuters einen Einbruch in sein E-Commerce-Gateway, wohl mit rund fünfhunderttausend Zahlungskarten. In der Schweiz traf es laut Medienberichten Swiss Golf mit Daten von rund fünfzehntausendsechshundert Mitgliedern. Das Softwarehaus Abacus verhinderte laut St. Galler Tagblatt eine Verschlüsselung und zahlte kein Lösegeld.
+
+Zum Schluss weltweit.
+
+In Australien meldete die Supermarktkette Woolworths laut BleepingComputer einhundertachtzig Millionen Dollar Umsatzverlust, nachdem ein Cyberangriff den Onlinehandel lahmgelegt hatte. SecurityWeek berichtet von leeren Regalen. In Südkorea führten drei Angriffe auf LG-Unternehmen laut Dark Reading zur Schließung von fünfzehn Batteriewerken. In Japan stoppte ein Angriff laut Vinetur die Auslieferungen von Suntory für einen Tag.
+
+Weitere Meldungen: Laut The Hacker News stehlen neunzehn bösartige Firefox-Erweiterungen Zugangsdaten von Firmenkunden der Banco do Brasil. Laut SecurityWeek soll die US-Firma Kryptos Logic den Spyware-Hersteller Intellexa mit Zero-Day-Exploits versorgt haben, auch nach dessen Aufnahme auf die US-Sanktionsliste. Die USA haben außerdem einen chinesischen Staatsbürger angeklagt, der Betrugszentren in Myanmar mit Internetzugang versorgt haben soll. In der Ukraine nahm die Polizei Dutzende Personen bei Razzien gegen Callcenter fest, die Deepfakes und Dating-Betrug einsetzten.
+
+Zuletzt die Branche.
+
+Der Trend ist klar: Angriffe laufen zunehmend KI-gestützt und automatisiert. Laut ANY.RUN machten EvilTokens und Forg365 im vierten Quartal knapp neununddreißig Prozent der Phishing-Erkennungen aus. Loader überholten Infostealer. Microsoft wirft laut heise die Unterstützung für Legacy-BIOS aus künftigen Windows-Versionen und macht UEFI zur Pflicht. Der Grund ist die fehlende Secure-Boot-Unterstützung. Beim IT-Sicherheitstag der IHK NRW in Duisburg kamen laut Rundschau Duisburg über sechshundert Besucher.
+
+Beim Geld geht es vor allem um KI-Sicherheit. Doppel, ein Anbieter gegen KI-gestützte Täuschung und Phishing, sammelt hundertfünfzig Millionen Dollar bei einer Bewertung von eins Komma fünfundzwanzig Milliarden ein, so SecurityWeek. Das israelische Startup Irregular erhält laut CTech zweihundert Millionen Dollar bei eins Komma fünf Milliarden Bewertung. Aurascape bekommt fünfundfünfzig Millionen Dollar für die Absicherung von KI-Anwendungen und Agenten. Bei den Übernahmen kauft Identos laut Biometric Update die Firma 2Keys von Interac und baut sein Geschäft mit digitalen Identitäten für Behörden aus.
+
+Das war das Briefing für heute. Bleiben Sie wachsam und patchen Sie zuerst Ihre IIS-Server.

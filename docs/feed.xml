@@ -10,6 +10,34 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 16.12.2026 (05:07) – Meldungen vom 15.12.</title>
+      <description>Guten Morgen, heute ist Mittwoch, der sechzehnte Dezember 2026. Das Briefing deckt die Meldungen vom Dienstag ab.
+
+Die drei wichtigsten Punkte. Erstens: Die kritische Windows-Lücke NemesIIS wird massenhaft ausgenutzt, jetzt sogar von einem selbstverbreitenden Wurm. Zweitens: Europol und Partnerbehörden haben der Ransomwarebande Akira einen schweren Schlag versetzt. Drittens: Ein Supply-Chain-Angriff auf die Diagnosesoftware von Deutz hat Hunderte Organisationen getroffen.
+
+Zuerst zu Gesetzen und Regulierung.
+
+Zu deutschen Bundes- und Landesgesetzen liegen heute keine Meldungen vor. Auf EU-Ebene gibt es aber eine wichtige Entscheidung. Das Europäische Parlament hat laut heise die Zahlungsdiensteverordnung und die dritte Zahlungsdiensterichtlinie, kurz PSD3, verabschiedet. Das Paket bringt mehr Betrugsschutz, mehr Transparenz und neue Pflichten für Banken und Plattformen. Wer im Zahlungsverkehr arbeitet, sollte sich auf strengere Vorgaben beim Umgang mit Zahlungsbetrug einstellen.
+
+Zweitens die Sanktionen. Die EU hat laut SecurityWeek drei Einzelpersonen und eine Cyber-Einheit der iranischen Revolutionsgarden sanktioniert. Es geht um Angriffe auf Kühlsysteme von Supermärkten, vor allem in Frankreich. Die Sanktionen gelten für Angriffe auf EU-Gebiet.
+
+Aus Großbritannien kommt ein Signal für kritische Infrastruktur. Laut pv magazine werden die Cybersicherheitsregeln für den Energiesektor verschärft, nach einem mutmaßlichen russischen Angriff. Die Frankfurter Rundschau berichtet, der russische Geheimdienst FSB habe ein britisches Kraftwerk vorübergehend lahmgelegt. Laut DW hat Großbritannien deshalb eine russische Sicherheitseinheit mit Sanktionen belegt.
+
+In den USA gibt es Bewegung bei der Behörde CISA. Laut TechTarget hat ein Aufsichtsbericht ergeben, dass sie Cyberwerkzeuge ohne vorgeschriebene Tests eingesetzt hat. Außerdem verlängert ein Übergangshaushalt die Finanzierung der Behörde. Zusammen mit dem FBI warnt sie vor dem missbräuchlichen Einsatz agentischer KI-Frameworks. Das passt zu den Vorfällen, die jetzt folgen.
+
+Damit zu den Vorfällen und Angriffen, zuerst die USA.
+
+Das beherrschende Thema ist NemesIIS. Das ist eine kritische Schwachstelle in Microsofts ASP.NET und im IIS-Webserver. Sie erlaubt Codeausführung aus der Ferne ohne Anmeldung und hat laut ESET die Schweregradnote neun Komma acht von zehn. Nach Angaben von heise und Golem wurden mehr als achtzig Windows-Server von US-Behörden kompromittiert, darunter die NASA und Einrichtungen der Atomforschung. Neu ist laut BleepingComputer, The Hacker News und Dark Reading ein selbstverbreitender Wurm namens NemesIIS Autohunt. Er scannt nach verwundbaren Servern und infiziert sie automatisch. Laut Cybersecurity Dive nutzen mehrere Ransomwaregruppen die Lücke. CSO Online berichtet von einem Fall, in dem aus dem Exploit in nur siebenundfünfzig Sekunden ein Ransomwareangriff wurde. Auch der Sicherheitsanbieter Trend Micro meldet einen Datenabfluss, darunter Zugangsdaten zum Partnerportal. Wer IIS betreibt, sollte den Patch dringend einspielen.
+
+Ebenfalls kritisch: Laut The Hacker News nutzt ein mutmaßlich KI-gesteuerter Angreifer eine frisch gepatchte Lücke in Citrix NetScaler SVM aus. Sie hat die Note neun Komma vier und erlaubt, die Authentifizierung zu umgehen. Der Angreifer soll innerhalb von sechs Stunden Konfigurationen abgezogen haben.
+
+Zu den Betroffenen in den USA. Der Versicherer MetLife bestätigte laut The Record gegenüber der Börsenaufsicht SEC einen Angriff auf Portale fü</description>
+      <pubDate>Wed, 16 Dec 2026 05:07:07 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-16-0507</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-16-0507.mp3" length="3554352" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 15.12.2026 (06:09) – Meldungen vom 14.12.</title>
       <description>Guten Morgen, heute ist Dienstag, der fünfzehnte Dezember. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen von gestern.
 
