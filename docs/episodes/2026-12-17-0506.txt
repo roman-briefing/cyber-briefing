@@ -1,0 +1,43 @@
+Guten Morgen. Heute ist Donnerstag, der siebzehnte Dezember 2026. Hier ist Ihr Briefing mit den Meldungen von gestern.
+
+Die drei wichtigsten Punkte: Erstens drängt die Innenministerkonferenz darauf, IT-Sicherheitsforscher im Computerstrafrecht besserzustellen. Zweitens werden kritische Lücken in Cisco-Firewalls, VMware vCenter, FortiWeb und SAP aktiv ausgenutzt, teils mit KI-Unterstützung. Drittens beschäftigt eine Angriffswelle mit KI-Bezug US-Versicherer, österreichische Behörden und Supermärkte in Australien.
+
+Zuerst zu Gesetzen und Regulierung.
+
+Laut heise fordert sogar die Innenministerkonferenz, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen. Das betrifft vor allem alle, die Schwachstellen melden. Ebenfalls Landespolitik: Die FDP verlangt laut Vorsprung Wetterau Prämien für Hacker, damit die Landesverwaltung besser vor Angriffen geschützt wird.
+
+Auf EU-Ebene ist der Cyber Resilience Act, kurz CRA, weiter Thema. Das ist die Verordnung für die Sicherheit vernetzter Produkte. Legal 500 und shattered.io nennen den elften Dezember 2027 als Schlüsseldatum und Bußgelder bis zu fünfzehn Millionen Euro. Eine Pflicht für Open Source leite sich daraus nicht ab. Automation World weist darauf hin, dass der CRA kleinere Hersteller in der Automatisierung vor Probleme stellt. Die EU-Agentur ENISA warnt laut Industrial Cyber vor Schwachstellen in Firewalls. Das passt zu den Vorfällen, die ich gleich nenne.
+
+Frankreich verschärft nach einem Angriff auf Kühlsysteme seine Vorgaben deutlich, berichten Deutschlandfunk und ZEIT. Laut Tech Times müssen rund fünfzehntausend Organisationen Vorfälle binnen vierundzwanzig Stunden melden. Irland hat laut Arthur Cox den Entwurf seines nationalen Cybersicherheitsgesetzes 2026 veröffentlicht. In Österreich soll laut Kleine Zeitung die Rundfunk- und Telekom-Regulierungsbehörde RTR die Aufsicht über das KI-Durchführungsgesetz übernehmen.
+
+Und noch ein Hinweis zur digitalen Identität: Laut Golem lassen sich in wenigen Wochen Personalausweis und Führerschein auf das Handy laden. Erste Autovermietungen prüfen schon ihre Identifizierungsverfahren für die Eudi-Wallet.
+
+Nun zu Vorfällen und Angriffen, zuerst USA.
+
+Drei große Versicherer machten Vorfälle öffentlich, so SecurityWeek. MetLife nahm nach einem Einbruch in seine Leistungsportale für Gruppenversicherungen Systeme vom Netz. Athene spricht von einer erheblichen Zahl betroffener Kunden. Allstate führt Störungen seit Mitte November auf KI-gestützte Cyberangriffe zurück, so BleepingComputer. Dark Reading sieht die Branche als wertvolles Ziel für KI-gestützte Angreifer.
+
+Auch Behörden sind betroffen. Das US-Justizministerium untersucht laut Politico einen Angriff auf ein Altsystem, Forbes spricht von KI-gestützten Angriffen. Cybersecurity Dive berichtet, dass eine Microsoft-Schwachstelle eine Flut KI-getriebener Angriffe auf Bundesbehörden ausgelöst habe. Ob diese Meldungen zusammenhängen, geht aus ihnen nicht hervor. Die Stadt Omaha und der umliegende Bezirk schlossen laut The Record mehrere Ämter nach einem Cyberangriff.
+
+Bei den Schwachstellen ist die Lage ernst. Die US-Behörde CISA warnt laut BleepingComputer, dass Ransomware-Gruppen eine Lücke zur Umgehung der Authentifizierung in VMware Tools ausnutzen. Außerdem nahm sie kritische Lücken in VMware vCenter und ONLYOFFICE in ihren Katalog bekannter ausgenutzter Schwachstellen auf. Bei vCenter begann die Ausnutzung laut SecurityWeek am neunundzwanzigsten November, fünf Tage nach der Veröffentlichung. Der Angreifer habe öffentlichen Beispielcode geklont und dabei KI eingesetzt.
+
+Cisco warnt vor einer Lücke in den Firewall-Systemen ASA und FTD mit der Höchstwertung zehn von zehn. Sie wird bereits ausgenutzt. Angreifer ohne Login können laut The Hacker News Code als Root ausführen, wenn der Fernzugriff per VPN aktiv ist. Bei Fortinet FortiWeb legen Angreifer laut BleepingComputer und SecurityWeek Hintergrund-Adminkonten an und stehlen Konfigurationen, TLS-Schlüssel und Zugangsdaten. Eine SAP-NetWeaver-Lücke mit Höchstwertung wird laut Onapsis ausgenutzt, obwohl SAP sie schon im November gepatcht hat. Auf Linux gibt es laut The Hacker News den Exploit Dirty Wrap, mit dem lokale Nutzer Root-Rechte erlangen, teils sogar den Ausbruch aus Docker-Containern. Golem meldet einen Zero-Day-Exploit für iOS, mit dem eine App ihre Sandbox verlassen kann.
+
+Zwei Supply-Chain-Fälle: Bei Redis wurden laut The Hacker News die GitHub-Konten zweier Entwickler gekapert, um Workflows einzuschleusen, die Geheimnisse auslesen. Beim Julia-Projekt wurden Zugangsdaten aus den Build-Systemen gestohlen, darunter AWS-Schlüssel und PyPI-Token. Manipulierte Artefakte fand man bislang nicht.
+
+Nun Europa, zunächst Deutschland.
+
+Das BSI, das Bundesamt für Sicherheit in der Informationstechnik, blendet laut heise auf Geräten, die mit der Malware Keenadu infiziert sind, ein Warnfenster ein. Der Bundesdatenschutzbeauftragte stimmt zu. Laut The Hacker News steckt die Hintertür schon werkseitig in der Firmware günstiger Android-Tablets. Das BSI schickt die Befehle an die Schadsoftware selbst, über umgeleitete Verbindungen.
+
+Der Abrechnungsdienstleister Dr. Güldener meldet laut heise den Abfluss von Patientendaten. Bankdaten sind nach aktuellem Stand nicht betroffen. Der IT-Dienstleister Matrix42 wurde laut Borns IT-Blog angegriffen, Details nennt die Meldung nicht. Beim Reisebüro-System Sabre Vacations meldet fvw nach dem Angriff auf Peakwork, es laufe wieder, ein Update spricht aber von Verwirrung um den Neustart. Das Ergo-Portal bleibt laut RP Online offline. Bei den Dresdner Verkehrsbetrieben legte ein Angriff das Ticketsystem laut Sächsischer Zeitung wochenlang lahm. Die Uni Trier kämpft laut SWR mit einem Systemausfall. In Schwerin läuft die Website laut NDR weiter im Notmodus. Halle sagte laut MDR eine Stadtratssitzung ab, weil eine Sicherheitswarnung das Ratsinformationssystem lahmlegte. Bei ROLLER griffen Unbefugte auf Kundendaten aus dem Onlineshop zu. Beim Evangelischen Regionalverband Frankfurt retteten laut FAZ Datenbänder im Tresor die Daten.
+
+Außerhalb Deutschlands: Bei der Schweizer Axpo läuft die Stromversorgung laut Watson trotz Angriff normal. Tschechiens Innenministerium trennte sein Netz vom Internet. Der Premier macht laut The Record jahrelange Sicherheitsversäumnisse verantwortlich. Österreichs Staatsschutz wurde laut Der Standard und Innenministerium Ziel KI-generierter Bot-Angriffe auf Microsoft-Technologie, das Ausmaß ist unklar. Politico berichtet, die EU-Cybereinheit warne vor KI-Angriffen auf EU-Institutionen über die Feiertage. Die EU verhängte laut Food Manufacturing Sanktionen gegen iranische staatliche Akteure, die mit Angriffen auf Supermärkte in Verbindung stehen. Die Luxusmarken Brunello Cucinelli und Loro Piana untersuchen laut Reuters einen Vorfall, eine Gruppe fordert laut FinanceFeeds dreihunderttausend Dollar. Omega und Hostelworld melden laut BleepingComputer Datenabflüsse.
+
+Weltweit: Woolworths in Australien und Neuseeland hat nach zwei Angriffen leere Regale. Laut Reuters bleibt der Onlinehandel bis zum neuen Jahr geschlossen. Laut The Record spricht der australische Premier von Dutzenden Angriffen und macht KI verantwortlich. Nächste Woche tagt dazu ein nationales Kabinett. In Südkorea legten drei Angriffe auf LG-Firmen laut Dark Reading fünfzehn Batteriewerke still. Ein Wiper namens RandReaper traf laut ESET eine israelische Firma mit Verbindungen zur Rüstungsindustrie. Er löscht Daten und tarnt sich als Windows-Dateisystemprüfung.
+
+Dazu kommen Warnungen: Der NemesIIS-Wurm befällt laut ESET anfällige IIS-Server. Trend Micro wurde darüber gehackt. Laut The Record setzen Ransomware-Gruppen die Lücke so ein, dass sie binnen einer Minute Erpressersoftware installieren. Oracle schließt laut heise mit dreihundertfünf Patches viele Lücken, darunter laut BleepingComputer eine vierundzwanzig Jahre alte Lücke in der Datenbank, die Befehle ohne Login erlaubt. Bei N-central fehlt für On-Premise-Installationen noch der Patch.
+
+Nun zur Branche.
+
+Das Datensicherheitsunternehmen Cyera sammelte laut SecurityWeek eine Milliarde Dollar ein und wird nun mit zwanzig Milliarden Dollar bewertet. In diesem Jahr flossen insgesamt zweieinhalb Milliarden. Zu Messen, Konferenzen oder Übernahmen gab es gestern nichts Relevantes.
+
+Beim Thema KI zeigt Golem, dass ein Modell namens GPT-6 Cyber unterschätzte Lücken deutlich gefährlicher macht. Es passt sein Vorgehen dynamisch an. Mash
