@@ -1,0 +1,47 @@
+Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Freitag, den 18. Dezember 2026. Es basiert auf den Meldungen vom Donnerstag.
+
+Drei Punkte vorweg. Erstens: Ein Cyberangriff auf den polnischen Mineralölkonzern Orlen trifft den Gashandel und Standorte in mehreren Ländern. Zweitens: Die US-Behörde CISA hat so viele ausgenutzte Schwachstellen auf einmal gemeldet wie nie zuvor. Drittens: Das BSI wehrt Android-Schadsoftware ab, indem es infizierte Geräte selbst mit Warnhinweisen versorgt.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+Zu deutschen Bundes- und Landesgesetzen gab es gestern keine relevanten Meldungen. Auf EU-Ebene und in den Mitgliedstaaten tat sich dagegen einiges.
+
+Frankreichs Parlament hat laut Nachrichten.fr ein neues Cybersicherheitsgesetz für Unternehmen und Kommunen beschlossen. Nach Angaben von AD HOC NEWS weitet das Gesetz die europäische NIS2-Richtlinie auf rund fünfzehntausend Organisationen aus. NIS2 steht für die EU-Richtlinie zur Netz- und Informationssicherheit. Auch in Irland geht es voran. Laut Cyber Magazine wurde dort ein Cyber-Security-Gesetzentwurf veröffentlicht. Die nationale Cybersicherheitsbehörde soll NIS2 umsetzen und beaufsichtigen.
+
+Zum Cyber Resilience Act, kurz CRA, gab es eine praktische Meldung. Der Messtechnik-Anbieter Keysight hat laut mehreren Börsenportalen in den Niederlanden eine Zertifizierungsstelle für die Konformitätsbewertung nach dem CRA eröffnet. Für Hersteller vernetzter Produkte zeigt das, dass die Infrastruktur für die Prüfungen entsteht.
+
+Außerdem hat die EU-Kommission laut Agence Europe eine Liste von rund achthundert harmonisierten Normen für Maschinenhersteller gebilligt. Sie soll die Einhaltung der Vorschriften vereinfachen.
+
+Und die Kommission hat ein Bußgeld verhängt. Laut BleepingComputer muss TikTok wegen des Digital Services Act eine Rekordstrafe von rund eins Komma neun Milliarden Euro zahlen. Der Vorwurf: Die Plattform habe nicht ausreichend geprüft, wie ihr suchtförderndes Design das Wohlbefinden der Nutzer beeinflusst.
+
+Damit zu Vorfällen und Angriffen, zuerst in den USA.
+
+Das US-Justizministerium bestätigt einen Cyberangriff. Laut BleepingComputer und The Hacker News drangen Angreifer in ein System für Notfallmeldungen an Bundesbedienstete ein. Sie nutzten dafür die kritische Schwachstelle NemesIIS im Microsoft-Webserver IIS, offenbar mit KI-Unterstützung. SecurityWeek berichtet, mutmaßlich seien Sicherungen von acht Datenbanken abgeflossen. Das Ministerium hat das System offline genommen und sagt, es sei ohnehin schon im Auslaufen gewesen. Passend dazu warnt Microsoft laut BleepingComputer, dass die Windows-Lücke IIS2Bleed im Treiber HTTP.sys aktiv ausgenutzt wird. Angreifer können damit aus der Ferne und ohne Anmeldung Speicher eines privilegierten Prozesses auslesen. Zudem warnt Microsoft, dass beim Dezember-Update teils nur eine Neuinstallation von Windows hilft.
+
+Die CISA hat in der Nacht Angriffe auf zweiundzwanzig Lücken gemeldet. Laut Security Affairs ist das ein Rekord für einen einzelnen Tag. Betroffen sind unter anderem Cisco ASA, FortiWeb, Veeam, SAP und VMware vCenter. Bundesbehörden sollen bis zum neunzehnten Dezember patchen. Das ist heute. Laut SecurityWeek erlaubt die Cisco-Lücke auf ASA- und FTD-Firewalls Codeausführung mit Root-Rechten. Bei FortiWeb pflanzen Angreifer laut The Hacker News Admin-Hintertüren ein, die ein Patch nicht entfernt. Wer FortiWeb betreibt, sollte also nach dem Update auch auf Spuren prüfen. BleepingComputer meldet zudem Angriffe auf eine SAP-NetWeaver-Lücke mit höchster Schweregradstufe. Außerdem werden laut The Hacker News Barracuda-Mail-Gateways angegriffen, die Angreifer dabei Logs löschen. Auch ein Drupal-Modul wird attackiert.
+
+Beim Pharma- und Medizintechnikkonzern Abbott sind laut SecurityWeek nach einem Angriff auf die Krebsdiagnostik-Sparte rund vierzehn Komma fünf Millionen Menschen betroffen. Der Versicherer Principal führt laut KCCI einen Ausfall, der Millionen betraf, auf einen KI-gestützten Angriff zurück. Und Redis meldet laut BleepingComputer, Angreifer hätten Zugang zur Entwicklungs- und Release-Infrastruktur erlangt. Laut SecurityWeek nutzten sie gestohlene Zugangsdaten, um schädliche Workflows in Repositories einzuschleusen. Nach einem Bericht von Pasquale Pillitteri sind Sicherungen von sechsundzwanzig Kundendatenbanken betroffen.
+
+Nun Europa, mit dem Schwerpunkt Deutschland.
+
+Der Angriff auf Orlen betrifft laut Reuters den Gashandel sowie Betriebe in Tschechien und Litauen. Laut Anadolu sind Abläufe in drei Ländern gestört. Euronews berichtet von gehackten Tankstellen in Polen. TAG24 schreibt, möglicherweise seien auch sechshundert Tankstellen in Deutschland betroffen. Das ist bislang nicht bestätigt. Der Sender TVP World zitiert die Einschätzung, der Angriff komme aus dem Osten.
+
+In Deutschland fürchten laut heise nach dem Angriff auf Ionos Ärztinnen und Ärzte Identitätsmissbrauch. Daten aus dem eLogbuch der Bundesärztekammer könnten betroffen sein. Außerdem melden Flaconi, Douglas und Hostelworld Datenlecks, bei Flaconi über den Dienstleister Yotpo. Regionale Medien berichten über Angriffe auf die Universität Trier, zwei Krefelder Pflegeheime, die Firma Happe in Rheda und einen Erziehungsverein samt Verlag. Zudem erstattete der Landrat in Ebersberg nach einem Datenleck Anzeige.
+
+Das BSI geht aktiv gegen die Android-Hintertür Keenadu vor. Laut BleepingComputer hat die Behörde deren Kommunikation per Sinkhole umgeleitet. Sie nutzt die Schadsoftware selbst, um Betroffenen Warnhinweise anzuzeigen.
+
+Bei den Patches ist vieles zu tun. Laut heise, The Hacker News und anderen behebt PHP fünfzehn Lücken, fünf davon kritisch. Zwei stecken seit 2003 und 2005 im Apache-Modul. Fritz verteilt FritzOS 8.55 für neun Modelle und schließt eine kritische Lücke. TeamViewer schließt hochriskante Schwachstellen. Golem berichtet über Oracle24Shell, eine 24 Jahre alte Lücke in Oracle-Datenbankservern, und über Dirty Wrap, eine Root-Lücke im Linux-Kernel seit 2018. Für Node.js 26 gibt es ein kritisches Update auf Version 26 Punkt 15 Punkt 1.
+
+Beim Thema Ransomware meldet heise, dass Gesundheitseinrichtungen nach Angriffen fast vier Wochen für die Erholung brauchen, vor allem wegen Personalmangels.
+
+Weitere Meldungen aus Europa: Booking.com warnt laut BleepingComputer vor einem Datenleck bei einem externen Dienstleister für Identitätsprüfung. Der Schweizer Energiekonzern Axpo und der österreichische Staatsschutz melden Angriffe. In der Schweiz sind laut NZZ Kundendaten von Restaurants über den Dienstleister Aleno abgeflossen. Die EU hat laut EU Perspectives iranische Hacker sanktioniert. Und die niederländische Datenschutzbehörde warnt laut France 24 vor mehr als fünfhundert Datenpannen pro Woche, die auch mit KI zusammenhängen sollen.
+
+Weltweit: In Kanada wurden laut The Record Daten von mehr als fünf Millionen Einwohnern der Provinz Alberta gestohlen. Eine neue Android-Malware namens GhostBroker nutzt laut BleepingComputer 133 Exploits, um Geräte zu rooten. Sie wird über eine gefälschte Investmentplattform verbreitet. Citizen Lab verknüpft laut The Hacker News einen Zero-Click-Exploit für WeChat mit dem Spyware-Anbieter Candiru. Tencent hat die Lücken im Oktober behoben. Außerdem hat die Gruppe Silver Fox laut The Record eine Organisation in Belarus angegriffen. Und laut Bloomberg bleibt der Online-Handel bei Woolworths nach einem Cyberangriff bis 2027 ausgesetzt.
+
+Zum Schluss die Branche.
+
+KI prägt die Meldungen. Google hat laut heise Gemini Titanium vorgestellt, ein Modell für Reverse Engineering von Schadsoftware. Es fand rund hundertvierzig bislang unbekannte Chromium-Lücken. Airbus zählt laut Golem fünfundsechzig besonders kritische Schwachstellen und rechnet mit kürzeren Reaktionszeiten. Forscher zeigten laut The Hacker News, dass KI-Agenten bei großen Konzernen manipulierte Pakete herunterladen. Das Szenario ist eine neue Angriffsfläche in der Lieferkette. Der Finanzierungsmarkt zeigt ebenfalls Bewegung. Laut SecurityWeek sammelte das Unternehmen Irregular zweihundert Millionen Dollar bei einer Bewertung von eineinhalb Milliarden Dollar ein. Meldungen zu Übernahmen oder Messen gab es gestern nicht.
+
+Und nicht zuletzt zahlt Google laut The Record und Golem eine Rekordstrafe von einer Milliarde Dollar an die US-Handelsbehörde FTC. Es geht um Kinderdatenschutz bei Gemini.
+
+Das war das Briefing. Prüfen Sie heute vor allem Ihre Firewalls und Webserver auf die genannten Lücken, und ein gutes Wochenende.

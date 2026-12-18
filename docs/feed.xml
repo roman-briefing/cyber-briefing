@@ -10,6 +10,34 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 18.12.2026 (05:13) – Meldungen vom 17.12.</title>
+      <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Freitag, den 18. Dezember 2026. Es basiert auf den Meldungen vom Donnerstag.
+
+Drei Punkte vorweg. Erstens: Ein Cyberangriff auf den polnischen Mineralölkonzern Orlen trifft den Gashandel und Standorte in mehreren Ländern. Zweitens: Die US-Behörde CISA hat so viele ausgenutzte Schwachstellen auf einmal gemeldet wie nie zuvor. Drittens: Das BSI wehrt Android-Schadsoftware ab, indem es infizierte Geräte selbst mit Warnhinweisen versorgt.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+Zu deutschen Bundes- und Landesgesetzen gab es gestern keine relevanten Meldungen. Auf EU-Ebene und in den Mitgliedstaaten tat sich dagegen einiges.
+
+Frankreichs Parlament hat laut Nachrichten.fr ein neues Cybersicherheitsgesetz für Unternehmen und Kommunen beschlossen. Nach Angaben von AD HOC NEWS weitet das Gesetz die europäische NIS2-Richtlinie auf rund fünfzehntausend Organisationen aus. NIS2 steht für die EU-Richtlinie zur Netz- und Informationssicherheit. Auch in Irland geht es voran. Laut Cyber Magazine wurde dort ein Cyber-Security-Gesetzentwurf veröffentlicht. Die nationale Cybersicherheitsbehörde soll NIS2 umsetzen und beaufsichtigen.
+
+Zum Cyber Resilience Act, kurz CRA, gab es eine praktische Meldung. Der Messtechnik-Anbieter Keysight hat laut mehreren Börsenportalen in den Niederlanden eine Zertifizierungsstelle für die Konformitätsbewertung nach dem CRA eröffnet. Für Hersteller vernetzter Produkte zeigt das, dass die Infrastruktur für die Prüfungen entsteht.
+
+Außerdem hat die EU-Kommission laut Agence Europe eine Liste von rund achthundert harmonisierten Normen für Maschinenhersteller gebilligt. Sie soll die Einhaltung der Vorschriften vereinfachen.
+
+Und die Kommission hat ein Bußgeld verhängt. Laut BleepingComputer muss TikTok wegen des Digital Services Act eine Rekordstrafe von rund eins Komma neun Milliarden Euro zahlen. Der Vorwurf: Die Plattform habe nicht ausreichend geprüft, wie ihr suchtförderndes Design das Wohlbefinden der Nutzer beeinflusst.
+
+Damit zu Vorfällen und Angriffen, zuerst in den USA.
+
+Das US-Justizministerium bestätigt einen Cyberangriff. Laut BleepingComputer und The Hacker News drangen Angreifer in ein System für Notfallmeldungen an Bundesbedienstete ein. Sie nutzten dafür die kritische Schwachstelle NemesIIS im Microsoft-Webserver IIS, offenbar mit KI-Unterstützung. SecurityWeek berichtet, mutmaßlich seien Sicherungen von acht Datenbanken abgeflossen. Das Ministerium hat das System offline genommen und sagt, es sei ohnehin schon im Auslaufen gewesen. Passend dazu warnt Microsoft laut BleepingComputer, dass die Windows-Lücke IIS2Bleed im Treiber HTTP.sys aktiv ausgenutzt wird. Angreifer können damit aus der Ferne und ohne Anmeldung Speicher eines privilegierten Prozesses auslesen. Zudem warnt Microsoft, dass beim Dezember-Update teils nur eine Neuinstallation von Windows hilft.
+
+Die CISA hat in der Nacht Angriffe auf zweiundzwanzig Lücken gemeldet. Laut Security Affairs ist das ein Rekord für einen einzelnen Tag. Betroffen sind unter anderem Cisco ASA, FortiWeb, Veeam, SAP und VMware vCenter. Bundesbehörden sollen bis zum neunzehnten Dezember patchen. Das ist heute. Laut SecurityWeek erlaubt die Cisco-Lücke auf ASA- und FTD-Firewalls Codeausführung mit Root-Rechten. Bei FortiWeb pflanzen Angreifer laut The Hacker News Admin-Hintertüren ein, die ein Patch nicht entfernt. Wer FortiWeb betreibt, sollte also nach dem Update auch auf Spuren prüfen. BleepingComputer meldet zu</description>
+      <pubDate>Fri, 18 Dec 2026 05:13:06 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-18-0513</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-18-0513.mp3" length="3408336" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 17.12.2026 (05:06) – Meldungen vom 16.12.</title>
       <description>Guten Morgen. Heute ist Donnerstag, der siebzehnte Dezember 2026. Hier ist Ihr Briefing mit den Meldungen von gestern.
 
@@ -339,28 +367,6 @@ Die American Bar Association meldet, ihre Website sei seit dem vierundzwanzigste
       <pubDate>Sat, 05 Dec 2026 05:29:51 +0100</pubDate>
       <guid isPermaLink="false">2026-12-05-0529</guid>
       <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-05-0529.mp3" length="4026672" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Briefing 04.12.2026 (05:43) – Meldungen vom 03.12.</title>
-      <description>Guten Morgen, heute ist Freitag, der 4. Dezember 2026. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen von gestern.
-
-Die drei wichtigsten Punkte: Erstens drängen NSA, CISA und das BSI auf einen schnelleren Umstieg auf Post-Quanten-Kryptografie, nachdem KI-Firmen Entdeckungen zu heutigen Verfahren gemeldet haben. Zweitens legt ein Cyberangriff auf Ionos Cloud weiter Dienste lahm, und Innenminister Dobrindt warnt nach Angriffen auf Supermärkte vor staatlichen Akteuren. Drittens will Großbritannien Lösegeldzahlungen im öffentlichen Sektor verbieten.
-
-Beginnen wir mit Gesetzen und Regulierung.
-
-In Deutschland hat der Bund Eckpunkte für eine zentrale Datenschutzbehörde für die Wirtschaft beschlossen, berichtet Golem. Ziel ist, unterschiedliche Auslegungen des Datenschutzrechts zu beenden. Den Landesdatenschützern passt das laut Golem gar nicht. Für Unternehmen mit Standorten in mehreren Ländern könnte es langfristig mehr Einheitlichkeit bedeuten. Konkrete Regeln stehen aber noch aus.
-
-Außerdem gibt es Berichte zum Cybersicherheitsgesetz. Laut Netz Trends darf das BSI künftig Umleitungen anordnen. Details nennt die Meldung nicht. Weitere Beiträge befassen sich mit einem Merkblatt des Branchenverbands ZVEI zum KRITIS-Dachgesetz und mit neuen Auskunftsrechten für die Nachrichtendienste. Für beides liegen uns nur Überschriften vor, deshalb belasse ich es bei dem Hinweis.
-
-Auf EU-Ebene hat die Kommission Meta vorläufig einen Verstoß gegen den Digital Services Act vorgeworfen. Laut The Record hat Meta Nutzer auf Instagram und Facebook wiederholt nicht ausreichend vor Betrugsanzeigen geschützt. Das Magazin Pasquale Pillitteri nennt eine mögliche Strafe von bis zu sechs Prozent des Umsatzes. Dazu kommt: Die europäische Cybersicherheitsagentur ENISA ist laut Wisevoter nun eine Root-Instanz im CVE-Programm. Das ist das System, das Schwachstellen mit einheitlichen Nummern versieht. Und der Datenschutzausschuss EDSA macht automatisierte Entscheidungen im Bewerbungsprozess zum Prüfschwerpunkt 2027, so Inside Privacy.
-
-Ein Blick über den Kanal: Großbritannien will öffentlichen Stellen und Betreibern kritischer Infrastruktur Lösegeldzahlungen verbieten. Laut The Record betrifft das Krankenhäuser, Schulen, Kommunen und Infrastrukturbetreiber. Bei der Meldepflicht widersprechen sich die Quellen. The Record spricht von abgeschwächten Plänen, Reuters und Dark Reading von verschärften Meldepflichten. Dark Reading schreibt, Großbritannien teste als Erstes, ob ein solches Verbot wirklich funktioniert.
-
-Und noch ein Regulierungsthema: Die Warnung der NSA zur Kryptografie. Die US-Behörde hat Betreibern und Herstellern von Nationalen Sicherheitssystemen aufgetragen, den Umstieg auf Post-Quanten-Kryptografie sofort zu beschleunigen. Laut The Hacker News haben führende KI-Firmen vertraulich Entdeckungen gemeldet, die die Sicherheit heute genutzter Verfahren betreffen. Die CISA unterstützt den Aufruf, und laut CyberSecurityNews tragen ihn auch Google, Microsoft, OpenAI und Anthropic mit. Das BSI drängt laut heise ebenfalls zum Umstieg. Konkrete Risiken bleiben mangels Details aber unklar. Der britische NCSC bestätigte laut The Record eine neue Bedrohung für Algorithmen, die aktuell im Einsatz sind. Sie sei unabhängig von der theoretischen Attacke auf Kryptografie der nächsten Generation, vor der Anthropic diese Woche gewarnt hatte. Fachleute mahnen laut Cybersecurity Dive zur Ruhe. Für Sie heißt das: Kryptoinventur und Migrationsplan sollten jetzt auf die Agen</description>
-      <pubDate>Fri, 04 Dec 2026 05:43:52 +0100</pubDate>
-      <guid isPermaLink="false">2026-12-04-0543</guid>
-      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-04-0543.mp3" length="3783456" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
