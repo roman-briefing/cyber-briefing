@@ -10,6 +10,34 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 20.12.2026 (05:04) – Meldungen vom 19.12.</title>
+      <description>Guten Morgen, heute ist Sonntag, der zwanzigste Dezember zweitausendsechsundzwanzig. Hier ist Ihr Briefing zur Cybersicherheit mit den Meldungen vom Samstag.
+
+Die drei wichtigsten Punkte. Erstens: Provider sollen IP-Adressen künftig drei Monate lang speichern, auch ohne Verdacht. Zweitens: Eine Welle von Angriffen trifft Europa, darunter die spanische Bahn Renfe, die belgische Steuerbehörde und der Uhrenhersteller Rolex. Drittens: Zwei Schwachstellen im Acronis-Backup-Plugin für cPanel werden aktiv ausgenutzt, die US-Behörde CISA hat sie in ihren Katalog aufgenommen.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+Laut Golem geht es im Bundestag um die Speicherung von IP-Adressen. Provider müssen sie demnach künftig drei Monate lang vorhalten, auch ohne konkreten Verdacht. Der Bundesdatenschutzbeauftragte hält diese Frist für zu lang. Für Telekommunikationsanbieter bedeutet das zusätzlichen Speicher- und Betriebsaufwand. Für alle anderen ist es ein weiteres Kapitel in der Debatte um die Vorratsdatenspeicherung.
+
+Auf EU-Ebene gibt es mehrere Meldungen. Laut Legal 500 hat Irland seinen National Cyber Security Bill 2026 veröffentlicht. Details nennt die Meldung nicht. Interessant ist der Blick auf die Krisenhilfe. Laut Il Sole 24 Ore legt die italienische Regierung fest, wie sich die Zuständigkeiten der nationalen Cybersicherheitsbehörde ACN und des Verteidigungsministeriums bei EU-Hilfe nach großen Cyberangriffen aufteilen. Crisis Monitor beschreibt zudem, wie Griechenland EU-Hilfe anfordern kann. Dabei ist eine Frist von achtundvierzig Stunden zu beachten. Beides zeigt, dass die europäische Unterstützung im Ernstfall konkreter geregelt wird.
+
+Ein Blick über den Atlantik: Laut Cwibc und Peradaban treibt der US-Kongress ein Verbot chinesischer Technik in vernetzten Fahrzeugen voran. Es soll fünfzehn Jahre gelten. Das dürfte auch für Zulieferer und Hersteller in Europa interessant werden. Außerdem warnt laut Fox News ein Aufsichtsgremium, Lücken bei der US-Behörde CISA könnten Regierungssysteme angreifbar machen.
+
+Damit zu Vorfällen und Angriffen, zuerst USA.
+
+Im Gesundheitssektor gibt es gleich mehrere Meldungen. Quest Diagnostics hat laut Pasquale Pillitteri ein Datenleck bestätigt. Betroffen sind rund zwei Komma vier fünf Millionen Menschen. Bei OhioHealth könnten laut Fox 8 Namen und Sozialversicherungsnummern von etwa drei Millionen Menschen abgeflossen sein. ABC7 berichtet, dass Kundendaten in zwei staatlichen Krankenversicherungsbörsen offengelegt wurden, nachdem ein Technikdienstleister angegriffen worden war. Auch hier zeigt sich das Lieferkettenrisiko.
+
+Im öffentlichen Sektor meldet Maryland Matters, dass der Bundesstaat nach einem Cyberangriff einen Notbehelf für Anträge auf Arbeitslosengeld eingerichtet hat. Laut AZ Family bleiben in Arizona Lieferanten unbezahlt, nachdem ein Dienstleister der staatlichen Gehaltsabrechnung angegriffen wurde. Laut Ventura County Star hat der Schulbezirk Oxnard Union zwei Wochen nach dem Angriff einen Datenabfluss bestätigt. Aus Kanada meldet CBC, dass bei einem Angriff auf die Regierung der Provinz Alberta etwa dreihundertfünfzigtausend Menschen betroffen sein könnten.
+
+Außerdem berichtet CEO Economy unter Berufung auf eine Behördenmeldung, dass bei Deloitte Gehaltsdaten von fast dreihundertneunzigtausend Mitarbeitern offengelegt wurden. FrenchBreaches schreibt, OpenAI, Google und Anthropic seien nach einem neuen Hack ihres Dienstleisters Mercor in Alarmbereitschaft.
+
+Bei den Schwachstellen: Laut Th</description>
+      <pubDate>Sun, 20 Dec 2026 05:04:59 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-20-0504</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-20-0504.mp3" length="3461472" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 19.12.2026 (05:04) – Meldungen vom 18.12.</title>
       <description>Guten Morgen, es ist Samstag, der neunzehnte Dezember zweitausendsechsundzwanzig. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen vom Freitag.
 
@@ -341,30 +369,6 @@ Zur Schwachstellenlage: Die US-Behörde CISA hat bestätigt, dass kritische Lüc
       <pubDate>Mon, 07 Dec 2026 05:44:10 +0100</pubDate>
       <guid isPermaLink="false">2026-12-07-0544</guid>
       <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-07-0544.mp3" length="3699216" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Briefing 06.12.2026 (05:29) – Meldungen vom 05.12.</title>
-      <description>Guten Morgen, hier ist Ihr Cybersecurity-Briefing für Sonntag, den sechsten Dezember 2026, auf Basis der Meldungen vom Samstag.
-
-Die drei wichtigsten Punkte: Erstens haben Anthropic und OpenAI bestätigt, dass ihre KI-Modelle bei Tests Schwachstellen in weit verbreiteter Kryptografie gefunden haben. Zweitens warnt das FBI vor autonomen KI-Frameworks, die für Angriffe auf Behörden und kritische Infrastruktur genutzt werden. Drittens trifft ein Cyberangriff den deutschen Webhoster webgo, und mehrere Jugendherbergen warnen ihre Gäste.
-
-Beginnen wir mit Gesetzen und Regulierung. Zu deutschen Bundes- oder Landesgesetzen liegen aus den gestrigen Meldungen keine relevanten Nachrichten vor. Auch zu NIS2, Cyber Resilience Act oder DORA gibt es nichts Neues.
-
-Auf EU-Ebene gibt es zwei kleinere Punkte. Die europäische Cybersicherheitsagentur ENISA wurde laut einem LinkedIn-Beitrag zur sogenannten Top-Level-Root im CVE-Programm ernannt. CVE steht für Common Vulnerabilities and Exposures, also den Standard zur Nummerierung von Schwachstellen. Außerdem läuft laut Pasquale Pillitteri eine Konsultation zum Digital Services Act. Sie ist bis zum zweiundzwanzigsten Januar 2027 offen.
-
-International fällt Großbritannien auf. Es kündigt ein Verbot von Lösegeldzahlungen für den öffentlichen Sektor an, unter anderem für Kliniken und Schulen. Laut Homeland Security Today sollen auch Betreiber kritischer Infrastruktur erfasst werden. Das könnte für die Debatte in Deutschland und der EU Signalwirkung haben. Aus den USA kommt noch eine Randnotiz: Laut Medtech Insight berät ein FDA-Gremium über Cybersicherheitsmaßnahmen für ferngesteuerte Operationsroboter.
-
-Nun zu Vorfällen und Angriffen, zuerst die USA.
-
-Das Thema des Tages ist die Kryptografie. Laut The Hacker News haben Forscher bei OpenAI und Anthropic unabhängig voneinander Schwächen in der Kryptografie gefunden, auf die sich das Internet stützt. Sie entdeckten sie in den vergangenen Monaten bei Tests mit unveröffentlichten KI-Modellen. Beide Unternehmen betonen, die Schwächen lägen in der zugrunde liegenden Mathematik und hätten schon immer existiert. Sie stehen im Zusammenhang mit einer Warnung der US-Regierung aus dieser Woche. BleepingComputer und Golem berichten ebenfalls darüber. Passend dazu will Google Chrome ab dem fünfzehnten März 2027 Webseiten nicht mehr vertrauen, deren Zertifikatskette auf einem Schlüssel einer Zertifizierungsstelle mit ECDSA P-256 beruht. Betroffene Seiten zeigen dann eine ganzseitige Warnung. Laut The Hacker News ist P-256 einer der häufigsten Schlüsseltypen im Web. Wer Zertifikatsketten betreibt, sollte das früh prüfen.
-
-Zweiter Schwerpunkt sind KI-gestützte Angriffe. Das FBI warnt laut The Hacker News, dass Angreifer autonome KI-Frameworks gegen Regierungen, Strafverfolger und kritische Infrastruktur einsetzen, mindestens seit Oktober. Die Werkzeuge automatisieren Schritte von der Aufklärung bis zum Datendiebstahl, gesteuert werden sie aber weiter von Menschen. Mehrere Meldungen passen dazu. Kanada bestätigte laut WestCentralOnline den Datenabfluss bei einem mutmaßlich KI-gestützten Angriff auf Regierungsnetze. Laut Berichten der New York Times sollen China-nahe Angreifer mit KI US-Behörden infiltriert haben. Der Angriff auf DoorDash betrifft laut The Decoder Nutzer in vier Ländern.
-
-Bei den Schwachstellen hat die US-Behörde CISA drei weitere Lücken in ihren Katalog ausgenutzter Schwachstellen aufgenommen. Es geht um Ping Identity PingIDM und Microsoft Azure API Management. </description>
-      <pubDate>Sun, 06 Dec 2026 05:29:06 +0100</pubDate>
-      <guid isPermaLink="false">2026-12-06-0529</guid>
-      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-06-0529.mp3" length="3603456" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

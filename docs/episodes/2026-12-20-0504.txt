@@ -1,0 +1,49 @@
+Guten Morgen, heute ist Sonntag, der zwanzigste Dezember zweitausendsechsundzwanzig. Hier ist Ihr Briefing zur Cybersicherheit mit den Meldungen vom Samstag.
+
+Die drei wichtigsten Punkte. Erstens: Provider sollen IP-Adressen künftig drei Monate lang speichern, auch ohne Verdacht. Zweitens: Eine Welle von Angriffen trifft Europa, darunter die spanische Bahn Renfe, die belgische Steuerbehörde und der Uhrenhersteller Rolex. Drittens: Zwei Schwachstellen im Acronis-Backup-Plugin für cPanel werden aktiv ausgenutzt, die US-Behörde CISA hat sie in ihren Katalog aufgenommen.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+Laut Golem geht es im Bundestag um die Speicherung von IP-Adressen. Provider müssen sie demnach künftig drei Monate lang vorhalten, auch ohne konkreten Verdacht. Der Bundesdatenschutzbeauftragte hält diese Frist für zu lang. Für Telekommunikationsanbieter bedeutet das zusätzlichen Speicher- und Betriebsaufwand. Für alle anderen ist es ein weiteres Kapitel in der Debatte um die Vorratsdatenspeicherung.
+
+Auf EU-Ebene gibt es mehrere Meldungen. Laut Legal 500 hat Irland seinen National Cyber Security Bill 2026 veröffentlicht. Details nennt die Meldung nicht. Interessant ist der Blick auf die Krisenhilfe. Laut Il Sole 24 Ore legt die italienische Regierung fest, wie sich die Zuständigkeiten der nationalen Cybersicherheitsbehörde ACN und des Verteidigungsministeriums bei EU-Hilfe nach großen Cyberangriffen aufteilen. Crisis Monitor beschreibt zudem, wie Griechenland EU-Hilfe anfordern kann. Dabei ist eine Frist von achtundvierzig Stunden zu beachten. Beides zeigt, dass die europäische Unterstützung im Ernstfall konkreter geregelt wird.
+
+Ein Blick über den Atlantik: Laut Cwibc und Peradaban treibt der US-Kongress ein Verbot chinesischer Technik in vernetzten Fahrzeugen voran. Es soll fünfzehn Jahre gelten. Das dürfte auch für Zulieferer und Hersteller in Europa interessant werden. Außerdem warnt laut Fox News ein Aufsichtsgremium, Lücken bei der US-Behörde CISA könnten Regierungssysteme angreifbar machen.
+
+Damit zu Vorfällen und Angriffen, zuerst USA.
+
+Im Gesundheitssektor gibt es gleich mehrere Meldungen. Quest Diagnostics hat laut Pasquale Pillitteri ein Datenleck bestätigt. Betroffen sind rund zwei Komma vier fünf Millionen Menschen. Bei OhioHealth könnten laut Fox 8 Namen und Sozialversicherungsnummern von etwa drei Millionen Menschen abgeflossen sein. ABC7 berichtet, dass Kundendaten in zwei staatlichen Krankenversicherungsbörsen offengelegt wurden, nachdem ein Technikdienstleister angegriffen worden war. Auch hier zeigt sich das Lieferkettenrisiko.
+
+Im öffentlichen Sektor meldet Maryland Matters, dass der Bundesstaat nach einem Cyberangriff einen Notbehelf für Anträge auf Arbeitslosengeld eingerichtet hat. Laut AZ Family bleiben in Arizona Lieferanten unbezahlt, nachdem ein Dienstleister der staatlichen Gehaltsabrechnung angegriffen wurde. Laut Ventura County Star hat der Schulbezirk Oxnard Union zwei Wochen nach dem Angriff einen Datenabfluss bestätigt. Aus Kanada meldet CBC, dass bei einem Angriff auf die Regierung der Provinz Alberta etwa dreihundertfünfzigtausend Menschen betroffen sein könnten.
+
+Außerdem berichtet CEO Economy unter Berufung auf eine Behördenmeldung, dass bei Deloitte Gehaltsdaten von fast dreihundertneunzigtausend Mitarbeitern offengelegt wurden. FrenchBreaches schreibt, OpenAI, Google und Anthropic seien nach einem neuen Hack ihres Dienstleisters Mercor in Alarmbereitschaft.
+
+Bei den Schwachstellen: Laut The Hacker News und SecurityWeek hat die CISA zwei Lücken im Acronis-Backup-Plugin für cPanel und WebHost Manager in ihren Katalog bekannter ausgenutzter Schwachstellen aufgenommen. Es handelt sich um Rechteausweitungen, die lokal ausgenutzt werden. Acronis spricht von begrenzten, gezielten Angriffen. Laut Security Affairs und MLQ.ai kamen auch Lücken in Mitel-Produkten hinzu. Bundesbehörden in den USA haben nur drei Tage Zeit, acht ausgenutzte Mitel-Schwachstellen zu schließen. Wer Hosting-Server mit cPanel oder Mitel-Telefonie betreibt, sollte das prüfen.
+
+Zudem zeigt The Hacker News, dass eine kritische Lücke im TCP-Code des Linux-Kernels auch über eine gewöhnliche TCP-Verbindung auslösbar ist. Das gelang dem Google-Project-Zero-Forscher Jann Horn im Labor. Es genügt also nicht, Multipath TCP abzuschalten. Ein Kernel-Fix gibt es laut Bericht seit Oktober. Und laut heise erklärt das Node.js-Projekt die neue Version sechsundzwanzig Punkt fünfzehn Punkt eins zum kritischen Sicherheitsupdate.
+
+Nun Europa.
+
+Die größte Meldung ist der Angriff auf die spanische Staatsbahn Renfe. Viele Agenturen berichten darüber, darunter AFP, France 24 und Al Jazeera. Personenbezogene Kundendaten wurden demnach kompromittiert. In Belgien trifft es laut NST Online die Steuerbehörde. Vietnam.vn nennt rund sechshunderttausend betroffene Steuerzahler. Laut GrenzEcho legt ein Angriff auf Bpost mehrere Online-Dienste lahm. Aus Spanien meldet mallorca-services außerdem einen Angriff auf GLS Spain.
+
+In Deutschland und im deutschsprachigen Raum ist die Lage breit gestreut. Laut Ostsee-Zeitung trennt sich die Stadt Schwerin nach einem Hackerangriff vom IT-Dienstleister Planet IC. Die tagesschau berichtet, dass Hochschulen in Baden-Württemberg zwei Monate nach ihrem Cyberangriff immer noch Probleme haben. Bei der Universität Würzburg laufen laut Sat.1 Bayern Ermittlungen. Der Luxemburger Wort zufolge betrifft der Hackerangriff auf die Uni Trier siebenhundert Studierende aus Luxemburg. Die Buchhandelskette Hugendubel ist laut MOPO und TAG24 erneut Ziel eines Angriffs, der Onlineshop war wieder lahmgelegt. Sport.de berichtet, dass ein Biathlon-Verband einen Hackerangriff bestätigt hat. Laut blogspan ist beim Schnäppchenportal mydealz ein Datenleck aufgetreten. Nutzerdaten und der Pepper Bonus sind betroffen.
+
+Aus der Schweiz und Österreich: Laut Nau.ch wurden bei der Uni Basel vierundfünfzigtausend Personendatensätze gestohlen. Rolex bestätigt laut Watson und VOL.AT einen Datenabfluss bei Kunden. Bei einem Partner von Digitec wurden demnach IBAN-Nummern erbeutet. Laut VOL.AT hat Doppelmayr nach seinem Angriff die IT-Systeme wieder in Betrieb genommen.
+
+Weitere Meldungen: Laut Pasquale Pillitteri bekennt sich die Gruppe Emperador zu Angriffen auf Gucci, Prada, Loro Piana und Cucinelli. Die griechische Supermarktkette Sklavenitis meldet laut eKathimerini einen Angriff von begrenztem Ausmaß.
+
+Von Booking.com kommt laut Golem und ComputerBase eine Warnung. Bei einem Dienstleister für die Identitätsprüfung wurden Ausweisdaten und Verifizierungsbilder abgegriffen. Und laut heise müssen Nutzer der Shelly Cloud nach einem IT-Vorfall neue Zugangsdaten setzen. ComputerBase meldet, dass Shelly Firmware-Updates vorläufig aussetzt. Laut SmarthomeAssistent laufen lokale Setups wie Home Assistant weiter.
+
+Zuletzt weltweit.
+
+In Australien melden laut Reuters die Händler Kmart und Aldi Cyberangriffe. Laut Beinsure bestätigt die Kette Officeworks einen separaten Datenabfluss beim Dienstleister Bazaarvoice. In Südafrika sorgt laut Business Insider Africa ein Angriff auf fünf große Containerterminals in der Weihnachtszeit für einen Rückstau bei der Fracht. BleepingComputer meldet, dass beim japanischen Spielekonzern Konami bis zu zwei Komma zwei vier Millionen Konten betroffen sein können. Sie reichen bis ins Jahr zweitausenddrei zurück.
+
+Ebenfalls laut BleepingComputer antworten Angreifer auf GitHub-Fehlerberichte, unter anderem bei OpenAI Codex und Claude Code, mit maßgeschneiderten falschen Lösungen. Nutzer sollen dabei einen PowerShell-Befehl ausführen, der Malware installiert. The Hacker News berichtet über fünf gefälschte Meta-Muse-Apps im App Store, die Facebook-Konten trotz Zwei-Faktor-Authentifizierung übernehmen sollen. Und laut SecurityWeek wurde in den USA ein Russe verurteilt. Er arbeitete mit der staatlich geförderten Gruppe Sector16 an Angriffen auf Industrie- und SCADA-Systeme.
+
+Zur Branche.
+
+Hier ist es ruhig. Zu Messen und Konferenzen liegen keine relevanten Meldungen vor. Beim Trend sticht ein Bericht des Guardian heraus. KI-gestützte Angriffe lassen Sicherheitsfirmen demnach an ihre Kapazitätsgrenze kommen. Zitiert wird der Satz, jeder sei jetzt ein Ziel. Passend dazu warnen laut Howl.link die europäischen CSIRTs vor KI-gestützten Angriffs-Frameworks und wachsenden Cyberbedrohungen.
+
+Bei Finanzierungen und Übernahmen: Laut jawlah.co plant der Netzwerksicherheitsanbieter Cato Networks einen Börsengang im Jahr zweitausendsiebenundzwanzig. Varindia schreibt, die Zukäufe von Palo Alto Networks weckten Sorgen vor einem Lock-in, also vor zu großer Abhängigkeit von einem Anbieter.
+
+Das war das Briefing für heute. Prüfen Sie über das Wochenende Ihre Acronis-, Mitel- und Node.js-Installationen, und kommen Sie gut in den Sonntag.
