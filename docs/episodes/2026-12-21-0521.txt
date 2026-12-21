@@ -1,0 +1,47 @@
+Guten Morgen, heute ist Montag, der einundzwanzigste Dezember 2026. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen vom Sonntag.
+
+Die drei wichtigsten Punkte. Erstens: Australien meldet einen Cyberangriff auf das Innenministerium, Online-Dienste wurden vorsorglich abgeschaltet. Zweitens: Bei der französischen Bank Crédit Mutuel Arkéa sind offenbar mehr als zweihundert Millionen Euro abgeflossen. Drittens: In der Schweiz sind gleich mehrere Datenabflüsse bekannt geworden, von Polizei und Justiz bis zur Universität Basel.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+Zu deutschen Bundes- und Landesgesetzen liegt heute nichts Belastbares vor. Ein Beitrag befasst sich mit dem Schutz Kritischer Infrastrukturen, kurz KRITIS. Laut datensicherheit.de plädiert die Konferenz der Informationsfreiheitsbeauftragten dafür, diesen Schutz mit der Informationsfreiheit zu vereinbaren. Details nennt die Meldung nicht.
+
+Wichtig für die Debatte um staatliche Überwachung ist eine Entscheidung aus Österreich. Laut heise hat der Verfassungsgerichtshof in Wien die Messenger-Überwachung aufgehoben, den sogenannten Bundestrojaner. Staatliche Schadsoftware bleibt demnach grundsätzlich möglich, aber nur in engen Grenzen. Das Urteil dürfte auch hierzulande beobachtet werden.
+
+Auf EU-Ebene gab es nur wenig. Laut einem Beitrag von Pasquale Pillitteri warnen EU-Agenturen, dass Angriffe mit KI-Agenten Europa bereits erreicht haben. Außerdem wurde berichtet, dass ein bulgarischer Innovationshub einem europäischen Konsortium beigetreten ist. Es will eine Plattform für Cyberresilienz in kleinen und mittleren Unternehmen starten. Und Xpert.Digital beschreibt, wie NIS2, die europäische Richtlinie zur Netz- und Informationssicherheit, den Einkauf verändert. Cybersicherheit entscheide zunehmend darüber, wer B2B-Aufträge bekommt.
+
+Nun zu Vorfällen und Angriffen, zuerst die USA.
+
+Auf Bundesebene gibt es mehrere Warnungen. Laut SecurityWeek hat die US-Behörde CISA gleich acht ausgenutzte Schwachstellen in Mitel MiCollab in ihren KEV-Katalog aufgenommen. KEV steht für Known Exploited Vulnerabilities, also bekanntermaßen ausgenutzte Lücken. Bundesbehörden sollen sie innerhalb von drei Tagen schließen. Das Portal shattered.io zählt fünfundzwanzig neue KEV-Einträge in nur zwei Tagen. Dazu kommt laut Pasquale Pillitteri eine bereits ausgenutzte Lücke in der SAML-Anbindung von SAP NetWeaver. Wer diese Produkte einsetzt, sollte prüfen, ob Patches eingespielt sind. CyberSecurityNews berichtet außerdem über eine kritische Lücke im Werkzeug Vite, mit der Zugangsdaten für KI-Programmierassistenten und Cloud-Dienste gestohlen werden.
+
+Ein Urteil mit geopolitischem Bezug: Laut BleepingComputer wurde ein Hacker zu hundert Monaten Haft verurteilt. Er hatte mit einer staatlich unterstützten russischen Gruppe Systeme von Öl- und Gasanlagen in den USA angegriffen.
+
+Auf Landes- und Kommunalebene trifft es mehrere Verwaltungen. Laut Cowboy State Daily und Wyoming News Now wurden Server des Bundesstaates Wyoming angegriffen, es ist bereits der zweite Vorfall dort innerhalb von zwei Wochen. In Nebraska arbeiten Omaha und Douglas County laut WOWT weiter an der Wiederherstellung ihrer Dienste. Die Stadt Riverhead im Bundesstaat New York hat laut Newsday keinen Publikumsverkehr mehr. In Virginia sagt Gouverneurin Spanberger laut MLQ, Hacker seien in Netzwerke eingedrungen, hätten aber keine Bürgerdaten erbeutet. Sie wirft der Bundesregierung zugleich vor, bei der Cybersicherheit völlig zurückzufahren.
+
+Passend dazu die Politik in Washington. Laut The Record hat der Senat die Verlängerung von Section 702 des FISA-Gesetzes mit dreiundsiebzig zu fünfundzwanzig Stimmen beschlossen. FISA ist das Gesetz zur Auslandsaufklärung. Es geht nun an Präsident Trump. Die Kandidatin für den Posten der nationalen Cyberdirektorin, Kirsten Davies, wurde dagegen nicht mehr behandelt. Ob das vor dem Machtwechsel im Kongress im Januar noch gelingt, ist offen.
+
+Außerdem gibt es Berichte über Datenabflüsse bei einem großen Energieunternehmen, laut Fox News, und beim Labordienstleister Quest, wo laut Hartford Courant Patientendaten von Millionen Menschen betroffen sein könnten. Der Mobilfunkanbieter AT&T einigt sich laut Fox 10 in einer Sammelklage zu einem Datenleck auf einen Vergleich über neunundfünfzig Millionen Dollar. Und laut Help Net Security hat ein Vorfall bei Deloitte Mitarbeiterdaten offengelegt.
+
+Weiter nach Europa, mit starkem Schwerpunkt auf der Schweiz und auf Deutschland.
+
+In Deutschland sind laut heise die Onlineshops von Hugendubel und ebook.de nach einem Cyberangriff vorerst nicht erreichbar. Schon im November gab es einen ähnlichen Vorfall. Laut heise erreichen Phishing-Mails zu Hotelbuchungen nun auch Kunden von Trivago Deals, offenbar gab es dort einen IT-Vorfall. Booking.com warnt laut heise Kunden vor einem Datenleck bei einem Dienstleister. In den USA gibt es laut NewsNation bereits eine Klage wegen angeblich abgeflossener Passdaten. Die Süddeutsche Zeitung erklärt, wie es zur Sicherheitslücke beim Hackerangriff auf die LMU München kam. Auch bei der Deutschen Bank ist von einem Datenleck die Rede, mehr als die Überschrift liegt dazu aber nicht vor. WinFuture warnt, dass Updates für 1Password ein Datenleck im Browser nur teilweise schließen.
+
+In der Schweiz häufen sich die Meldungen. Laut Spiegel und Anadolu sind Personaldaten von Tausenden Staatsbediensteten eines Kantons abgeflossen. Laut FAZ steckt die Gruppe Ven0m hinter einem Diebstahl von Daten von Polizei und Justiz. Laut Badischer Zeitung gelangten mehr als fünfzigtausend persönliche Daten von der Universität Basel nach außen. Aus dem Wallis warnt 20 Minuten vor Phishing-Mails mit echten Namen. Die NZZ berichtet, dass der Händler Transa Opfer eines KI-gestützten Hacks wurde.
+
+In Frankreich gilt der Fall Crédit Mutuel Arkéa als schwerwiegend. Laut Spiegel erbeuteten Hacker wohl mehr als zweihundert Millionen Euro. Der Schaden wird mit zweihundertzwanzig Millionen Euro beziffert. Französische Staatsanwälte betonen laut Ticker News, diese Zahl sei nicht endgültig. In Spanien meldet die staatliche Bahn Renfe laut Hürriyet Daily News einen Cyberangriff. Die Gruppe hinter dem Nestlé-Datenleck fordert laut shattered.io achtzig Millionen Dollar, die Frist läuft am sechsundzwanzigsten Dezember ab.
+
+Nun weltweit.
+
+Das größte Thema ist Australien. Laut Spiegel, FAZ und Deutschlandfunk wurde das Innenministerium angegriffen. Laut DW und Euronews wurden einige Online-Dienste vorsorglich abgeschaltet. Die Berliner Zeitung spricht von mehr als sechzig betroffenen Organisationen. Der Guardian zählt auch Aldi und Kmart zu den jüngsten Opfern und schreibt, Australien rechne mit weiteren Angriffen. Es ist die nächste Attacke in einer Serie.
+
+In Libyen waren laut Reuters staatliche Webseiten nach einem Cyberangriff gestört, der Telekommunikationsanbieter LPTIC bestätigte laut Libya Herald einen Angriff. In Malaysia haben Banken laut Yeni Safak Transaktionslimits gesetzt. Die Regierung betont laut South China Morning Post, es seien keine Spareinlagen gestohlen worden. In Indien wurden laut shattered.io bei der Bank of Maharashtra rund zweiundneunzig Crore Rupien abgezogen. Das indische Cricket-Verband BCCI konnte laut Al Jazeera nach einem Bankangriff Gelder zurückholen. Beim südafrikanischen Händler Pick n Pay kam es laut shattered.io zu einem sechstägigen Ausfall.
+
+Für Administratoren relevant sind die Apple-Updates. Laut Golem schließen sie zahlreiche Lücken in iOS und macOS. Exploits sind bereits im Umlauf, das Einspielen ist daher dringend.
+
+Zuletzt die Branche.
+
+Das Thema Künstliche Intelligenz zieht sich durch viele Meldungen. Laut TRT World und Anadolu warnt der Microsoft-Chef, KI gebe Einzelnen die Angriffsfähigkeiten eines Staates. Cybersecurity Insiders schreibt, KI beschleunige Ransomware und mache Transparenz bei Schwachstellen zur Pflicht. Die Zentralbank Nigerias sieht laut Nairametrics wachsenden Bedarf an KI- und Cyber-Kompetenzen im Finanzsektor.
+
+Beim Kapital zeigt sich ein starker Markt. Laut CTech peilt Cato Networks für einen Börsengang 2027 eine Bewertung von bis zu neun Milliarden Dollar an. Ein israelisches Cybersecurity-Startup erreicht laut VnExpress eine Bewertung von zwanzig Milliarden Dollar, der Gründer Yotam Segev ist damit Milliardär. Estland und Jordanien haben laut der jordanischen Nachrichtenagentur ein Abkommen zur Cybersicherheit unterzeichnet. Zu Messen und Konferenzen gab es keine verwertbaren Meldungen.
+
+Das war das Briefing für heute. Ich wünsche Ihnen einen ruhigen Wochenstart und gute Updates.
