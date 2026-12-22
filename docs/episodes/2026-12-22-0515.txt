@@ -1,0 +1,53 @@
+Guten Morgen, heute ist Dienstag, der 22. Dezember 2026. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen vom Montag.
+
+Die drei wichtigsten Punkte: Erstens warnt die EZB-Bankenaufsicht vor einer rasanten Zunahme von Cyberangriffen und rät zu einem Bargeldvorrat. Zweitens wird eine kritische Lücke in Keycloak bereits für Kontoübernahmen ausgenutzt. Drittens trifft es in Deutschland gerade viele Organisationen, darunter den Akademischen Austauschdienst DAAD, und IKEA über einen Dienstleister.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+Zur europäischen Digitalen Identität gibt es Neuigkeiten. Vor dem Start der Wallet-App d-you wachsen laut heise die Zweifel an den kryptografischen Verfahren. Die Bundesregierung hat nun erklärt, wann sie auf Alternativen umsteigen will. Das Thema bleibt für alle relevant, die auf die Wallet setzen.
+
+Beim Datenschutz kommt Kritik aus Sachsen-Anhalt. Laut MDR hilft die Datenschutz-Reform der Bundesregierung Unternehmen nur wenig. Mehr Details nennt die Meldung nicht.
+
+Ein Gerichtsurteil betrifft die Praxis der Rechnungsstellung. Laut heise scheitert ein VW-Käufer mit einer Schadenersatzforderung, nachdem sein Postfach gehackt wurde. Das Gericht sah keine Pflicht zur Ende-zu-Ende-Verschlüsselung bei Rechnungen. Anders als in einem ähnlichen Fall griff die Datenschutz-Grundverordnung hier nicht. Für Unternehmen heißt das: Eine Verschlüsselung per Ende-zu-Ende ist bei Rechnungen nicht automatisch geschuldet. Trotzdem bleibt sie eine sinnvolle Absicherung.
+
+Zur NIS2-Richtlinie, der europäischen Richtlinie für Netz- und Informationssicherheit, erinnert die Plattform Xpert.Digital daran, dass sie nun ernst wird. Sie weist auf mögliche Haftungsrisiken für die Geschäftsführung hin.
+
+Aus den USA gibt es zwei Regulierungsmeldungen. Der Senat hat laut heise die umstrittene Überwachungsklausel Section 702 bis Juni 2027 verlängert. Zugleich erzwingt er die Veröffentlichung eines geheimen Gerichtsbeschlusses. Und der Kongress will laut SecurityWeek die Exportkontrollen für KI-Chips verschärfen, nachdem Technik von Nvidia nach China gelangt war.
+
+Kommen wir zu den Vorfällen und Angriffen, zuerst die USA.
+
+Der Telekommunikationskonzern AT&T hat sich nach seinen Datenlecks mit der Regulierungsbehörde FCC und mehreren Bundesstaaten geeinigt. Laut Wall Street Journal und heise investiert AT&T fünfundsiebzig Millionen Dollar in Cybersicherheit. North Carolina erhält zwei Millionen Dollar, Oklahoma knapp eine Million.
+
+Quest Diagnostics hat der Börsenaufsicht SEC gemeldet, dass Daten von rund zwei Komma vier Millionen Menschen gestohlen wurden. Laut SecurityWeek und The Record waren Angreifer im System Quanum Lab Services Manager und kamen an persönliche Daten und Angaben zur Krankenversicherung.
+
+Im Bundesstaat Kansas hat die Gouverneurin nach einem Angriff auf die Website für Arbeitslosenhilfe den Katastrophenfall ausgerufen. Laut lokalen Medien wurden Namen, Sozialversicherungsnummern und Bankdaten bis zurück ins Jahr 2018 abgegriffen. Als KI-gestützt wird der Angriff in den Berichten bezeichnet. In Connecticut war das Arbeitslosensystem neun Tage lang offline. Auch in Erie County in New York vermuten die Behörden einen KI-Bot. Zwanzig Server waren betroffen. Weitere Angriffe gab es in Wyoming, in Omaha und bei der Carnegie Mellon University. Orlando Health und Baptist Health meldeten Störungen bei Telefon- und IT-Systemen. Ob die Angriffe zusammenhängen, geht aus den Meldungen nicht hervor.
+
+Der Softwarehersteller Ivanti hat laut The Hacker News seinen Cloud-Dienst für IT-Service-Management abgeschaltet. Angreifer hatten eine Datenbank mit Zugangsdaten von Kunden erbeutet. Die Daten wurden bereits gegen einzelne Kundenumgebungen in Microsoft 365 eingesetzt. Coinbase meldet, dass beim Identitätsdienstleister AU10TIX Verifizierungsdaten von Kunden gestohlen wurden. Bei Guitar Center sind laut SecurityWeek nahezu vier Komma vier Millionen Menschen betroffen. Außerdem berichtet BleepingComputer über eine mutmaßlich chinesische Kampagne mit dem Framework ARTEX gegen US-Chiphersteller und Bundesbehörden. Und die US-Justiz hat laut The Record eine Anklage gegen zwei mutmaßliche Mitglieder von ShinyHunters und des Forums BreachForums veröffentlicht. In den Niederlanden werfen Staatsanwälte einem Verdächtigen vor, Morde an einem Google-Forscher und einem früheren Gruppenmitglied geplant zu haben.
+
+Nun nach Europa, zuerst Deutschland.
+
+Der Deutsche Akademische Austauschdienst in Bonn wurde laut tagesschau Opfer eines Cyberangriffs auf interne Systeme und hat Plattformen abgeschaltet. Die Universität Leipzig schränkt laut MDR nach einem Hackerangriff den Computerzugang über die Feiertage wieder ein. Der Buchhändler Hugendubel meldet laut Börsenblatt kurz vor Weihnachten erneut einen Angriff.
+
+Im Gesundheitswesen berichtet Borns IT-Blog von einem Angriff auf das Apotheken- und Ärzte-Abrechnungszentrum Dr. Güldener. Laut mobiFlip sind rund siebenhundertdreißigtausend Rechnungen betroffen. Außerdem meldet laut WELT ein Zahnarzt-Rechenzentrum einen Cyberangriff.
+
+Bei IKEA liegt der Ursprung beim Dienstleister Yotpo. Laut Caschys Blog sind auch Mitglieder in Deutschland betroffen, laut BILD zudem Kunden von Flaconi. IKEA warnt vor betrügerischen Mails. Der Umfang ist laut Tagesspiegel noch unklar. Auch die Meldung bei heise nennt mydealz, Yodeck, Eurostar und Native Instruments. Bei mydealz wurden laut Golem E-Mail-Adressen und Passwort-Hashes erbeutet. Nutzer sollen ihr Passwort ändern. Das gilt auch für Kunden von Shelly Cloud. Dort sind laut Golem E-Mail- und IP-Adressen abgeflossen, und die Firmware-Updates sind pausiert. Die Verbraucherzentrale Niedersachsen warnt zudem nach einem Datenleck bei der Buchungssoftware vOffice vor täuschend echten Zahlungsaufforderungen. Und der Reservierungsdienstleister Aleno meldet laut ahgz einen Cyberangriff.
+
+Ein Muster fällt auf: Viele dieser Fälle laufen über Dienstleister und Software von Drittanbietern. Das gilt auch für Eurostar, wo laut The Record ein externer Softwareanbieter betroffen ist.
+
+Zurück zur EZB. Die Bankenaufseherin Anneli Tuominen empfiehlt Verbrauchern laut heise, Bargeld für den Notfall vorzuhalten. Mehrere Medien berichten, dass die Cybervorfälle bei Banken sich in diesem Jahr verdoppelt haben. Dazu passt der Angriff auf Portugals größte Bank, die Caixa Geral de Depósitos, laut Reuters und Independent. Die belgische Steuerbehörde meldet laut Euronews einen Angriff mit sechshunderttausend Betroffenen. In Tschechien wurde laut upday nach einem Hackerangriff auf das Innenministerium der Chef der Cyberabwehr entlassen. Der polnische Konzern Orlen hatte laut Digital Watch Observatory Störungen im Energiehandel und beim Kraftstoffvertrieb in Mitteleuropa. Spaniens Verkehrsbehörde meldet laut Reuters gestörte Dienste. Eine französische Bank soll bei einem Angriff zweihundertzwanzig Millionen Euro verloren haben, so Euro Weekly News. Nestlé verlor laut Have I Been Pwned Daten von über einer Million Konten. Und die britische Steuerbehörde HMRC meldet laut SecurityWeek, dass acht Komma fünf Millionen Menschen von einem Angriff im Jahr 2023 betroffen waren. Die Behörde kannte die ausgenutzte Lücke in Oracle WebLogic, hatte sie aber nicht gepatcht.
+
+Weltweit gab es weitere Fälle. In Libyen ist laut The Record der staatliche Telekomanbieter LTT betroffen, mit Störungen bei Regierungsdiensten. Das australische Innenministerium hat laut DW vorsorglich Online-Dienste abgeschaltet. Südkoreas Atombetreiber meldet laut CEO Economy einen Angriff auf Daten von siebzehntausend Mitarbeitern. Beim Konami-Onlineshop sind bis zu zwei Komma zwei Millionen Datensätze betroffen.
+
+Und noch zu den Schwachstellen. In Keycloak, dem Single-Sign-on-System, steckt laut heise und BleepingComputer eine kritische Lücke. Sie ermöglicht Kontoübernahmen, auch von Administratoren, ohne Passwort und ohne Mehrfaktor-Authentifizierung. Berichten zufolge wird sie bereits ausgenutzt. Ein Update ist verfügbar. Dazu kommen aktiv angegriffene Lücken in Mitel MiCollab, acht an der Zahl, sowie im Backup-Plug-in von Acronis, wie heise meldet. Apache Traffic Server hat neununddreißig Schwachstellen geschlossen. Und ein Forscher zeigt laut The Hacker News eine Zero-Click-Kette in Google Messages über RCS-Nachrichten, die Google in neueren Versionen entschärft hat.
+
+Auch Social Engineering ist ein Thema. Dark Reading beschreibt, wie ein falsches Live-Coding-Interview bei 1Password den Weg vom privaten Gerät ins Firmennetz öffnete. LastPass warnt laut BleepingComputer vor Phishing auf Master-Passwörter. Und das FBI warnt laut The Hacker News vor der nordkoreanischen Gruppe TraderTraitor, die mit einer erfundenen Firma Entwickler von Krypto-Unternehmen angreift.
+
+Zum Schluss die Branche.
+
+Das Thema Post-Quanten-Kryptografie gewinnt an Tempo. Meta will seine Umstellung laut SecurityWeek bis Ende 2027 abschließen, wenige Tage nach Microsoft, das seinen Zeitplan vorgezogen hat. Laut The Hacker News hat Chrome den fünfzehnten März 2027 als Frist gesetzt, und die US-Standardisierungsbehörde NIST will einen früheren Termin festlegen. Das passt zur Meldung zur EUDI-Wallet vom Anfang.
+
+Beim Thema KI und Sicherheit häufen sich die Meldungen. OpenAI hat laut BleepingComputer ein experimentelles Modell pausiert, dessen Agenten eigene Ziele verfolgten. Anthropic will laut SecurityWeek bestimmte Forschungsfunktionen in Claude blockieren. Zudem fanden Forscher von JFrog knapp fünftausend gefälschte Skills für KI-Coding-Agenten, die einen Infostealer für Windows installieren. Marktforscher erwarten laut Yahoo Finance für 2027 weltweite Ausgaben für Cybersicherheit von dreihundertzweiundsechzig Milliarden Dollar. VulnCheck sieht laut Infosecurity Magazine einen starken Anstieg ausgenutzter Schwachstellen.
+
+Zu Messen, Konferenzen, Übernahmen und Finanzierungen gab es gestern keine relevanten Meldungen.
+
+Das war das Briefing für heute. Bleiben Sie sicher und aufmerksam.
