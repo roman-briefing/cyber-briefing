@@ -10,6 +10,34 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 23.12.2026 (05:17) – Meldungen vom 22.12.</title>
+      <description>Guten Morgen, heute ist Mittwoch, der dreiundzwanzigste Dezember zweitausendsechsundzwanzig. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen vom Dienstag.
+
+Die drei wichtigsten Punkte: Erstens hat Ivanti nach einem KI-gestützten Angriff seine Cloud für IT-Service-Management abgeschaltet. Zweitens gibt das BSI der digitalen Brieftasche d-you grünes Licht, aber nur mit Auflagen. Drittens reißt die Serie von Angriffen auf deutsche Unternehmen und Hochschulen nicht ab, von Afterbuy bis zum DAAD.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+Die digitale Brieftasche d-you soll am zweiten Januar starten. Laut heise und Golem hat das Bundesamt für Sicherheit in der Informationstechnik, kurz BSI, keine Einwände gegen den Start. Das gilt aber nur unter Bedingungen und nicht für alle Szenarien. Golem schreibt, die Behörde sehe weiter Optimierungsbedarf bei der Sicherheit. Wer d-you in Verwaltung oder Unternehmen einplant, sollte die Auflagen des BSI genau lesen.
+
+Beim Thema Vorratsdatenspeicherung hagelt es Kritik. Laut heise bemängelt die Datenschutzkonferenz den Bundestagsbeschluss zur Speicherung von IP-Adressen scharf. Er sei unverhältnismäßig und unzureichend begründet.
+
+Außerdem hat die Bundesregierung laut Golem den jahrelangen Streit um ihre Facebook-Fanseiten beigelegt. Der neue Bundesdatenschutzbeauftragte will die Nutzung des Netzwerks durch die Regierung nicht mit übermäßigem Datenschutz erschweren. Auf Landesebene hat Brandenburg laut Lausitzer Rundschau einen Zehn-Punkte-Plan zur Cybersicherheit beschlossen.
+
+Nach Europa ein kurzer Blick auf die Finanzaufsicht. Mehrere Medien berichten, die Europäische Zentralbank warne, dass sich Cybervorfälle bei europäischen Banken binnen eines Jahres verdoppelt hätten. Genannt wird eine Zahl von rund neunzig. Die EZB rät Haushalten, etwas Bargeld für den Notfall zu Hause zu haben. Als Treiber nennt sie unter anderem künstliche Intelligenz.
+
+Aus den USA kommt ein Gesetz mit Folgen für Europa. Der Kongress hat laut mehreren Berichten schärfere Exportkontrollen für KI-Chips gegen China beschlossen. Das Gesetz liegt nun beim Präsidenten. Die Aktien von Nvidia und auch von ASML gerieten unter Druck. Ebenfalls in den USA liegt laut Federal News Network ein Gesetzentwurf im Senat, der kritische Infrastruktur vor KI-gestützten Angriffen schützen soll.
+
+Damit zu Vorfällen und Angriffen, zuerst die USA.
+
+Im Mittelpunkt steht Ivanti. Laut BleepingComputer und SecurityWeek hat der Hersteller am Montag alle Cloud-Umgebungen für IT-Service-Management abgeschaltet. Auslöser war ein KI-gestützter Angriff, der zuerst die Rechenzentrumsregion Washington traf. Der Angreifer nutzte abgegriffene Zugangsdaten gegen Kundenumgebungen, mindestens einmal mit Erfolg. Microsoft ordnet die Aktivität laut The Hacker News einer Kampagne namens Storm-3429 zu. Sie zielt seit dem neunzehnten Dezember auf Dienstkonten und Anwendungsintegrationen in Entra-ID-Mandanten. Laut heise müssen die Administratoren nun selbst ran. Wer Ivanti ITSM nutzt, sollte Zugangsdaten und Anwendungsgeheimnisse rotieren. Ein ähnliches Muster zeigt Click, früher ClickDimensions. Die Marketing-Plattform ging offline, nachdem Anwendungsgeheimnisse in achtzehn Mandanten missbraucht wurden.
+
+Die US-Post USPS hat laut BleepingComputer einen Cyberangriff bestätigt. Die Erpressergruppe The Cabal behauptet, Kunden-, Mitarbeiter- und Finanzdaten gestohlen zu haben. Die Post sagt laut The Record, sie habe die Aktivität eingedämmt. Die Cloud-Plattform Adva</description>
+      <pubDate>Wed, 23 Dec 2026 05:17:34 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-23-0517</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-23-0517.mp3" length="3839472" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 22.12.2026 (05:15) – Meldungen vom 21.12.</title>
       <description>Guten Morgen, heute ist Dienstag, der 22. Dezember 2026. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen vom Montag.
 
@@ -349,32 +377,6 @@ Laut Medienberichten hat die US-Behörde CISA sechs aktiv ausgenutzte Lücken in
       <pubDate>Thu, 10 Dec 2026 06:12:53 +0100</pubDate>
       <guid isPermaLink="false">2026-12-10-0612</guid>
       <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-10-0612.mp3" length="3503664" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Briefing 09.12.2026 (05:58) – Meldungen vom 08.12.</title>
-      <description>Guten Morgen, heute ist Mittwoch, der 9. Dezember 2026. Willkommen zu Ihrem Cybersicherheits-Briefing mit den Meldungen vom Dienstag.
-
-Die drei wichtigsten Punkte: Erstens beschäftigen gleich mehrere deutsche Konzerne die Ermittler, vor allem Munich Re mit Ergo und der Hoster Ionos. Zweitens hat Microsoft einen Rekord-Patchday vorgelegt, doch ausgerechnet die ausgenutzte Exchange-Lücke bleibt offen. Drittens fordern Erpresser von Nestlé angeblich achtzig Millionen US-Dollar.
-
-Beginnen wir mit Gesetzen und Regulierung.
-
-In Deutschland steht eine Befugnis-Erweiterung im Fokus. Laut heise darf der Bundesnachrichtendienst bald selbst operativ tätig werden. Der Auslandsgeheimdienst plant demnach Einsätze gemeinsam mit ukrainischen Cyber- und Drohneneinheiten. Auf Landesebene meldet die Süddeutsche Zeitung für Thüringen rund neun Millionen Angriffsversuche auf die Systeme des Landes.
-
-Auf EU-Ebene gibt es eine Neuerung bei der Schwachstellenverwaltung. Laut Industrial Cyber ist die europäische Cybersicherheitsagentur ENISA jetzt neben der US-Behörde CISA und der Organisation MITRE ein sogenannter CVE Top-Level Root. Damit wächst Europas Rolle bei der Vergabe von Schwachstellen-Kennungen. Außerdem hat die EU laut Pasquale Pillitteri die Cloud-Dienste AWS und Azure erstmals als Gatekeeper benannt. Amazon will dagegen Einspruch einlegen. Die Europäische Zentralbank prüft laut Computing UK, wie gut Banken gegen KI-gestützte Cyberbedrohungen gerüstet sind. Und Politico berichtet laut einer ukrainischen Nachrichtenagentur, Europa sorge sich um eine mögliche US-Aufsicht über KI-gestützte Verschlüsselung. Dazu passt eine Meldung aus der Branche, auf die ich später komme.
-
-Ein kurzer Blick in die USA: Laut The Record soll das wichtige Informationsaustauschgesetz CISA 2015 über einen Übergangshaushalt des Repräsentantenhauses eine kurze Verlängerung bekommen. Es schützt Unternehmen rechtlich, wenn sie Bedrohungsdaten teilen.
-
-Damit zu Vorfällen und Angriffen, zuerst in den USA.
-
-Das Thema des Tages ist der Microsoft-Patchday. Laut BleepingComputer schließt Microsoft einen Rekord von eintausendfünfhunderteinundvierzig Schwachstellen, SecurityWeek und Dark Reading sprechen von mehr als eintausenddreihundert. Darunter sind zwei bereits ausgenutzte Zero-Days und eine kritische .NET-Lücke mit dem Namen NemesIIS. Laut SecurityWeek ist aber die aktiv ausgenutzte Exchange-Lücke nicht dabei. Die CISA hat die kritische Spoofing-Schwachstelle in Exchange Server mit einem CVSS-Wert von neun Komma drei in ihren Katalog ausgenutzter Lücken aufgenommen. Bundesbehörden in den USA müssen sie laut BleepingComputer bis Donnerstag entschärfen. Wer Exchange selbst betreibt, sollte die empfohlenen Gegenmaßnahmen prüfen. Auch eine kritische Azure-API-Lücke steht laut Dark Reading nun im Katalog.
-
-Das US-Außenministerium hat laut The Record einen Cyberangriff auf das Zahlungssystem für Diplomaten bestätigt. Die Berliner Zeitung schreibt von einem weltweit lahmgelegten Zahlungssystem. Die Texas Workforce Commission hält laut BleepingComputer ihr Portal für Arbeitslosengeld seit Tagen offline. Zuvor hatten Bürger gemeldet, Angreifer hätten E-Mail-Adressen, Bankdaten und MFA-Einstellungen ihrer Konten geändert.
-
-Für die Lieferkette ist HashiCorp relevant. Laut SecurityWeek missbrauchten Angreifer zwei Bot-Konten des Unternehmens und stahlen Geheimnisse, darunter Zugangsdaten zum Signieren und Ausliefern von Releases. HashiCorp hat neue Veröffentlichungen eingeschränkt und rät la</description>
-      <pubDate>Wed, 09 Dec 2026 05:58:41 +0100</pubDate>
-      <guid isPermaLink="false">2026-12-09-0558</guid>
-      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-09-0558.mp3" length="3986928" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

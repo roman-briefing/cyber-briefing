@@ -1,0 +1,51 @@
+Guten Morgen, heute ist Mittwoch, der dreiundzwanzigste Dezember zweitausendsechsundzwanzig. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen vom Dienstag.
+
+Die drei wichtigsten Punkte: Erstens hat Ivanti nach einem KI-gestützten Angriff seine Cloud für IT-Service-Management abgeschaltet. Zweitens gibt das BSI der digitalen Brieftasche d-you grünes Licht, aber nur mit Auflagen. Drittens reißt die Serie von Angriffen auf deutsche Unternehmen und Hochschulen nicht ab, von Afterbuy bis zum DAAD.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+Die digitale Brieftasche d-you soll am zweiten Januar starten. Laut heise und Golem hat das Bundesamt für Sicherheit in der Informationstechnik, kurz BSI, keine Einwände gegen den Start. Das gilt aber nur unter Bedingungen und nicht für alle Szenarien. Golem schreibt, die Behörde sehe weiter Optimierungsbedarf bei der Sicherheit. Wer d-you in Verwaltung oder Unternehmen einplant, sollte die Auflagen des BSI genau lesen.
+
+Beim Thema Vorratsdatenspeicherung hagelt es Kritik. Laut heise bemängelt die Datenschutzkonferenz den Bundestagsbeschluss zur Speicherung von IP-Adressen scharf. Er sei unverhältnismäßig und unzureichend begründet.
+
+Außerdem hat die Bundesregierung laut Golem den jahrelangen Streit um ihre Facebook-Fanseiten beigelegt. Der neue Bundesdatenschutzbeauftragte will die Nutzung des Netzwerks durch die Regierung nicht mit übermäßigem Datenschutz erschweren. Auf Landesebene hat Brandenburg laut Lausitzer Rundschau einen Zehn-Punkte-Plan zur Cybersicherheit beschlossen.
+
+Nach Europa ein kurzer Blick auf die Finanzaufsicht. Mehrere Medien berichten, die Europäische Zentralbank warne, dass sich Cybervorfälle bei europäischen Banken binnen eines Jahres verdoppelt hätten. Genannt wird eine Zahl von rund neunzig. Die EZB rät Haushalten, etwas Bargeld für den Notfall zu Hause zu haben. Als Treiber nennt sie unter anderem künstliche Intelligenz.
+
+Aus den USA kommt ein Gesetz mit Folgen für Europa. Der Kongress hat laut mehreren Berichten schärfere Exportkontrollen für KI-Chips gegen China beschlossen. Das Gesetz liegt nun beim Präsidenten. Die Aktien von Nvidia und auch von ASML gerieten unter Druck. Ebenfalls in den USA liegt laut Federal News Network ein Gesetzentwurf im Senat, der kritische Infrastruktur vor KI-gestützten Angriffen schützen soll.
+
+Damit zu Vorfällen und Angriffen, zuerst die USA.
+
+Im Mittelpunkt steht Ivanti. Laut BleepingComputer und SecurityWeek hat der Hersteller am Montag alle Cloud-Umgebungen für IT-Service-Management abgeschaltet. Auslöser war ein KI-gestützter Angriff, der zuerst die Rechenzentrumsregion Washington traf. Der Angreifer nutzte abgegriffene Zugangsdaten gegen Kundenumgebungen, mindestens einmal mit Erfolg. Microsoft ordnet die Aktivität laut The Hacker News einer Kampagne namens Storm-3429 zu. Sie zielt seit dem neunzehnten Dezember auf Dienstkonten und Anwendungsintegrationen in Entra-ID-Mandanten. Laut heise müssen die Administratoren nun selbst ran. Wer Ivanti ITSM nutzt, sollte Zugangsdaten und Anwendungsgeheimnisse rotieren. Ein ähnliches Muster zeigt Click, früher ClickDimensions. Die Marketing-Plattform ging offline, nachdem Anwendungsgeheimnisse in achtzehn Mandanten missbraucht wurden.
+
+Die US-Post USPS hat laut BleepingComputer einen Cyberangriff bestätigt. Die Erpressergruppe The Cabal behauptet, Kunden-, Mitarbeiter- und Finanzdaten gestohlen zu haben. Die Post sagt laut The Record, sie habe die Aktivität eingedämmt. Die Cloud-Plattform AdvancedMD, die rund fünfundsechzigtausend Behandler nutzen, ist nach unbefugten Aktivitäten offline, laut SecurityWeek. Die Handelskette Guitar Center meldet laut The Record, dass bei einem Angriff am Black Friday Zahlungskartendaten von rund vier Komma drei Millionen Menschen abflossen. Die meisten Karten seien aber schon abgelaufen. Hinzu kommen Ransomware-Fälle bei Omaha und Douglas County sowie Datenvorfälle bei Erie Insurance. Wyoming verweist auf KI-gestützte Ausnutzung von Server-Schwachstellen.
+
+Auch Apple ist betroffen. Laut BleepingComputer und The Hacker News schließt Apple mit iOS siebenundzwanzig Punkt drei Punkt eins und weiteren Updates eine Zero-Day-Lücke im Dienst MobileBackup. Sie wird in „extrem ausgefeilten“ gezielten Angriffen ausgenutzt. Eine präparierte SQLite-Datenbank kann Codeausführung ermöglichen. Laut SecurityWeek half OpenAIs neues Modell GPT-6.2 Cyber bei der Untersuchung. Aktualisieren Sie die Geräte zeitnah.
+
+Außerdem hat das W3C laut The Hacker News alle Passwörter zurückgesetzt. Ein Angreifer war über den öffentlichen HTML-Validator eingedrungen und kopierte Passwort-Hashes. Er blieb zweiunddreißig Stunden unentdeckt.
+
+Nun Europa, und dort zuerst Deutschland.
+
+Der Cyberangriff auf die E-Commerce-Plattform Afterbuy legte laut heise den Betrieb lahm. Bei zahlreichen Kunden kam es zum Datenabfluss. Jetzt gibt es mitten im Weihnachtsgeschäft einen Neustart. Beim Deutschen Akademischen Austauschdienst in Bonn sind laut Deutschlandfunk Daten abgeflossen. An der LMU München liegt der Hackerangriff laut Forschung & Lehre vermutlich an einer Softwarelücke. Die Uni Leipzig begrenzt laut LVZ den Online-Zugang erneut. Die Berliner Linke geht laut Morgenpost wahrscheinlich von abgeflossenen Daten aus. Der Buchhändler Hugendubel war laut Techbook nach einem Angriff offline.
+
+Mehrere Fälle gehen auf Dienstleister zurück. Laut Golem wurden Kundendaten von Caseking beim Bewertungsdienst Yotpo entwendet. Caseking hat die Zusammenarbeit beendet. Laut BILD und Lebensmittel Zeitung trifft ein Angriff auf einen Dienstleister auch Flaconi und IKEA. Dazu kommen Meldungen zu Birkenstock und zum Smart-Home-Hersteller Shelly, dessen Cloud gehackt wurde. Die Fitness-App Yazio meldet laut BleepingComputer, dass Daten von rund sechsundzwanzig Komma fünf Millionen Nutzern betroffen sind. Namen, E-Mail-Adressen und Ernährungs- und Fitnessprofile wurden abgegriffen.
+
+Interessant ist die Gegenstrategie der Signal Iduna. Laut heise schaltet der Versicherer wegen KI-gestützter Angriffe unnötige Systeme zwischen den Jahren ab, um die Angriffsfläche zu verkleinern. Laut BILD ist auch das Kundenportal betroffen.
+
+Auf der Strafverfolgungsseite meldet BleepingComputer, dass deutsche Ermittler einen Jugendlichen als mutmaßlichen Betreiber der Darkweb-Drogenplattform Prime Market identifiziert haben. Sie soll mit KI-Agenten entwickelt worden sein. Der Gründer des Archetyp Market bekam in Deutschland neun Jahre Haft.
+
+Über Deutschland hinaus: In Frankreich wurden laut heise Daten fast aller Journalisten des Landes veröffentlicht, mit Adressen und Ausweisfotos, teils zurück bis neunzehnhundertfünfundvierzig. Der Täter sagt, er möge Journalisten nicht. Eurostar meldet laut Guardian einen Angriff, bei dem Reisedaten abgeflossen sein könnten. Die portugiesische Bank Caixa Geral de Depósitos nahm laut Medienberichten ihre App vom Netz. Beim polnischen Netzbetreiber PSE wurde laut polskieradio ein Angriff abgewehrt, das Stromnetz blieb stabil. Die britische Labour Party bestätigt laut The Record, dass Mitgliederdaten abgegriffen wurden. Premier Andy Burnham drängt laut The Record auf schnellere Cyberabwehr gegen KI-Risiken. Litauens Verteidigungsministerium meldet laut UNITED24 einen Einbruch in E-Mail-Server.
+
+Zu Schwachstellen mit deutscher Relevanz: Laut heise erlaubt eine Lücke in Nextcloud Server, die Zwei-Faktor-Authentifizierung zu umgehen. Golem spricht von einem einzigen NUL-Byte. Samba schließt eine kritische Lücke, durch die Passwort-Hashes abfließen können. Bei Govee waren laut heise wegen eines hartkodierten Schlüssels alle rund vierzehn Komma acht Millionen Nutzerkonten gefährdet. OpenWrt behebt laut The Hacker News eine dreizehn Jahre alte Lücke im Router-Webinterface, die Root-Zugriff ohne Login erlaubt.
+
+Weltweit: Sompo Japan warnt laut BleepingComputer vor einem möglichen Abfluss von bis zu siebenundzwanzig Komma fünf Millionen Kundendatensätzen. Beim australischen Distributor Dicker Data drangen Angreifer in Verwaltungsumgebungen für Microsoft-Cloud-Partner ein. Australien sieht laut SecurityWeek hinter der Angriffswelle kriminelle Gruppen und keine staatlichen Akteure. Betroffen war auch die Supermarktkette Woolworths. Bei Nestlé wurde laut SecurityWeek ein Entra-ID-Verzeichnis mit rund einer Million E-Mail-Adressen geleakt. Vercel entfernte laut BleepingComputer rund neuntausendeinhundert bösartige KI-Skills, die Windows-Zugangsdaten stehlen. Und das Phishing-Kit Demon Cookies hebelt laut The Hacker News bei Microsoft 365 sogar aktive Multi-Faktor-Authentifizierung aus.
+
+Zur Strafverfolgung: Die US-Justiz hat laut BleepingComputer zwei Franzosen angeklagt, die zur Gruppe ShinyHunters gehören sollen. Sie sollen auch das Forum BreachForums betrieben haben. Laut heise soll ein niederländischer Täter aus dem Gefängnis heraus zwei Morde in Auftrag gegeben haben, einer der Zielpersonen ein früherer Googler.
+
+Zuletzt die Branche.
+
+Das beherrschende Thema ist KI auf beiden Seiten. Laut The Hacker News stellten Anthropic und OpenAI neue Modelle mit starken Cyberfähigkeiten vor, kurz nach Googles Gemini Titanium. OpenAIs GPT-6.2 Cyber soll laut heise und SecurityWeek Software und Firmware auch ohne Quellcode analysieren, Lücken finden, Exploits bauen und Patches erstellen. Microsoft-Chef Satya Nadella kritisierte laut SecurityWeek die Preise der KI-Labore für Cyberabwehr und warnte vor der sinkenden Hürde für ausgefeilte Angriffe. Passend dazu berichten gleich mehrere Fälle, darunter Ivanti, von KI-gestützten Angriffen.
+
+Zu Konferenzen gibt es einen Überblick von TechTarget, welche Cybersecurity-Veranstaltungen die Agenda für zweitausendsiebenundzwanzig prägen. Zu Übernahmen und Finanzierungen lagen gestern keine relevanten Meldungen vor.
+
+Das war das Briefing, kommen Sie gut durch die Feiertage und prüfen Sie vor dem Jahreswechsel Ihre Zugänge.
