@@ -10,6 +10,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 26.12.2026 (05:11) – Meldungen vom 25.12.</title>
+      <description>Guten Morgen, hier ist Ihr Cybersecurity-Briefing für Samstag, den 26. Dezember 2026. Die Meldungen stammen vom ersten Weihnachtsfeiertag.
+
+Die drei wichtigsten Punkte. Erstens: Google hat in Debian eine Hintertür im Paket Anacron gefunden, die ein Jahr unentdeckt blieb und auch Ubuntu betrifft. Zweitens: Frankreich macht eine iranische Cybereinheit für Angriffe auf Kühlanlagen in europäischen Supermärkten verantwortlich, Teheran weist das zurück. Drittens: Bei einem IT-Dienstleister von Baumärkten wie Toom und Obi sowie bei dem Mailing-Anbieter CleverReach sind Kundendaten abgeflossen.
+
+Beginnen wir mit Gesetzen und Regulierung. Dazu liegen heute keine konkreten Meldungen aus Deutschland oder von der EU vor, also nichts zu NIS2, zum Cyber Resilience Act oder zu DORA. Am Rand gibt es zwei Hinweise. Das Portal PostQuantum.com beschäftigt sich mit der EU-Frist 2030 für den Umstieg auf Post-Quanten-Kryptografie. Das ist die Verschlüsselung, die auch Quantencomputern standhalten soll. Und aus den USA wird berichtet, dass das Pentagon dem Militär den Kauf chinesischer 3D-Drucker verbietet. Mehr als diese Überschriften liegt dazu nicht vor.
+
+Damit zu den Vorfällen, zuerst die USA.
+
+Im Gesundheitswesen bestätigt Orlando Health in Florida einen Cyberangriff. Laut mehreren Lokalmedien kam dabei ein KI-gestütztes Hacking-Werkzeug zum Einsatz. Die Versorgung ist gestört, die Systeme werden wiederhergestellt. Laut WFTV klagt eine Krankenschwester wegen des Systemausfalls, und laut Fox 35 werfen weitere Klagen den Angreifern Datendiebstahl vor.
+
+Die Versicherung Erie Insurance meldet einen Datenabfluss. Gegen Taco Bell laufen laut Top Class Actions Sammelklagen nach einem Datenvorfall. Im Bundesstaat Kansas erhielten laut Kiowa County Press einige Menschen vor den Feiertagen kein Arbeitslosengeld, weil der Staat sich noch von einem Datenvorfall erholt. Ein weiterer Bericht der Voce di New York spricht von einem Cyberangriff in den USA, der zu Weihnachten Miet- und Nebenkostenzahlungen stört. Details dazu fehlen.
+
+Zudem berichtet Born&#x27;s IT- und Windows-Blog über einen Cyberangriff auf den US-Anbieter ZeroTier vom 21. Dezember. ZeroTier stellt Software für virtuelle Netzwerke bereit. Weitere Einzelheiten nennt die Meldung nicht. Wer das Produkt nutzt, sollte die Hinweise des Herstellers prüfen.
+
+Die Kryptobörse Coinbase meldet, Angreifer hätten einen Fehler bei der Verarbeitung von Einzahlungen ausgenutzt. Laut The Hacker News verlor das Unternehmen dabei eigenes Geld, nach eigenen Angaben einen kleinen Betrag. Der Fehler sei behoben, Kundengelder seien nicht betroffen. In Kanada berichtet The Next Web von Bargeldknappheit bei Banken, nachdem vor Cyberangriffen gewarnt wurde. Mehrere Medien melden, dass Behörden und Zentralbanken dazu raten, etwas Bargeld zu Hause zu halten.
+
+Weiter zu Europa, und hier gibt es einiges mit Deutschland-Bezug.
+
+Laut CHIP haben Hacker bei einem IT-Dienstleister Kundendaten von Baumarktketten wie Toom und Obi abgegriffen. Genaue Zahlen nennt die Meldung nicht. Wer Dienstleister in der Lieferkette hat, sollte jetzt prüfen, ob das eigene Haus betroffen sein könnte.
+
+Auch der Mailing-Anbieter CleverReach meldet laut TopTechNews und KarloBag einen Cyberangriff, bei dem Kundendaten betroffen sind. CleverReach ist ein Dienst für Newsletter-Versand, daher sind Kunden vermutlich Unternehmen mit Verteilerlisten. Börse Express berichtet zudem von einem Datenleck mit KI-Bezug bei HelloFresh, das mehrere Marken trifft.
+
+Im österreichi</description>
+      <pubDate>Sat, 26 Dec 2026 05:11:35 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-26-0511</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-26-0511.mp3" length="3974976" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 25.12.2026 (05:21) – Meldungen vom 24.12.</title>
       <description>Guten Morgen, es ist Freitag, der fünfundzwanzigste Dezember 2026, der erste Weihnachtsfeiertag. Frohe Weihnachten! Hier ist Ihr Cybersecurity-Briefing mit den Meldungen vom Heiligabend.
 
@@ -335,34 +365,6 @@ Bei Unternehmen gab es mehrere Meldungen. Deloitte bestätigt laut Big4News eine
       <pubDate>Sun, 13 Dec 2026 06:33:36 +0100</pubDate>
       <guid isPermaLink="false">2026-12-13-0633</guid>
       <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-13-0633.mp3" length="3394368" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Briefing 12.12.2026 (05:55) – Meldungen vom 11.12.</title>
-      <description>Guten Morgen, hier ist Ihr Cybersicherheits-Briefing für Samstag, den zwölften Dezember 2026, mit den Meldungen vom Freitag.
-
-Die drei wichtigsten Punkte: Erstens hat Microsoft außer der Reihe ein Update für eine weitere, bereits angegriffene Lücke im Webserver IIS veröffentlicht. Zweitens haben die Staatsanwaltschaft Oldenburg und das Landeskriminalamt Niedersachsen die Infrastruktur der Ransomware-Gruppe Chaos ausgehoben. Drittens meldet DHL einen unbefugten Datenzugriff über zwei interne Konten, und in Tschechien legt ein Cyberangriff Teile der Verwaltung lahm.
-
-Zuerst zu Gesetzen und Regulierung.
-
-In Nordrhein-Westfalen rücken das Land und das Bundesamt für Sicherheit in der Informationstechnik, kurz BSI, in der Cyberabwehr enger zusammen. Das meldet it-daily. Details nennt die Meldung nicht. Aus einem Landtag berichtet die Frankenpost von einer Anhörung. Experten fordern dort mehr Geld für IT-Sicherheit.
-
-Auf EU-Ebene hat die Kommission eine sogenannte Grand Challenge gestartet. Es geht um KI-gestützte Behebung von Schwachstellen. Laut Brussels Times stehen dafür fünfzehn Millionen Euro bereit. Zum Cyber Resilience Act, also dem europäischen Gesetz für die Sicherheit vernetzter Produkte, schreibt IoT Insider: Es ist noch ein Jahr bis zur Frist, aber viele Hersteller hinken bei der Umsetzung hinterher. Außerdem hat die EU laut UkrMedia Sanktionen gegen iranische Hacker verhängt. Sie sollen Kühlanlagen von Supermärkten angegriffen haben. Und die EU und Großbritannien haben ihren vierten Cyber-Dialog geführt, wie das Digital Watch Observatory berichtet.
-
-Ein Blick in die USA: Laut einer Analyse der Kanzlei Hunton Andrews Kurth soll das Informationsaustausch-Gesetz CISA 2015 per Übergangshaushalt bis März 2027 verlängert werden. Der Verteidigungshaushalt sieht sogar zehn Jahre vor. Gleichzeitig wirft der Generalinspekteur des Heimatschutzministeriums der US-Behörde CISA vor, Werkzeuge nicht getestet zu haben, die an fast hundert Bundesbehörden gingen. Das berichtet The Record. Es geht um das Überwachungsprogramm CDM.
-
-Nun zu Vorfällen und Angriffen, zuerst die USA.
-
-Dort ist die Lage bei den Arbeitslosenversicherungen angespannt. Laut Golem sind die Systeme in siebzehn Bundesstaaten betroffen. Auffällig oft wurden Bankdaten geändert, und es gingen sogar Anträge im Namen Verstorbener ein. Maryland hat laut New York Times den Notstand ausgerufen. Das Arbeitsministerium koordiniert sich mit den Bundesstaaten, so The Record. Kansas vermutet einen KI-gestützten Angriff, berichtet der Kansas Reflector.
-
-Beim FBI wurden laut Golem und SecurityWeek bei einem Hack des Karriereportals Daten von mindestens hunderttausend Menschen erbeutet. Golem nennt die Gruppe Shinyhunters. Betroffen sind demnach auch Bundesrichter und Mitarbeiter des Weißen Hauses. BleepingComputer meldet außerdem, dass Unbekannte in das US Cyber Command eingedrungen sein sollen.
-
-Der Finanzkonzern Principal ist seit dem dritten Dezember offline. Laut The Record können Millionen Kunden nicht auf ihre Altersvorsorgekonten zugreifen. Beim Kreditanbieter Avant sind nach SecurityWeek knapp elf Millionen Menschen betroffen.
-
-GitHub hat seine Untersuchung des Vorfalls vom Mai abgeschlossen. Laut BleepingComputer wurden rund 4.300 interne Repositories kopiert, etwa fünfhundert mehr als zunächst gemeldet. Laut SecurityWeek waren auch Kundendaten darunter. Bei HashiCorp sind laut heise sensible Daten abgeflossen. Es gibt keinen Hinweis auf kompromittierte Softwarepakete, aber der Diens</description>
-      <pubDate>Sat, 12 Dec 2026 05:55:19 +0100</pubDate>
-      <guid isPermaLink="false">2026-12-12-0555</guid>
-      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-12-0555.mp3" length="3296448" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
