@@ -10,6 +10,28 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 27.12.2026 (05:16) – Meldungen vom 26.12.</title>
+      <description>Guten Morgen, heute ist Sonntag, der siebenundzwanzigste Dezember zweitausendsechsundzwanzig. Dies ist Ihr Cybersicherheits-Briefing mit den Meldungen vom Samstag.
+
+Die drei wichtigsten Punkte: Erstens meldet laut heise ein Vorfall beim Dienstleister Yotpo den Abfluss von Kundendaten bei IKEA, Flaconi und weiteren Händlern. Betroffen sind Millionen Menschen. Zweitens ist laut Golem der Newsletter-Versender CleverReach gehackt worden, auch personenbezogene Daten flossen ab. Drittens hat Orlando Health in Florida einen Cyberangriff bestätigt, der Krankenhaussysteme lahmgelegt hat.
+
+Zuerst zu Gesetzen und Regulierung. Aus Deutschland gibt es dazu in den gestrigen Meldungen nichts Neues, weder auf Bundes- noch auf Landesebene. Auch aus Brüssel liegt nichts Belastbares vor. Ein Blick nach Frankreich lohnt sich aber. Laut AD HOC NEWS wächst dort mit der Umsetzung von NIS2 der Kreis der verpflichteten Einrichtungen auf bis zu fünfundzwanzigtausend. NIS2 ist die EU-Richtlinie zur Netzwerk- und Informationssicherheit. In Frankreich sollen Sicherheitsvorfälle künftig binnen vierundzwanzig Stunden gemeldet werden. Wer grenzüberschreitend tätig ist, sollte diese Fristen im Blick behalten.
+
+Damit zu den Vorfällen, zuerst in den USA.
+
+Am meisten Aufmerksamkeit bekam Orlando Health. Laut BleepingComputer bestätigt das Gesundheitssystem, dass die Störungen auf einen KI-gestützten Angriff namens ARTEX zurückgehen. Das Unternehmen musste IT-Systeme vom Netz nehmen. Teile des Patientenportals wurden abgeschaltet. Laut The Next Web arbeiteten die Kliniken zeitweise wieder mit Papierakten. Lokale Sender wie WFTV und WKMG berichten, der Angriff sei inzwischen eingedämmt. Die Wiederherstellung werde geplant, die Krankenhaussysteme laufen aber noch nicht wieder. Die Details zur KI-Komponente stammen bisher vom Unternehmen und aus den Medienberichten. Eine unabhängige Einordnung steht noch aus.
+
+Ebenfalls gravierend: Coinbase. Laut BleepingComputer bestätigt die Kryptobörse, dass Angreifer am Weihnachtstag eine Schwachstelle in der Plattform ausgenutzt und Firmengelder abgezogen haben. Es ging um Abhebungen von rund achtzig Millionen Dollar. Andere Berichte sprechen von mehr als sechsundachtzig Millionen Dollar.
+
+Zu den Schwachstellen: Laut shattered.io hat die US-Behörde CISA vier ausgenutzte Lücken in Movable Type und CatDV in ihren Katalog bekannter, aktiv ausgenutzter Schwachstellen aufgenommen. Zu PaperCut heißt es, zwei Zero-Day-Lücken würden bereits ausgenutzt, Korrekturen seien für den achtundzwanzigsten Dezember angekündigt. Zu ServiceNow berichtet AD HOC NEWS, die CISA habe wegen einer ausgenutzten KI-Schwachstelle dringendes Patchen angeordnet. Wer diese Produkte einsetzt, sollte heute prüfen, ob Handlungsbedarf besteht. Zu Mirth Connect werden vier schwerwiegende Lücken in Versionen bis einschließlich 1.6.0 gemeldet. Das Medium nennt keine Details zum Angriffsstand. Außerdem wirft ein Bericht der Aufsichtsbehörde des Heimatschutzministeriums der CISA vor, ihre Sicherheitswerkzeuge nicht vollständig getestet zu haben.
+
+Weitere US-Vorfälle fallen kleiner aus. Get Covered Illinois, das Portal für Krankenversicherungen, meldet laut Shaw Local einen Datenabfluss und verlängert die Anmeldefrist. In South Carolina sind laut WCNC mehr als dreiundzwanzigtausend Menschen betroffen. Nach einem Angriff auf den Anbieter ZeroTier hat laut DysruptionHub die Firma Cloud 9 ihren Fernzugang abgeschaltet. Das zeigt, wie Lieferkettenvorfälle weiterwirken. Und im AT&amp;T-F</description>
+      <pubDate>Sun, 27 Dec 2026 05:16:23 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-27-0516</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-27-0516.mp3" length="3564864" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 26.12.2026 (05:11) – Meldungen vom 25.12.</title>
       <description>Guten Morgen, hier ist Ihr Cybersecurity-Briefing für Samstag, den 26. Dezember 2026. Die Meldungen stammen vom ersten Weihnachtsfeiertag.
 
@@ -347,24 +369,6 @@ Bei den Schwachstellen: Laut Security Affairs hat die US-Behörde CISA eine Lüc
       <pubDate>Mon, 14 Dec 2026 06:15:40 +0100</pubDate>
       <guid isPermaLink="false">2026-12-14-0615</guid>
       <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-14-0615.mp3" length="3346128" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Briefing 13.12.2026 (06:33) – Meldungen vom 12.12.</title>
-      <description>Guten Morgen. Heute ist Sonntag, der dreizehnte Dezember zweitausendsechsundzwanzig. Hier ist Ihr Briefing zur Cybersicherheit mit den Meldungen vom Samstag.
-
-Die drei wichtigsten Punkte. Erstens: Über den Zahlungsdienstleister Apexx sind Daten von mehr als fünfhunderttausend Fluggästen bei Ryanair, Wizz Air und Jet2 abgeflossen. Zweitens: In den USA erklärt Maryland nach einem KI-gestützten Angriff den Notstand, und mehrere Bundesstaaten kämpfen mit Ausfällen. Drittens: Der Baumarkt Obi meldet einen unbefugten Zugriff auf Bestelldaten, und in Tschechien liegen Behördensysteme lahm.
-
-Zunächst zu Gesetzen und Regulierung. Zu deutschen Bundes- und Landesgesetzen gab es gestern nichts Berichtenswertes. Auch zu NIS2, dem Cyber Resilience Act oder DORA lagen keine Meldungen vor. Auf EU-Ebene gab es dennoch einige Punkte. Die EU hat laut Berichten eine Einigung zum digitalen Euro erzielt. Die Europäische Zentralbank prüft nach einem Bericht von Tokenpost ein sogenanntes krypto-agiles Design für dessen Sicherheit. Das heißt, Verschlüsselungsverfahren sollen sich später austauschen lassen. Außerdem haben sich die Mitgliedstaaten laut Medical Buyer auf eine Überarbeitung der Medizinprodukte-Verordnung geeinigt. Die Brussels Times berichtet von einer neuen KI-Cybersicherheits-Challenge der EU, die mit fünfzehn Millionen Euro ausgestattet ist. Sie soll helfen, Schwachstellen in Software zu finden. Aus dem Europaparlament kommt laut Highways News die Forderung, vernetzte Fahrzeuge des Herstellers BYD sicherheitlich zu prüfen. Und ein Bericht der OECD sieht laut Wisevoter den europäischen Gesundheitssektor bei Cybervorfällen an erster Stelle.
-
-Nun zu Vorfällen und Angriffen, zuerst in den USA. Dort dominiert das Thema KI-gestützte Angriffe auf staatliche Stellen. Maryland hat laut Maryland Daily Record und Die Zeit den Notstand ausgerufen. Anlass ist ein KI-Angriff auf die Website der Arbeitslosenversicherung. Das Portal Pasquale Pillitteri berichtet außerdem, 81 Regierungsserver seien in weniger als dreizehn Stunden mit KI gehackt worden. Das ist eine einzelne Quelle, die Meldung sollten Sie mit Vorsicht behandeln. Laut Alaska Beacon wurde das Zahlungssystem der Landesregierung von Alaska im Zuge eines Angriffs auf mehrere Bundesstaaten abgeschaltet. Der Boston Globe berichtet, das Buchhaltungssystem von Massachusetts sei offline, nachdem ein kanadischer Dienstleister einen Cyberangriff vermutet. Beinsure meldet einen mutmaßlichen Angriff auf Vimo, der Krankenversicherungs-Marktplätze in neun Bundesstaaten stört. Die Sozialversicherungsbehörde hat laut Chicago Tribune manche Verbindungen zu den Bundesstaaten gekappt. Präsident Trump ordnet laut Federal News Network und Boston Globe an, Sicherheitslücken in den Bundesbehörden rasch zu schließen, und verlangt eine Überprüfung der Bundes-Cybersicherheit.
-
-Dazu passt eine unangenehme Nachricht. Laut Washington Post und weiteren Medien hat die US-Cybersicherheitsbehörde CISA, die Cybersecurity and Infrastructure Security Agency, Sicherheitswerkzeuge bei sechsundneunzig Behörden eingeführt, ohne sie vorgeschrieben zu testen. Das geht aus einem Bericht der Aufsichtsstelle des Heimatschutzministeriums hervor.
-
-Bei Unternehmen gab es mehrere Meldungen. Deloitte bestätigt laut Big4News einen Angriff auf Gehaltsdaten von US-Beschäftigten. SC Media berichtet, bei dem Finanzdienstleister Avant seien Daten von rund elf Millionen Menschen betroffen. Der Weltfußballverband FIFA bestätigt laut Mashable einen Cybera</description>
-      <pubDate>Sun, 13 Dec 2026 06:33:36 +0100</pubDate>
-      <guid isPermaLink="false">2026-12-13-0633</guid>
-      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-13-0633.mp3" length="3394368" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
