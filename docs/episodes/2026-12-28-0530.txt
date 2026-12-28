@@ -1,0 +1,51 @@
+Guten Morgen, heute ist Montag, der achtundzwanzigste Dezember zweitausendsechsundzwanzig. Das ist Ihr Cybersicherheits-Briefing mit den Meldungen vom Sonntag.
+
+Die drei wichtigsten Punkte: Erstens hat Vodafone in Großbritannien ein Datenleck bestätigt, bei dem auch Bankdaten betroffen sind. Zweitens ist der Wissenschaftsverlag Springer Nature seit Heiligabend nach einem Sicherheitsvorfall weitgehend offline. Drittens hat die deutsche IT-Beratung Adesso nach einem Angriff auf Projektmanagement-Tools ihre Kunden und Behörden informiert.
+
+Beginnen wir mit Gesetzen und Regulierung. Hier dreht sich das meiste um die europäische digitale Brieftasche, die EUDI-Wallet. EUDI steht für European Digital Identity. Laut heise erklärte Bianca Kastl auf dem 40C3, dem vierzigsten Chaos Communication Congress, warum die EU-Staaten die Frist für die Wallet verpasst haben. Offen sind demnach noch Funktionen und Zertifizierung. Golem berichtet passend dazu über die deutsche Wallet mit dem Namen D-You. Sie soll in wenigen Tagen starten. Für wichtige Zwecke ist sie aber zunächst nicht nutzbar. Golem zitiert die Einschätzung, sie sei vorerst einfach nur eine teure App. Für Behörden und Unternehmen heißt das: Wer Prozesse auf die Wallet ausrichtet, sollte den Funktionsumfang genau prüfen.
+
+Zum Cyber Resilience Act meldet shattered.io eine Regel zu fünf Jahren Updates für Geräte wie Fernseher und Telefone. Mehr Details nennt die Meldung nicht. Hersteller und Händler sollten die Anforderungen im Blick behalten.
+
+Aus den USA kommt eine Meldung zur Exportkontrolle. Laut Unite.AI und news.lavx.hu will Präsident Trump ein Gesetz zu Exporten von KI-Chips nicht unterzeichnen. Er lässt es aber ohne Unterschrift in Kraft treten. Ebenfalls aus den USA gibt es einen Gesetzentwurf, der Identitätsprüfungen für den Download bestimmter KI-Modelle verlangen würde. Das ist bisher nur ein Entwurf. Neue deutsche Bundes- oder Landesgesetze gab es in den Meldungen nicht.
+
+Kommen wir zu Vorfällen und Angriffen, zuerst die USA.
+
+Die Kryptobörse Coinbase wurde während der Weihnachtstage angegriffen. Laut heise wurde Kryptowährung im Wert von vermutlich rund sechsundachtzig Millionen US-Dollar entwendet. ANI News berichtet, Coinbase bestätige den Diebstahl von Unternehmensgeldern. Kundengelder seien nach Angaben des Unternehmens sicher.
+
+Im Gesundheitswesen kämpft Orlando Health in Florida mit den Folgen eines Cyberangriffs. Laut WESH und WVTM wurde der Vorfall eingedämmt, die Systeme sollen wiederhergestellt werden. Auch bei Baptist Health war von einem eingedämmten Angriff die Rede. WFTV schildert, dass Patienten Probleme mit dem Patientenportal haben. Außerdem hat ein Blutlabor ein Datenleck gemeldet. Laut Fox News sind rund zwei Komma vier Millionen Patienten betroffen, deren Testergebnisse offengelegt worden sein könnten.
+
+Der Dienst WalletConnect warnt nach einem Datenabfluss vor Phishing, so The Defiant. Die Ransomware-Gruppe WhiteArmor beansprucht einen Angriff auf den Chemiekonzern LyondellBasell für sich. Das ist laut CEO Economy bisher nur eine Behauptung aus der Beobachtung von Leak-Seiten und noch nicht bestätigt.
+
+Die US-Behörde CISA, die Cybersicherheitsbehörde der Vereinigten Staaten, warnt vor vier aktiv ausgenutzten Schwachstellen in Movable Type und Quantum CatDV. Laut Cybersecurity Insiders werden außerdem acht Lücken in Mitel MiCollab bereits angegriffen. Nach Angaben von shattered.io hatte eine Zero-Day-Lücke in ServiceNow Behörden nur drei Tage Zeit zum Patchen gelassen. Wer diese Produkte einsetzt, sollte Patchstände prüfen. Auch in Kanada gab es einen Vorfall. Laut BleepingComputer warnt der Telekomanbieter Rogers vor einem Datenleck bei Internet- und TV-Kunden.
+
+Nun zu Europa, mit starkem Bezug zu Deutschland.
+
+Die IT-Beratung Adesso meldet laut heise einen Cyberangriff auf Projektmanagement-Tools. Laut Golem hat das Unternehmen Jira und Confluence abgeschaltet. Kunden und Behörden wurden informiert, Kundendaten sind betroffen. Wer mit Adesso Projekte betreibt, sollte seine Ansprechpartner kontaktieren und prüfen, welche Zugangsdaten oder Projektdaten im Spiel waren.
+
+Springer Nature ist seit Heiligabend stark eingeschränkt. Laut heise sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag spricht von einem Sicherheitsvorfall. Dpa-AFX meldet, das Unternehmen fahre Systeme nach einem möglichen Cyberangriff herunter. Laut TRT World ist der Zugang zu wissenschaftlicher Forschung weltweit gestört. Für Hochschulen und Forschungseinrichtungen in Deutschland bedeutet das Einschränkungen beim Zugriff auf Fachliteratur und bei Einreichungen.
+
+Ein weiterer Vorfall mit Deutschland-Bezug: Die Ernährungs-App Yazio soll laut CEO Economy Gesundheitsdaten von sechsundzwanzigeinhalb Millionen Nutzern offengelegt haben. Die Meldung formuliert vorsichtig, bestätigt ist hier also noch nicht alles. Gesundheitsdaten sind datenschutzrechtlich besonders sensibel.
+
+Beim Mobilfunkanbieter Vodafone in Großbritannien sind laut BleepingComputer weniger als fünfundzwanzigtausend Kunden betroffen. Möglicherweise wurden persönliche Daten, Bankverbindungen und Teile von Zahlungskartendaten offengelegt. Vodafone selbst spricht laut TechCrunch von begrenzten Informationen über einige Kunden. Betroffen war das Digitalgeschäft. Die Times hatte zuerst berichtet. Euronews verweist darauf, dass Großbritannien ein Rekordjahr bei Sicherheitsvorfällen erlebt. Experten warnen laut The Independent vor einem starken Anstieg individueller Angriffe als Folge.
+
+Auf Zypern hat die Bank of Cyprus laut ORF und dpa-AFX Dienste nach einem möglichen Cyberangriff abgeschaltet. Das Web-Banking ist ausgesetzt, die App läuft laut AktienCheck weiter. Der Italiener Nexi, ein Zahlungsdienstleister, bestätigt laut CyberSecurityNews den Diebstahl von Kartendaten samt Prüfcodes bei zweiundvierzigtausend Transaktionen. Der KI-Anbieter Mistral AI berichtet laut Startup Fortune, dass ein Eindringling Zugriff auf einige Vibe-Coding-Sandboxes von Nutzern hatte.
+
+Auch der Chaos Computer Club ist betroffen. Laut Anadolu und Haberler gab es kurz vor dem Jahreskongress einen Cyberangriff auf Europas größte Hackervereinigung. Details nennen die Meldungen nicht. Die ORF meldet zudem, die österreichische FPÖ sei indirekt Opfer eines Hackerangriffs geworden. Auch hier fehlen nähere Angaben.
+
+Und noch ein Blick auf die Luftfahrt: Laut The Independent und Firstpost besteht der Verdacht, dass Russland mit GPS-Spoofing zweitausenddreihundertfünfundfünfzig Flüge von sechs britischen Airlines gestört hat. Spoofing bedeutet, dass falsche Positionssignale gesendet werden.
+
+Weltweit fällt vor allem ein Vorfall im Bildungsbereich auf. Laut Escudo Digital haben Studierende nach einem Angriff auf Blackboard den Zugriff auf Kursmaterial und Prüfungen verloren. In Asien meldet Semafor eine Welle von Angriffen auf China und Japan. Zudem sollen laut Pasquale Pillitteri Angreifer mit KI-Hilfe über fünfzig chinesische Zahlungsfirmen attackiert haben. An der südkoreanischen Yonsei-Universität wurden laut Briefs Finance Ausweis- und Bankdaten offengelegt. In Australien sagt die Regierung laut WHEC, hinter einer Angriffswelle steckten kriminelle Gruppen, keine staatlichen Akteure. Electrolux warnt dort laut AsiaOne vor möglichen Folgen für achtzehntausend Kunden seiner Onlineshops. Frankreich schlägt laut Israel National News wegen zunehmender KI-gestützter Angriffe Alarm.
+
+Zur Malware: ESET hat laut Pasquale Pillitteri einen Android-Trojaner namens TZRat entdeckt, der den Bildschirm live überträgt. CyberSecurityNews berichtet, Angreifer nutzten KI-Modelle auf Hugging Face, um Cloud-Server und Zugangsdaten anzugreifen.
+
+Nun zur Branche.
+
+Auf dem 40C3 zeigten Forscher laut heise, dass Ende-zu-Ende-Verschlüsselung in Gruppenchats nicht vor Manipulation schützt. Anbieter wie WhatsApp lösten das Problem bislang nicht. Das ist ein wichtiger Hinweis für alle, die Gruppenchats dienstlich nutzen.
+
+Auf der Hauskonferenz Tanium Converge setzte der Endpoint-Security-Spezialist laut heise Kurs auf Agentic Defense. Gemeint ist Abwehr mit autonom handelnden KI-Agenten. Das hat auch mit dem Wildwuchs bei der KI-Nutzung zu tun.
+
+Google hat laut mehreren Berichten sein KI-Modell Gemini mit Schutzmechanismen versehen. Es soll keine Hilfe mehr leisten, die Kryptografie schwächen könnte, die sogenannte Kryptoanalyse. Zur Lage der Schwachstellen: Laut MLQ.ai hat die CISA in diesem Jahr dreihundertfünfundachtzig aktiv ausgenutzte Lücken erfasst, siebenundfünfzig Prozent mehr als im Vorjahr. Und Kali Linux ist laut CyberSecurityNews in Version zweitausendsechsundzwanzig-vier erschienen, mit fünf neuen Werkzeugen. Außerdem berichtet Golem, die PS5-Firmware sei nach nur neun Tagen per Jailbreak geknackt worden.
+
+Zu Übernahmen und Finanzierungen gab es keine relevanten Meldungen.
+
+Das war das Briefing für heute. Kommen Sie gut durch die Woche, und bleiben Sie wachsam.
