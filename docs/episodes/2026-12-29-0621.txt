@@ -1,0 +1,57 @@
+Guten Morgen, heute ist Dienstag, der 29. Dezember 2026. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen vom Montag.
+
+Die drei wichtigsten Punkte. Erstens: Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kündigen Bürgerrechtsorganisationen rechtliche Schritte an. Zweitens: Mistral AI hat einen Einbruch in Kundenumgebungen eingeräumt, bei dem unklar bleibt, welche Zugangsdaten und welcher Quellcode abgeflossen sind. Drittens: Der Angriff auf den Wissenschaftsverlag Springer Nature und der globale Ausfall bei Blackboard zeigen, wie stark ein einzelner Vorfall ganze Branchen lahmlegen kann.
+
+Beginnen wir mit Gesetzen und Regulierung.
+
+Laut heise stehen die Gesellschaft für Freiheitsrechte und Reporter ohne Grenzen kurz vor dem Start der Reform des Nachrichtendienstrechts. Sie sprechen von massiven Grundrechtseingriffen und prüfen Beschwerden. Die Reform sei, so ein Zitat, ein Traum für autoritäre Regierungen. Klagen sind angekündigt. Für Behörden und Betreiber kritischer Infrastruktur lohnt sich ein Blick darauf, welche Befugnisse und Mitwirkungspflichten daraus entstehen.
+
+Ebenfalls laut heise war auf dem Chaos Communication Congress, dem 40C3 in Hamburg, auch eine Aushöhlung der Datenschutz-Grundverordnung ein Thema. Details nennt die Meldung nicht. Das Thema bleibt aber auf der Agenda.
+
+Aus Europa gibt es drei Randmeldungen. Ein niederländisches Gericht hat laut SecurityWeek den Verkauf von Meta-Brillen in den Niederlanden verboten. Die Richter sehen in den Kameras der Brillen die Gefahr großflächiger und struktureller Verstöße gegen die Privatsphäre. In Spanien dürfen Unternehmen laut Medienberichten keinen Kundenservice mehr anbieten, der ausschließlich über Automaten läuft. Und Rumänien hat ein Gesetz verkündet, das das Verbot russischer IT-Sicherheitsprodukte und -Dienstleistungen bis zum Jahr zweitausendfünfunddreißig verlängert.
+
+Zu NIS2, dem Cyber Resilience Act oder DORA gab es gestern keine Meldungen in unserer Auswertung.
+
+Weiter mit Vorfällen und Angriffen, zuerst die USA.
+
+Der Lernplattform-Anbieter Blackboard hat laut BleepingComputer bestätigt, dass ein Sicherheitsvorfall hinter dem weltweiten Ausfall seines Learning Management Systems steckt. Betroffen waren laut SecurityWeek Kunden in Amerika, Europa, dem Nahen Osten, Afrika und im asiatisch-pazifischen Raum, auch die US-Regierungs-Cloud. Laut US-Medien läuft der Dienst inzwischen schrittweise wieder an.
+
+Die University of Arizona musste laut The Record die meisten Campus-Systeme abschalten und den Start des Wintersemesters verschieben. Im Gesundheitswesen stellt Orlando Health nach einem Angriff seine Systeme wieder her. Ransomware-Gruppen behaupten, Daten der University Hospitals und einer Kreditgenossenschaft in Michigan erbeutet zu haben. Yale New Haven Health zahlt sieben Millionen Dollar, um Ermittlungen mehrerer Bundesstaaten nach einem Datenleck mit rund fünf Komma acht Millionen Patienten beizulegen.
+
+Auch Behörden sind betroffen. In Wyoming wurden bei Angriffen auf Landesserver personenbezogene Daten gestohlen, weitere Angriffe werden erwartet. Das Finanzamt von Minnesota meldet ein Datenleck auf seiner Website. Die Gerichte in Rhode Island haben ihre Website und E-Mail-Systeme abgeschaltet. In Maine laufen die Arbeitslosenzahlungen nach einem Angriff wieder an. In Kansas lassen sich Anträge drei Wochen nach einem Angriff wieder stellen.
+
+Bei den Krypto-Börsen traf es Coinbase. Laut Golem und The Record wurden am ersten Weihnachtstag über eine Schwachstelle in einem Einzahlungssystem mehr als achtzig Millionen Dollar erbeutet. Die Kryptowerte gaben daraufhin nach.
+
+Dazu kommen mehrere Schwachstellen, die aktiv ausgenutzt werden. Beim IT-Dienstleister-Tool HaloPSA ist Exploit-Code öffentlich, der Code-Ausführung ohne Login erlaubt. Der Hersteller hat laut The Hacker News seine gehostete Plattform vom Netz genommen. Selbst betreibende Nutzer sollen ihre Systeme laut BleepingComputer vom Netz trennen. Bei PaperCut empfiehlt der Hersteller laut SecurityWeek, Server vom Internet zu trennen, bis Patches erscheinen. Die Zero-Days werden bereits in KI-gestützten Angriffen genutzt. Außerdem gibt es kritische Lücken in Apache ActiveMQ, wenn der WebSocket-Connector aktiv ist, und im Netzwerk-Monitoring-Tool Cacti. Dort lässt sich unter bestimmten Nginx-Konfigurationen ohne Anmeldung ein Administratorkonto anlegen.
+
+Nun Europa.
+
+Mistral AI hat Kunden informiert, dass ein Unbekannter Anfang November auf Vibe-Sandboxes zugegriffen hat. Das sind temporäre Cloud-Arbeitsumgebungen, in denen der Assistent Aufgaben erledigt. Laut The Hacker News und SecurityWeek könnten dort Quellcode aus GitHub-Repositories, hochgeladene Dateien und Sitzungsverläufe gelegen haben. Was abgeflossen ist, kann Mistral laut Golem nicht genau feststellen. Betroffene sollen Zugangsdaten rotieren. Kritik gibt es laut Fachmedien am Zeitverlauf: Die Kunden wurden erst rund sieben Wochen später informiert.
+
+Springer Nature hat nach einem am Heiligabend entdeckten Angriff Systeme und Plattformen abgeschaltet. Laut The Record gibt es bislang keine Hinweise, dass Forschungsdaten betroffen sind. Der Verlag hostet nach Medienberichten mehr als dreizehn Prozent aller wissenschaftlichen Veröffentlichungen weltweit. Gizmodo zufolge waren Dienste auch Tage später noch gestört.
+
+Vodafone in Großbritannien bestätigt einen Angriff auf sein Digitalgeschäft. Laut Reuters und T-Online sind fast fünfundzwanzigtausend Kunden betroffen. Das Unternehmen spricht von begrenzten Informationen und hat die Betroffenen per E-Mail benachrichtigt. Ob Bankdaten betroffen sind, wird in den deutschen Berichten noch gefragt.
+
+Nach Angaben von The Record hat die Ransomware-Gruppe Anubis einen Angriff auf eine französische Anwaltskanzlei für sich reklamiert. Die Kanzlei bestätigte den Angriff. Zu ihren Mandanten zählen Telegram-Gründer Pawel Durow und Nicolas Sarkozy. Beim italienischen Zahlungsdienstleister Nexi wurden laut Anadolu Daten von rund zweiundvierzigtausend Transaktionen offengelegt. In Krakau stört ein Angriff Parkgebühren und kommunale Dienste.
+
+In Deutschland laufen viele Vorfälle parallel. Beim Congress in Hamburg wurden laut heise Mailinglisten-Archive der Organisation veröffentlicht, vermutlich wegen einer Lücke in der Archivsoftware. Laut The Record erhielten Teilnehmer außerdem gefälschte Sicherheitswarnungen auf Deutsch und Englisch. Der Newsletter-Dienstleister CleverReach meldet einen Hackerangriff mit betroffenen Personendaten. MDR und ARD Kultur sind laut Teltarif von Datendiebstahl betroffen. Nach einem Angriff auf das Dental-Rechenzentrum DZR wird vor gefälschten Zahnarztrechnungen gewarnt. Bei der Sparda-Bank Baden-Württemberg war die Debitkarte zeitweise gestört. Das Spielersperrsystem OASIS lag über Weihnachten lahm. Die Gemeinde Alsbach-Hähnlein ist Ziel eines Angriffs, Experten vermuten eine Hackergruppe. Die Süddeutsche Zeitung berichtet insgesamt von KI-gestützten Angriffen auf Banken, Behörden und die Bahn. Laut Anadolu stiegen KI-gestützte Angriffe in Europa im vierten Quartal um zweihundertsieben Prozent.
+
+Schließlich weltweit.
+
+Japan hat laut BleepingComputer einige Online-Dienste nach einem Vorfall im Portal für die My-Number-Identifikationsnummer ausgesetzt. Bis zu dreihunderttausend Personen könnten betroffen sein. Der kanadische Telekomkonzern Rogers meldet seine zweite Datenpanne in diesem Jahr. Bei Samsung wurden Mitarbeiterdaten über einen Zulieferer gestohlen. Laut CyberSecurityNews nutzten die Angreifer ein Zertifikat aus dem Code-Repository des Zulieferers.
+
+Und Anthropic hat laut BleepingComputer nach Kritik ein Modul namens Umber Finch aus Claude Desktop entfernt, das ein Geräte-Fingerprinting vornahm. Anthropic nannte es laut Golem einen Test.
+
+Nun zur Branche.
+
+Der Chaos Communication Congress hat einiges geliefert. Zwei Wiener Studenten haben laut heise und Golem erstmals einen vollständigen Remote-Exploit für das Starlink-Nutzerterminal gezeigt und dafür hunderttausend Dollar Prämie erhalten. Martin Tschirsich zeigte laut heise und Golem, wie sich mit einer nachgebauten App in der Sandbox fremde Identitäten der geplanten deutschen Wallet d-you übernehmen lassen. Das ist relevant für die europäische digitale Identität. Forscher erklärten außerdem, warum der geknackte Bahnfunk GSM-R noch keine Fahrbefehle fälschbar macht. Das habe Folgen für den Nachfolger FRMCS.
+
+Bei KI-Modellen zieht Google nach. Laut The Hacker News und heise verbietet der Konzern die Nutzung von Gemini zum Brechen von Verschlüsselung, wie zuvor schon Anthropic und OpenAI.
+
+Bei den Lieferketten melden Forscher laut The Hacker News mehrere kompromittierte Pakete. Neun Versionen der Python-Bibliothek adalflow auf PyPI verteilten am vierundzwanzigsten Dezember einen Stealer für KI-Schlüssel und Cloud-Zugänge. Zudem tarnt ein npm-Paket-Trio die Windows-Schadsoftware CryRaster.
+
+Microsoft will laut BleepingComputer ab Ende Januar 2027 die SMTP-Basisauthentifizierung in Exchange Online standardmäßig abschalten. Wer noch alte Skripte oder Geräte nutzt, sollte jetzt prüfen.
+
+Beim Geld: Proofpoint hat die Übernahme von Varonis für sechs Komma drei Milliarden Dollar abgeschlossen. Palo Alto hat Koi für dreihundert Millionen Dollar gekauft, zwei der Gründer sind nach acht Monaten wieder weg. Das Start-up enQase sammelt drei Millionen Dollar Startkapital für quantensichere Verschlüsselung ein. Insgesamt trieb KI laut S&P Global die Mega-Finanzierungsrunden 2026 auf einen Rekord von vierhundertzehn Milliarden Dollar.
+
+Zum Schluss: Prüfen Sie heute Ihre PaperCut-, HaloPSA- und Cacti-Installationen und rotieren Sie Schlüssel, wenn Sie Mistral Vibe nutzen. Bis morgen.
