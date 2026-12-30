@@ -10,6 +10,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 30.12.2026 (05:21) – Meldungen vom 29.12.</title>
+      <description>Guten Morgen, hier ist Ihr Cybersecurity-Briefing für Mittwoch, den dreißigsten Dezember 2026. Wir schauen auf die Meldungen von gestern.
+
+Die drei wichtigsten Punkte: Erstens wurden beim E-Mail-Dienstleister CleverReach Daten abgegriffen, möglicherweise auch Kontakte mehrerer deutscher Parteien. Zweitens hat Citrix einen Einbruch in seinen Cloud-Dienst Endpoint Management bestätigt und rät allen Kunden, Zugangsdaten zu erneuern. Drittens räumt Google ein, dass Angreifer den Code von zwei Gemini-Modellen gestohlen haben.
+
+Beginnen wir mit Gesetzen und Regulierung. Neue deutsche Bundes- oder Landesgesetze zur Cybersicherheit gab es gestern nicht. Dafür drehte sich vieles um die Umsetzung europäischer Vorgaben.
+
+Anwalt.de widmet sich der NIS2-Richtlinie, der europäischen Regelung zur Netz- und Informationssicherheit. Ein Beitrag beschreibt, was Mittelständler jetzt rechtlich umsetzen müssen. Ein zweiter erklärt, welche Meldung innerhalb von vierundzwanzig Stunden an das BSI gehen muss, das Bundesamt für Sicherheit in der Informationstechnik. Für Finanzunternehmen gilt die Verordnung DORA, kurz für Digital Operational Resilience Act. FinTech Global schreibt, die enge Vier-Stunden-Frist lasse den Firmen wenig Spielraum für Fehler. Beim Cyber Resilience Act, also den EU-Vorgaben für Produkte mit digitalen Elementen, beleuchtet Legal 500 die Sorgfaltspflichten bei Komponenten von Drittanbietern. Wer Software oder Geräte mit zugekauften Bausteinen baut, muss deren Sicherheit also selbst im Blick behalten.
+
+Weitere europäische Termine: Laut Smartcherry World verlangt die EU ab Januar 2027 Cybersicherheit für land- und industrietechnische Maschinen. Und der EU Data Act verbietet ab dem zwölften Januar 2027 Wechselgebühren bei Cloud-Anbietern, berichtet Pasquale Pillitteri. Das betrifft alle, die Verträge mit Cloud-Providern neu verhandeln wollen. Legal 500 meldet außerdem, die EU-Kommission habe gegen TikTok wegen Verstößen gegen den Digital Services Act eine Strafe von einer Komma neun eins Milliarden Euro verhängt. Frankreich geht ebenfalls voran. Laut AD HOC NEWS müssen Unternehmen dort künftig Vorfälle an die Behörden ANSSI und CNIL melden, Stichwort Loi Résilience.
+
+Zur EU-Krisenhilfe: Wie Radio Moldova berichtet, wurde die EU-Cybersicherheitsreserve für Moldau aktiviert, nach dem Cyberangriff im Oktober. Dabei wurden laut Informat.ro persönliche Daten von rund vierhunderttausend Menschen kompromittiert. Außerhalb Europas meldet Pasquale Pillitteri einen chinesischen Entwurf für ein KI-Gesetz, und laut Dosya Haber lässt Präsident Trump ein strengeres Exportgesetz für KI-Chips ohne Unterschrift in Kraft treten.
+
+Nun zu den Vorfällen, zuerst in den USA.
+
+Der Bundesstaat Wyoming hat nach mehreren Cyberangriffen den Notstand ausgerufen. Laut BleepingComputer geschah das am Montag, der jüngste Angriff traf Regierungssysteme noch in diesem Monat. ABC News meldet, der Gouverneur habe zudem die Nationalgarde mobilisiert. Homeland Security Today spricht von einer Welle KI-gestützter Angriffe. Die Behörde selbst sagt laut The Record, es habe eine Serie ähnlich gearteter Attacken auf Webseiten und Infrastruktur des Staates gegeben.
+
+Bei Google bestätigte das Unternehmen, dass ein Angreifer an Heiligabend und am ersten Weihnachtstag in eine Cloud-Testumgebung eingedrungen ist. Laut The Record und The Hacker News nutzte er dafür eine Schwachstelle im Zusammenhang mit Zugangsdaten eines Mitarbeiters. Er kopierte den Code der Modelle Gemini 4 Hydrogen und</description>
+      <pubDate>Wed, 30 Dec 2026 05:21:38 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-30-0521</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-30-0521.mp3" length="3255984" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 29.12.2026 (06:21) – Meldungen vom 28.12.</title>
       <description>Guten Morgen, heute ist Dienstag, der 29. Dezember 2026. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen vom Montag.
 
@@ -347,34 +371,6 @@ Bei den Schwachstellen ist die Lage ernst. Die US-Behörde CISA warnt laut Bleep
       <pubDate>Thu, 17 Dec 2026 05:06:33 +0100</pubDate>
       <guid isPermaLink="false">2026-12-17-0506</guid>
       <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-17-0506.mp3" length="3332592" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Briefing 16.12.2026 (05:07) – Meldungen vom 15.12.</title>
-      <description>Guten Morgen, heute ist Mittwoch, der sechzehnte Dezember 2026. Das Briefing deckt die Meldungen vom Dienstag ab.
-
-Die drei wichtigsten Punkte. Erstens: Die kritische Windows-Lücke NemesIIS wird massenhaft ausgenutzt, jetzt sogar von einem selbstverbreitenden Wurm. Zweitens: Europol und Partnerbehörden haben der Ransomwarebande Akira einen schweren Schlag versetzt. Drittens: Ein Supply-Chain-Angriff auf die Diagnosesoftware von Deutz hat Hunderte Organisationen getroffen.
-
-Zuerst zu Gesetzen und Regulierung.
-
-Zu deutschen Bundes- und Landesgesetzen liegen heute keine Meldungen vor. Auf EU-Ebene gibt es aber eine wichtige Entscheidung. Das Europäische Parlament hat laut heise die Zahlungsdiensteverordnung und die dritte Zahlungsdiensterichtlinie, kurz PSD3, verabschiedet. Das Paket bringt mehr Betrugsschutz, mehr Transparenz und neue Pflichten für Banken und Plattformen. Wer im Zahlungsverkehr arbeitet, sollte sich auf strengere Vorgaben beim Umgang mit Zahlungsbetrug einstellen.
-
-Zweitens die Sanktionen. Die EU hat laut SecurityWeek drei Einzelpersonen und eine Cyber-Einheit der iranischen Revolutionsgarden sanktioniert. Es geht um Angriffe auf Kühlsysteme von Supermärkten, vor allem in Frankreich. Die Sanktionen gelten für Angriffe auf EU-Gebiet.
-
-Aus Großbritannien kommt ein Signal für kritische Infrastruktur. Laut pv magazine werden die Cybersicherheitsregeln für den Energiesektor verschärft, nach einem mutmaßlichen russischen Angriff. Die Frankfurter Rundschau berichtet, der russische Geheimdienst FSB habe ein britisches Kraftwerk vorübergehend lahmgelegt. Laut DW hat Großbritannien deshalb eine russische Sicherheitseinheit mit Sanktionen belegt.
-
-In den USA gibt es Bewegung bei der Behörde CISA. Laut TechTarget hat ein Aufsichtsbericht ergeben, dass sie Cyberwerkzeuge ohne vorgeschriebene Tests eingesetzt hat. Außerdem verlängert ein Übergangshaushalt die Finanzierung der Behörde. Zusammen mit dem FBI warnt sie vor dem missbräuchlichen Einsatz agentischer KI-Frameworks. Das passt zu den Vorfällen, die jetzt folgen.
-
-Damit zu den Vorfällen und Angriffen, zuerst die USA.
-
-Das beherrschende Thema ist NemesIIS. Das ist eine kritische Schwachstelle in Microsofts ASP.NET und im IIS-Webserver. Sie erlaubt Codeausführung aus der Ferne ohne Anmeldung und hat laut ESET die Schweregradnote neun Komma acht von zehn. Nach Angaben von heise und Golem wurden mehr als achtzig Windows-Server von US-Behörden kompromittiert, darunter die NASA und Einrichtungen der Atomforschung. Neu ist laut BleepingComputer, The Hacker News und Dark Reading ein selbstverbreitender Wurm namens NemesIIS Autohunt. Er scannt nach verwundbaren Servern und infiziert sie automatisch. Laut Cybersecurity Dive nutzen mehrere Ransomwaregruppen die Lücke. CSO Online berichtet von einem Fall, in dem aus dem Exploit in nur siebenundfünfzig Sekunden ein Ransomwareangriff wurde. Auch der Sicherheitsanbieter Trend Micro meldet einen Datenabfluss, darunter Zugangsdaten zum Partnerportal. Wer IIS betreibt, sollte den Patch dringend einspielen.
-
-Ebenfalls kritisch: Laut The Hacker News nutzt ein mutmaßlich KI-gesteuerter Angreifer eine frisch gepatchte Lücke in Citrix NetScaler SVM aus. Sie hat die Note neun Komma vier und erlaubt, die Authentifizierung zu umgehen. Der Angreifer soll innerhalb von sechs Stunden Konfigurationen abgezogen haben.
-
-Zu den Betroffenen in den USA. Der Versicherer MetLife bestätigte laut The Record gegenüber der Börsenaufsicht SEC einen Angriff auf Portale fü</description>
-      <pubDate>Wed, 16 Dec 2026 05:07:07 +0100</pubDate>
-      <guid isPermaLink="false">2026-12-16-0507</guid>
-      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-16-0507.mp3" length="3554352" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
