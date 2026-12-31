@@ -1,0 +1,53 @@
+Guten Morgen, hier ist Ihr Cybersecurity-Briefing für Donnerstag, den 31. Dezember 2026, mit den Meldungen vom Mittwoch.
+
+Die drei wichtigsten Punkte: Erstens trifft eine Welle von Angriffen Banken in Europa, in Deutschland die Hanseatic Bank. Zweitens wurde bei Google der Code zweier Gemini-Modelle gestohlen. Drittens warnen NSA und weitere US-Behörden vor mathematisch geschwächten Verschlüsselungsverfahren.
+
+Beginnen wir mit Gesetzen und Regulierung. Zu deutschen Bundes- und Landesgesetzen gab es gestern keine relevanten Meldungen. Es gibt aber mehrere Meldungen aus dem regulatorischen Umfeld.
+
+Laut heise zieht die Hackerbehörde Zitis in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das Institut heißt AISI, kurz für AI Security Institute. Kritiker zweifeln deshalb an dessen Unabhängigkeit und Glaubwürdigkeit.
+
+Ebenfalls laut heise bestätigen das Digitalministerium und die Agentur Sprind zentrale Befunde von Sicherheitsforschern zur digitalen Wallet d-you. Die Forscher hatten auf dem 40C3 vorgetragen, dem 40. Chaos Communication Congress. Die Wallet, die auf dem europäischen EUDI-Rahmen beruht, startet demnach zunächst ohne Banken, aber mit einem aktiven Telemetriedienst. Wer Wallet-Projekte in Behörden oder im Finanzsektor begleitet, sollte das im Blick behalten.
+
+Auf EU-Ebene gab es vor allem Randmeldungen. Global Regulation Tomorrow berichtet über ein Update der niederländischen Aufsicht DNB zu DORA, der europäischen Verordnung zur digitalen Betriebsstabilität im Finanzsektor. Details nennt die Meldung nicht. Laut Gasgoo hat ein chinesischer Anbieter, Anyverse Dynamics, eine erste Zertifizierung für den Entwurf eines Standards zur Schwachstellenbehandlung nach dem Cyber Resilience Act erhalten. Der pv magazine berichtet, dass auch der europäische Solarsektor mit strengeren Cyberregeln zu tun hat. Ein Bezug zur Sozialpolitik: Laut Pasquale Pillitteri verbietet Griechenland ab dem ersten Januar Social Media für unter Fünfzehnjährige.
+
+Von der Landespolitik meldet der NDR, dass eine Landespolizei schnellstmöglich Experten für mehr Cybersicherheit sucht.
+
+Jetzt zu Vorfällen und Angriffen, zuerst die USA.
+
+Laut SecurityWeek hat Wyoming als vierter Bundesstaat im Dezember einen Cybernotstand ausgerufen. Vier Angriffe legten Dienste lahm und legten persönliche Daten offen. Zwei davon sollen KI-gestützt gewesen sein. Auch die Justiz ist betroffen. Laut The Record sagte Rhode Island nach einem Angriff vom 27. Dezember Gerichtstermine bis zum sechsten Januar ab. In Michigan wurden laut CBS News und MLive Telefone, E-Mail und Website des Gerichts im Wayne County lahmgelegt.
+
+Bei den Datenlecks nennt SecurityWeek für Oscar Health rund acht Komma eins Millionen Betroffene, verteilt auf drei Vorfälle. Beim Steuerdienst ezTaxReturn sind es rund zwei Komma sechs Millionen Menschen. Laut CBS News und WFAA wurden bei Baylor Scott and White in Texas Daten von knapp acht Millionen Menschen offengelegt.
+
+Das größte Thema ist der Google-Vorfall. Laut heise erbeutete ein Angreifer über Weihnachten den Code zweier KI-Modelle der jüngsten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen. TradingView meldet, die Alphabet-Aktie habe daraufhin um eins Komma sechs Prozent nachgegeben. Laut The Hill fordert Senator Schumer nach dem Vorfall Leitplanken für KI.
+
+Ein Fall für alle, die Open-Source-Infrastruktur nutzen: Laut BleepingComputer und The Hacker News wurde die Apache Software Foundation Anfang Dezember kompromittiert. Der Einstieg war eine öffentliche Demo von Apache Syncope, die Administrator-Zugangsdaten preisgab. Angreifer kamen an interne Systeme, Backups und dort gespeicherte Zugangsdaten. Die Foundation hat Credentials zurückgesetzt.
+
+Zu Schwachstellen: Die US-Behörde CISA hat laut SecurityWeek sieben ausgenutzte Lücken in ihren KEV-Katalog aufgenommen, den Katalog bekannter, aktiv ausgenutzter Schwachstellen. Es geht um GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000 und Rocket. Laut The Hacker News steckt hinter dem Einbruch beim Webstandard-Konsortium W3C eine Lücke in Nu.Validator. Für SonicWall gilt laut SSBCrack eine Patch-Frist bis zum 31. Dezember. Wer GLPI oder SonicWall betreibt, sollte also heute prüfen. Außerdem berichtet The Hacker News mit Verweis auf SOCRadar, am 24. Dezember seien über neuntausend Citrix-NetScaler-Systeme in neunundsechzig Ländern auf eine inzwischen gepatchte Umgehung der Authentifizierung gescannt worden. Ubiquiti hat zudem kritische Lücken in UniFi OS geschlossen.
+
+Nun Europa, und dort zuerst Deutschland.
+
+Der größte Fall ist die Hanseatic Bank in Hamburg. Laut FAZ wurden Kundendaten gestohlen, das Onlinebanking war tagelang gesperrt. Laut NDR sind wohl Tausende Kunden betroffen. Das IT Finanzmagazin berichtet, der Angriff lief über einen Dienstleister.
+
+Ebenfalls im Fokus: Phoenix Contact in Blomberg. Laut tagesschau und come-on.de steht die Produktion still, außerdem wurden Daten entwendet. Radio Hochstift meldet Stillstand auch am Standort Paderborn.
+
+Weitere deutsche Fälle: Laut heise wurden beim E-Mail-Dienstleister CleverReach Daten entwendet, betroffen sind Kontakte mehrerer Fraktionen, darunter von Union und AfD. Laut it-daily.net trifft ein Hack beim Dienstleister Convercus Kunden von Toom, Obi und Adler. Der MDR berichtet, bei einer Landesbehörde in Sachsen-Anhalt seien Daten abgerufen worden, das Landeskriminalamt ermittelt. Die Zeit meldet außerdem einen Angriff auf ein Landesvermessungsamt. Für Gitlab-Admins: Golem beschreibt eine inzwischen geschlossene Lücke, die Serverdateien ohne Anmeldung preisgab. Für den Datenbankschlüssel gibt es noch keinen regulären Austausch, das Risiko bleibt also.
+
+Frankreich steht unter Druck. Laut heise erschien in der Nacht auf Mittwoch auf der Website der Nationalversammlung die Botschaft eines Cyberkriminellen. Premierminister Lecornu warnt laut Anadolu und ANI News vor einer Angriffswelle von beispielloser Intensität. Laut BigGo Finance sind hundertdreißig Millionen Euro für automatisierte Abwehr vorgesehen. Anadolu berichtet außerdem von einem möglichen Datenabfluss beim Grundbuch mit Daten von bis zu fünfunddreißig Millionen Eigentümern.
+
+Reuters und mehrere Medien berichten von Bankendiensten, die in Europa und Asien nach Angriffen abgeschaltet wurden. Die Rede ist von KI-gestützten Angriffen. Laut Reuters trifft ein Angriff auf einen IT-Dienstleister Dutzende italienische Finanzfirmen. Maltas größte Bank meldete einen mutmaßlichen Angriff und nahm Dienste teilweise wieder auf. Kroatien untersucht Datenpannen bei Banken und Händlern.
+
+In der Schweiz ist laut Watson das Kundenportal der Versicherung Mobiliar seit drei Wochen offline. Laut finews.ch sind Hunderttausende Kunden betroffen. Beim Mieterverband wurden laut Watson auch IBAN-Nummern gestohlen. Weiter im Osten: Laut The Record hat die Slowakei Dienste ihres Regierungsamts vorsorglich abgeschaltet. Krakau hat laut IntelliNews nach einem Angriff an Weihnachten Dienste wiederhergestellt. Spanien hat laut The Straits Times einen Mann festgenommen, der einen KI-gestützten Angriff auf die Verkehrsbehörde verübt haben soll.
+
+Weltweit: Die New York Times berichtet von einem Cyberangriff auf Ecuador. In Singapur meldete laut The Record eine gemeinnützige HIV-Organisation eine Lösegeldforderung. Laut Reuters führte die Zentralbank den Angriff auf Maybank Singapore auf Schwächen bei der Authentifizierung zurück. Coinbase erklärte laut BleepingComputer, beim Diebstahl am ersten Weihnachtstag seien keine Kundengelder abgeflossen.
+
+Bei Malware und Schwachstellen: Laut The Hacker News hat die Schadsoftware P7 tausende iPhones in über neunzig Ländern infiziert. Sie versteckt ihre Steuerserver-Adressen in Markenlogos. Der Stealer RPG Stealer tarnt sich laut Jamf als Chrome-Update und greift auch Zugangsdaten zu KI-Codingtools ab. BleepingComputer berichtet von einer sechsundzwanzig Jahre alten glibc-Lücke, die lokalen Angreifern Root-Rechte gibt, und von BunkerBuster, einer zwölf Jahre alten Kernel-Lücke, mit der sich IPv6-Firewallregeln umgehen lassen. Dieselbe Quelle schildert einen Fall von falschem IT-Support, bei dem Angreifer in rund achtzig Minuten über dreiundvierzig Gigabyte aus einer Organisation zogen.
+
+Zur Branche. Der Bafin-Chef warnt laut heise, dass Cyberangriffe auf Banken gefährlicher werden. Die Institute hätten ihren Schutz verbessert, die Angreifer rüsteten aber auf. Das passt zur Lage bei der Hanseatic Bank und den europäischen Banken.
+
+Bemerkenswert ist auch die Kryptografie. Laut BleepingComputer und The Record warnen NSA und weitere US-Behörden, dass mathematische Entdeckungen von KI-Laboren weit verbreitete Verfahren gefährden, darunter elliptische Kurven, DSA und Diffie-Hellman. Vier Algorithmen sollten laut The Record durch Post-Quanten-Verfahren ersetzt werden. Für Krypto-Inventare in Unternehmen ist das ein klarer Auftrag.
+
+Beim 40C3 in Hamburg ging laut heise der dritte Tag zu Ende. Es ging um Wiper-Malware, Polizeibefugnisse und ein gehacktes Android-Autoradio. Der Kongress kämpft zudem mit Zusatzkosten durch den Messe-Umzug.
+
+Zur Finanzierung: Laut Unite.AI hat Bamboocloud knapp dreihundert Millionen Renminbi in einer Series-D-Runde für die Governance von KI-Agenten eingesammelt. Laut TradingView erreichte die Aktie von Palo Alto Networks im vorbörslichen Handel ein Rekordhoch. Dark Reading schließlich schreibt, Afrika und Lateinamerika seien 2026 mit durchschnittlich über dreitausendvierhundert Angriffen pro Woche und Organisation die am stärksten betroffenen Regionen.
+
+Das war das Briefing. Kommen Sie gut ins neue Jahr, und patchen Sie heute noch SonicWall.

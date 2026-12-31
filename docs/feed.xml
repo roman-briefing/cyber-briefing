@@ -10,6 +10,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 31.12.2026 (05:21) – Meldungen vom 30.12.</title>
+      <description>Guten Morgen, hier ist Ihr Cybersecurity-Briefing für Donnerstag, den 31. Dezember 2026, mit den Meldungen vom Mittwoch.
+
+Die drei wichtigsten Punkte: Erstens trifft eine Welle von Angriffen Banken in Europa, in Deutschland die Hanseatic Bank. Zweitens wurde bei Google der Code zweier Gemini-Modelle gestohlen. Drittens warnen NSA und weitere US-Behörden vor mathematisch geschwächten Verschlüsselungsverfahren.
+
+Beginnen wir mit Gesetzen und Regulierung. Zu deutschen Bundes- und Landesgesetzen gab es gestern keine relevanten Meldungen. Es gibt aber mehrere Meldungen aus dem regulatorischen Umfeld.
+
+Laut heise zieht die Hackerbehörde Zitis in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das Institut heißt AISI, kurz für AI Security Institute. Kritiker zweifeln deshalb an dessen Unabhängigkeit und Glaubwürdigkeit.
+
+Ebenfalls laut heise bestätigen das Digitalministerium und die Agentur Sprind zentrale Befunde von Sicherheitsforschern zur digitalen Wallet d-you. Die Forscher hatten auf dem 40C3 vorgetragen, dem 40. Chaos Communication Congress. Die Wallet, die auf dem europäischen EUDI-Rahmen beruht, startet demnach zunächst ohne Banken, aber mit einem aktiven Telemetriedienst. Wer Wallet-Projekte in Behörden oder im Finanzsektor begleitet, sollte das im Blick behalten.
+
+Auf EU-Ebene gab es vor allem Randmeldungen. Global Regulation Tomorrow berichtet über ein Update der niederländischen Aufsicht DNB zu DORA, der europäischen Verordnung zur digitalen Betriebsstabilität im Finanzsektor. Details nennt die Meldung nicht. Laut Gasgoo hat ein chinesischer Anbieter, Anyverse Dynamics, eine erste Zertifizierung für den Entwurf eines Standards zur Schwachstellenbehandlung nach dem Cyber Resilience Act erhalten. Der pv magazine berichtet, dass auch der europäische Solarsektor mit strengeren Cyberregeln zu tun hat. Ein Bezug zur Sozialpolitik: Laut Pasquale Pillitteri verbietet Griechenland ab dem ersten Januar Social Media für unter Fünfzehnjährige.
+
+Von der Landespolitik meldet der NDR, dass eine Landespolizei schnellstmöglich Experten für mehr Cybersicherheit sucht.
+
+Jetzt zu Vorfällen und Angriffen, zuerst die USA.
+
+Laut SecurityWeek hat Wyoming als vierter Bundesstaat im Dezember einen Cybernotstand ausgerufen. Vier Angriffe legten Dienste lahm und legten persönliche Daten offen. Zwei davon sollen KI-gestützt gewesen sein. Auch die Justiz ist betroffen. Laut The Record sagte Rhode Island nach einem Angriff vom 27. Dezember Gerichtstermine bis zum sechsten Januar ab. In Michigan wurden laut CBS News und MLive Telefone, E-Mail und Website des Gerichts im Wayne County lahmgelegt.
+
+Bei den Datenlecks nennt SecurityWeek für Oscar Health rund acht Komma eins Millionen Betroffene, verteilt auf drei Vorfälle. Beim Steuerdienst ezTaxReturn sind es rund zwei Komma sechs Millionen Menschen. Laut CBS News und WFAA wurden bei Baylor Scott and White in Texas Daten von knapp acht Millionen Menschen offengelegt.
+
+Das größte Thema ist der Google-Vorfall. Laut heise erbeutete ein Angreifer über Weihnachten den Code zweier KI-Modelle der jüngsten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen. TradingView meldet, die Alphabet-Aktie habe daraufhin um eins Komma sechs Prozent nachgegeben. Laut The Hill fordert Senator Schumer nach dem Vorfall Leitplanken für KI.
+
+Ein Fall für alle, die Open-Source-Infrastruktur nutzen: Laut BleepingComputer und The Hacker News wurde die Apache Software Foundation Anfang Dezember kompromittie</description>
+      <pubDate>Thu, 31 Dec 2026 05:21:08 +0100</pubDate>
+      <guid isPermaLink="false">2026-12-31-0521</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-31-0521.mp3" length="3809808" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 30.12.2026 (05:21) – Meldungen vom 29.12.</title>
       <description>Guten Morgen, hier ist Ihr Cybersecurity-Briefing für Mittwoch, den dreißigsten Dezember 2026. Wir schauen auf die Meldungen von gestern.
 
@@ -343,34 +373,6 @@ Die CISA hat in der Nacht Angriffe auf zweiundzwanzig Lücken gemeldet. Laut Sec
       <pubDate>Fri, 18 Dec 2026 05:13:06 +0100</pubDate>
       <guid isPermaLink="false">2026-12-18-0513</guid>
       <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-18-0513.mp3" length="3408336" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Briefing 17.12.2026 (05:06) – Meldungen vom 16.12.</title>
-      <description>Guten Morgen. Heute ist Donnerstag, der siebzehnte Dezember 2026. Hier ist Ihr Briefing mit den Meldungen von gestern.
-
-Die drei wichtigsten Punkte: Erstens drängt die Innenministerkonferenz darauf, IT-Sicherheitsforscher im Computerstrafrecht besserzustellen. Zweitens werden kritische Lücken in Cisco-Firewalls, VMware vCenter, FortiWeb und SAP aktiv ausgenutzt, teils mit KI-Unterstützung. Drittens beschäftigt eine Angriffswelle mit KI-Bezug US-Versicherer, österreichische Behörden und Supermärkte in Australien.
-
-Zuerst zu Gesetzen und Regulierung.
-
-Laut heise fordert sogar die Innenministerkonferenz, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen. Das betrifft vor allem alle, die Schwachstellen melden. Ebenfalls Landespolitik: Die FDP verlangt laut Vorsprung Wetterau Prämien für Hacker, damit die Landesverwaltung besser vor Angriffen geschützt wird.
-
-Auf EU-Ebene ist der Cyber Resilience Act, kurz CRA, weiter Thema. Das ist die Verordnung für die Sicherheit vernetzter Produkte. Legal 500 und shattered.io nennen den elften Dezember 2027 als Schlüsseldatum und Bußgelder bis zu fünfzehn Millionen Euro. Eine Pflicht für Open Source leite sich daraus nicht ab. Automation World weist darauf hin, dass der CRA kleinere Hersteller in der Automatisierung vor Probleme stellt. Die EU-Agentur ENISA warnt laut Industrial Cyber vor Schwachstellen in Firewalls. Das passt zu den Vorfällen, die ich gleich nenne.
-
-Frankreich verschärft nach einem Angriff auf Kühlsysteme seine Vorgaben deutlich, berichten Deutschlandfunk und ZEIT. Laut Tech Times müssen rund fünfzehntausend Organisationen Vorfälle binnen vierundzwanzig Stunden melden. Irland hat laut Arthur Cox den Entwurf seines nationalen Cybersicherheitsgesetzes 2026 veröffentlicht. In Österreich soll laut Kleine Zeitung die Rundfunk- und Telekom-Regulierungsbehörde RTR die Aufsicht über das KI-Durchführungsgesetz übernehmen.
-
-Und noch ein Hinweis zur digitalen Identität: Laut Golem lassen sich in wenigen Wochen Personalausweis und Führerschein auf das Handy laden. Erste Autovermietungen prüfen schon ihre Identifizierungsverfahren für die Eudi-Wallet.
-
-Nun zu Vorfällen und Angriffen, zuerst USA.
-
-Drei große Versicherer machten Vorfälle öffentlich, so SecurityWeek. MetLife nahm nach einem Einbruch in seine Leistungsportale für Gruppenversicherungen Systeme vom Netz. Athene spricht von einer erheblichen Zahl betroffener Kunden. Allstate führt Störungen seit Mitte November auf KI-gestützte Cyberangriffe zurück, so BleepingComputer. Dark Reading sieht die Branche als wertvolles Ziel für KI-gestützte Angreifer.
-
-Auch Behörden sind betroffen. Das US-Justizministerium untersucht laut Politico einen Angriff auf ein Altsystem, Forbes spricht von KI-gestützten Angriffen. Cybersecurity Dive berichtet, dass eine Microsoft-Schwachstelle eine Flut KI-getriebener Angriffe auf Bundesbehörden ausgelöst habe. Ob diese Meldungen zusammenhängen, geht aus ihnen nicht hervor. Die Stadt Omaha und der umliegende Bezirk schlossen laut The Record mehrere Ämter nach einem Cyberangriff.
-
-Bei den Schwachstellen ist die Lage ernst. Die US-Behörde CISA warnt laut BleepingComputer, dass Ransomware-Gruppen eine Lücke zur Umgehung der Authentifizierung in VMware Tools ausnutzen. Außerdem nahm sie kritische Lücken in VMware vCenter und ONLYOFFICE in ihren Katalog bekannter ausgenutzter Schwachstellen auf. Bei vCenter begann die Ausnutzung laut SecurityWeek am neunundzwanzigsten Nove</description>
-      <pubDate>Thu, 17 Dec 2026 05:06:33 +0100</pubDate>
-      <guid isPermaLink="false">2026-12-17-0506</guid>
-      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-17-0506.mp3" length="3332592" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
