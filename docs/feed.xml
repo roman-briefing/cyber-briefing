@@ -10,6 +10,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <item>
+      <title>Briefing 02.01.2027 (05:13) – Meldungen vom 01.01.</title>
+      <description>Guten Morgen. Heute ist Samstag, der zweite Januar 2027. Hier ist Ihr Briefing zur Cybersicherheit mit den Meldungen vom Freitag.
+
+Die drei wichtigsten Punkte: Erstens hat die CDU nach einem mutmaßlichen Hackerangriff an Silvester ihr internes Netz abgeschaltet. Zweitens ist der Brandenburger Landtag offenbar über einen IT-Dienstleister betroffen. Drittens verlangt die US-Behörde CISA, eine bereits ausgenutzte Lücke in HaloPSA bis morgen zu schließen.
+
+Beginnen wir mit Gesetzen und Regulierung. Zu deutschen Bundes- und Landesgesetzen gab es gestern nichts Neues. Auch zu NIS2, dem Cyber Resilience Act oder DORA lag keine konkrete Meldung vor. International gab es aber Bewegung bei der KI-Regulierung. Laut Unite.AI ist in New York der RAISE Act in Kraft getreten, und sechs KI-Entwickler haben sich registriert. In Colorado gelten jetzt Gesetze zu automatisierten Entscheidungen und zur Gesundheitsversorgung. In Malaysia kündigte Premier Anwar laut NST Online ein KI-Governance-Gesetz an, das Cybersicherheits- und Datenschutzgesetze ergänzen soll.
+
+Für die Kryptografie kam ein wichtiges Signal aus den USA. Laut Golem wollen US-Behörden verbreitete Verfahren schneller abschaffen und so den Umstieg auf quantensichere Verschlüsselung beschleunigen. Hackread berichtet, NSA und CISA hätten vier Gruppen kryptografischer Algorithmen für den vorrangigen Austausch benannt. Laut gHacks gehören DSA, P-256 und Ed25519 dazu. Das ist kein Gesetz, aber ein Fingerzeig für alle, die ihre Krypto-Inventur planen. Laut Golem könnte es auch Folgen für Kryptowährungen haben.
+
+Nun zu den Vorfällen und Angriffen, zuerst die USA.
+
+Die CISA hat die Schwachstelle CVE-2026-160777 in der Service-Plattform HaloPSA, genannt Halo2Shell, in ihren KEV-Katalog aufgenommen. Das ist die Liste bekanntermaßen ausgenutzter Schwachstellen. Laut The Hacker News hat die Lücke einen CVSS-Wert von neun Komma drei. Bundesbehörden müssen sie bis zum dritten Januar schließen. Die Lücke ist erst frisch gepatcht und wird bereits aktiv angegriffen. Wer HaloPSA einsetzt, sollte also sofort prüfen.
+
+Außerdem meldet The Hacker News zwei Vorfälle bei Softwareanbietern. Foxit bestätigt einen Einbruch in die Admin-Konsole. Angreifer nutzten eine mandantenübergreifende Autorisierungslücke und kamen an Integrationseinstellungen und Zugangsdaten von Kunden. Kunden mit Microsoft Entra sollen ihre App-Secrets widerrufen. Bei Zapier hat laut The Hacker News ein Unbefugter über das Konto eines Mitarbeiters Zugriff auf das Analysewerkzeug Looker erlangt. Er fragte Kundendaten und Konfigurationen ab, und zwar zwischen dem 30. März und dem 27. Juli 2026. API-Schlüssel und Zugriffstoken könnten betroffen sein.
+
+Bei Apple gibt es ebenfalls Ärger. BleepingComputer berichtet über ein neues Exploit-Kit namens d0wnp0ur, das auf gehackten Webseiten läuft. Es zielt auf verwundbare iPhones mit iOS 27 und stiehlt Session-Cookies, um Konten zu übernehmen. T-Online spricht von rund 350 Millionen gefährdeten iPhones.
+
+Die öffentliche Hand in den USA bleibt unter Druck. Laut NBC News legte ein Angriff Michigans größtes Circuit Court lahm, Juryprozesse wurden vertagt. Virginia hat laut mehreren Medien wegen KI-gestützter Angriffe auf Behörden den Notstand ausgerufen und die Nationalgarde mobilisiert. In Virginia verzögerte sich auch die Auszahlung von Sozialleistungen um einen Tag. Laut Business Insider ist es nicht der erste Bundesstaat mit einem solchen Notstand. County 10 berichtet, dass auch Gouverneur Gordon nach Angr</description>
+      <pubDate>Sat, 02 Jan 2027 05:13:15 +0100</pubDate>
+      <guid isPermaLink="false">2027-01-02-0513</guid>
+      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2027-01-02-0513.mp3" length="3673008" type="audio/mpeg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Briefing 01.01.2027 (05:23) – Meldungen vom 31.12.</title>
       <description>Guten Morgen, heute ist Freitag, der 1. Januar 2027. Ich wünsche Ihnen ein gutes neues Jahr. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen vom 31. Dezember.
 
@@ -341,32 +365,6 @@ Bei den Schwachstellen: Laut Th</description>
       <pubDate>Sun, 20 Dec 2026 05:04:59 +0100</pubDate>
       <guid isPermaLink="false">2026-12-20-0504</guid>
       <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-20-0504.mp3" length="3461472" type="audio/mpeg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Briefing 19.12.2026 (05:04) – Meldungen vom 18.12.</title>
-      <description>Guten Morgen, es ist Samstag, der neunzehnte Dezember zweitausendsechsundzwanzig. Hier ist Ihr Cybersicherheits-Briefing mit den Meldungen vom Freitag.
-
-Die drei wichtigsten Punkte. Erstens: Ein Cyberangriff auf den polnischen Energiekonzern Orlen und den Versorger Tauron stört Zahlungen, Tanklager und Handel in mehreren Ländern. Zweitens: Angreifer nutzen aktuell gleich mehrere kritische Lücken in Edge-Geräten und Identitätssystemen aus, darunter Barracuda, SonicWall, PingAM und Drupal. Drittens: Der Passwortmanager 1Password wurde über ein gefälschtes Bewerbungsgespräch kompromittiert.
-
-Zuerst zu Gesetzen und Regulierung.
-
-In Deutschland bleibt NIS2 das große Thema. Das ist die EU-Richtlinie zur Netz- und Informationssicherheit. Laut eGovernment Computing hat das Bundesamt für Sicherheit in der Informationstechnik, kurz BSI, eine Bilanz zur Umsetzung gezogen. Details liegen in der Meldung nicht vor. Auch Österreich rückt in den Fokus. Dort wird laut wientoday.at für 2027 über Frist, Registrierung und Strafen berichtet.
-
-Die hessische Landesregierung meldet, dass die Nachrichtendienste des Landes neue Befugnisse erhalten. Mehr Inhalt liefert die Meldung nicht. Auf Bundesebene berichtet die New York Times, laut ukrainischem Portal UNN, Deutschland habe seinen Nachrichtendiensten erlaubt, zur Abwehr Russlands Cyberangriffe und Sabotage durchzuführen. Das beruht auf einer Zweitquelle. Eine deutsche Bestätigung liegt in den Meldungen nicht vor.
-
-Auf EU-Ebene gibt es zwei Signale. Die europäische Cybersicherheitsagentur ENISA hat laut Pressemeldung eine gemeinsame Erklärung zum erhöhten Niveau von Cyberbedrohungen in der Union veröffentlicht. Außerdem hat ENISA laut Crisis Monitor eine Ausschreibung über drei Komma vier Millionen Euro gestartet, um Krankenhäuser besser zu schützen. Laut Brussels Times hat die EU zudem rund achthundert Normen für Maschinensicherheit und Cybersicherheit angenommen. Sie sollen die Vorgaben für Hersteller vereinfachen. Hersteller sollten dazu auch den Cyber Resilience Act im Blick behalten. Zu dieser EU-Verordnung für Produktsicherheit berichten Fachmedien, dass IoT-Teams ihre Firmware vor Dezember 2027 anpassen müssen.
-
-Außerdem meldet ein italienisches Portal, dass die europäische digitale Identitäts-Wallet, die EUDI Wallet, am vierundzwanzigsten Dezember startet. In Italien bleiben die bisherigen Zugänge gültig. Aus den USA kommt ein Gesetz mit Folgen für Europa. Laut Beinsure und Golem hat der Kongress den Connected Vehicle Security Act beschlossen, ein Verbot chinesischer Fahrzeuge und vernetzter Fahrzeugtechnik für fünfzehn Jahre. Golem sieht auch deutsche Hersteller und ihre Lieferketten betroffen.
-
-Weitere Meldungen aus diesem Bereich: Südkorea will laut heise das Strafmaß für Cyberattacken verdoppeln. Und laut Golem untersagt ein Gericht einem KI-Agenten den Zugriff auf vertrauliche Airbnb-Akten. Schon der Zugriff auf einen lokalen Ordner kann gegen Geheimhaltungsvorschriften verstoßen.
-
-Jetzt zu Vorfällen und Angriffen, zuerst die USA.
-
-Bei den ausgenutzten Schwachstellen lohnt sich ein Blick auf die Patch-Listen. Die US-Behörde CISA hat laut The Hacker News drei Lücken in ihren Katalog bekannter ausgenutzter Schwachstellen aufgenommen, den sogenannten KEV-Katalog. Es geht um Ping Identity PingAM, Barracuda Email Security Gateway und Drupal. Laut SecurityWeek ist es die dritte ausgenutzte ESG-Lücke seit November. Angreifer erlangten Root-Zugriff, löschten Logs und legten dauerhafte Dateien ab. SonicWa</description>
-      <pubDate>Sat, 19 Dec 2026 05:04:13 +0100</pubDate>
-      <guid isPermaLink="false">2026-12-19-0504</guid>
-      <enclosure url="https://roman-briefing.github.io/cyber-briefing/episodes/2026-12-19-0504.mp3" length="3565872" type="audio/mpeg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
